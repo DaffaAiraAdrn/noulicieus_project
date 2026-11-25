@@ -1,0 +1,50 @@
+# =============================================================================
+# Python Bytecode, Cache & Environments
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# Jupyter Notebook Checkpoints
+# =============================================================================
+.ipynb_checkpoints/
+
+# =============================================================================
+# Laravel / PHP / Node (dashboard/)
+# =============================================================================
+dashboard/vendor/
+dashboard/node_modules/
+dashboard/.env
+dashboard/.env.*
+!dashboard/.env.example
+dashboard/public/build/
+dashboard/public/hot
+dashboard/public/storage
+dashboard/storage/*.key
+dashboard/storage/pail/
+dashboard/database/*.sqlite*
+dashboard/.phpunit.cache/
+dashboard/.phpunit.result.cache
+*.log
+
+# =============================================================================
+# OS, IDE & Temporary Office Lock Files
+# =============================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+~$*

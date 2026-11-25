@@ -1,0 +1,470 @@
+<svg id="StatusMeja_LF" width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect id="Canvas_Background" x="0" y="0" width="1440" height="1024" fill="#F4F4F6"/>
+  <g id="Top_Navigation_Bar">
+    <rect id="Navbar_Surface" x="0" y="0" width="1440" height="64" fill="#E4E4E7"/>
+    <line id="Navbar_Bottom_Border" x1="0" y1="64" x2="1440" y2="64" stroke="#A1A1AA" stroke-width="1"/>
+    <g id="Brand_Identity">
+      <rect id="Logo_Wireframe" x="32" y="12" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1.2"/>
+      <line x1="32" y1="12" x2="72" y2="52" stroke="#A1A1AA" stroke-width="1"/>
+      <line x1="72" y1="12" x2="32" y2="52" stroke="#A1A1AA" stroke-width="1"/>
+      <text id="Brand_Name" x="84" y="30" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Noulicieus</text>
+      <text id="Brand_Tagline" x="84" y="45" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.9">FINE DINING ANALYTICS</text>
+    </g>
+    <g id="Navigation_Tabs">
+      <g id="Nav_Item_Overview">
+        <rect id="Inactive_Wire_Pill" x="278" y="13" width="118" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_speedometer">
+          <path d="M 292.875 35.25 A 5.625 5.625 0 1 1 304.125 35.25" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="298.5" y1="32.91" x2="301.5" y2="29.81" stroke="#52525B" stroke-width="1.6"/>
+          <circle cx="298.5" cy="33.19" r="1.22" fill="#52525B"/>
+        </g>
+        <text x="313" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Overview</text>
+      </g>
+      <g id="Nav_Item_Orders">
+        <rect id="Inactive_Wire_Pill" x="404" y="13" width="100" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_receipt">
+          <path d="M 420.281 25.875 H 428.719 V 37.125 L 426.844 35.8125 L 424.5 37.125 L 422.156 35.8125 L 420.281 37.125 Z" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="422.16" y1="29.16" x2="426.84" y2="29.16" stroke="#52525B" stroke-width="1.3"/>
+          <line x1="422.16" y1="31.97" x2="426.84" y2="31.97" stroke="#52525B" stroke-width="1.3"/>
+        </g>
+        <text x="439" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Orders</text>
+      </g>
+      <g id="Nav_Item_Tables">
+        <rect id="Active_Wire_Pill" x="512" y="13" width="98" height="38" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+        <g id="Icon_grid">
+          <rect x="527.34" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#18181B" stroke-width="1.4"/>
+          <rect x="532.97" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#18181B" stroke-width="1.4"/>
+          <rect x="527.34" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#18181B" stroke-width="1.4"/>
+          <rect x="532.97" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#18181B" stroke-width="1.4"/>
+        </g>
+        <text x="547" y="37" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Tables</text>
+      </g>
+      <g id="Nav_Item_Kitchen">
+        <rect id="Inactive_Wire_Pill" x="618" y="13" width="106" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_fire">
+          <path d="M 638.688 25.875 C 639.906 28.5 643.188 30.0938 643.188 33.375 A 4.6875 4.21875 0 0 1 633.812 33.375 C 633.812 30.75 635.875 29.1562 636.812 27.9375 C 636.812 29.8125 637.938 30.0938 638.688 25.875 Z" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="653" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Kitchen</text>
+      </g>
+      <g id="Nav_Item_Sales_Reports">
+        <rect id="Inactive_Wire_Pill" x="732" y="13" width="156" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_graph">
+          <polyline points="746.88,36.66 746.88,26.34" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="746.88" y1="36.66" x2="758.12" y2="36.66" stroke="#52525B" stroke-width="1.4"/>
+          <polyline points="748.75,33.84 751.56,30.75 754.19,32.44 757.66,28.22" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="767" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Sales &amp; Reports</text>
+      </g>
+      <g id="Nav_Item_Food_Cost_Profit">
+        <rect id="Inactive_Wire_Pill" x="896" y="13" width="176" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_coin">
+          <circle cx="916.5" cy="31.5" r="5.16" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <line x1="916.5" y1="28.69" x2="916.5" y2="34.31" stroke="#52525B" stroke-width="1.3"/>
+          <path d="M 918.188 29.9062 C 918.188 29.0625 914.812 29.0625 914.812 30.375 C 914.812 31.5938 918.188 31.4062 918.188 32.7188 C 918.188 33.9375 914.812 33.9375 914.812 33" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="931" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Food Cost &amp; Profit</text>
+      </g>
+    </g>
+    <g id="User_Profile_Role">
+      <rect x="1264" y="17" width="144" height="30" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1336" y="36" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">General Manager</text>
+    </g>
+  </g>
+  <g id="Page_Header">
+    <text id="Page_Title" x="32" y="112" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">Status &amp; Denah Meja</text>
+    <text id="Page_Subtitle" x="32" y="136" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Pemantauan ketersediaan 20 meja operasional per cabang dan zona</text>
+  </g>
+  <g id="Filter_Settings_Bar">
+    <rect id="Filter_Bar_Surface" x="32" y="160" width="1376" height="84" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <g id="Field_Mulai">
+      <text x="50" y="187" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Mulai</text>
+      <rect x="50" y="194" width="230" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="62" y="216" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/01/2026</text>
+      <g id="Icon_calendar">
+        <rect x="255.88" y="205.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="255.88" y1="209.09" x2="267.12" y2="209.09" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="258.88" y1="204.69" x2="258.88" y2="206.94" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="264.12" y1="204.69" x2="264.12" y2="206.94" stroke="#52525B" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Sampai">
+      <text x="294" y="187" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Sampai</text>
+      <rect x="294" y="194" width="230" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="306" y="216" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/31/2026</text>
+      <g id="Icon_calendar">
+        <rect x="499.88" y="205.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="499.88" y1="209.09" x2="511.12" y2="209.09" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="502.88" y1="204.69" x2="502.88" y2="206.94" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="508.12" y1="204.69" x2="508.12" y2="206.94" stroke="#52525B" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Cabang">
+      <text x="538" y="187" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Cabang</text>
+      <rect x="538" y="194" width="318" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="550" y="216" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Cabang</text>
+      <g id="Icon_chevron">
+        <polyline points="833.75,208.62 837.5,212.38 841.25,208.62" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Field_Kategori_Menu">
+      <text x="870" y="187" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Kategori Menu</text>
+      <rect x="870" y="194" width="318" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="882" y="216" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Kategori</text>
+      <g id="Icon_chevron">
+        <polyline points="1165.75,208.62 1169.5,212.38 1173.25,208.62" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Filter_Buttons">
+      <rect id="Btn_Terapkan_Wire" x="1204" y="194" width="114" height="34" rx="5" fill="#3F3F46"/>
+      <text x="1261" y="216" fill="#FFFFFF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Terapkan</text>
+      <rect id="Btn_Reset_Wire" x="1326" y="194" width="64" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1358" y="216" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Reset</text>
+    </g>
+  </g>
+  <g id="Tables_KPI_Row">
+    <g id="KPI_Total_Meja">
+      <rect id="Card_Total_Meja_Surface" x="32" y="260" width="332" height="120" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="50" y="289" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TOTAL MEJA</text>
+      <rect id="Wire_Value_Placeholder" x="50" y="306" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="58" y="323" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="50" y="362" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">Kapasitas aktif</text>
+    </g>
+    <g id="KPI_Occupied">
+      <rect id="Card_Occupied_Surface" x="380" y="260" width="332" height="120" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="398" y="289" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">OCCUPIED</text>
+      <rect id="Badge_TERISI" x="633.4" y="274" width="62.6" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="664.7" y="290" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">TERISI</text>
+      <rect id="Wire_Value_Placeholder" x="398" y="306" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="406" y="323" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="398" y="362" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">Okupansi 30,0%</text>
+    </g>
+    <g id="KPI_Available">
+      <rect id="Card_Available_Surface" x="728" y="260" width="332" height="120" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="746" y="289" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">AVAILABLE</text>
+      <rect id="Badge_KOSONG" x="981.4" y="274" width="62.6" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1012.7" y="290" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">KOSONG</text>
+      <rect id="Wire_Value_Placeholder" x="746" y="306" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="754" y="323" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="746" y="362" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">Siap menerima tamu</text>
+    </g>
+    <g id="KPI_Reserved">
+      <rect id="Card_Reserved_Surface" x="1076" y="260" width="332" height="120" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1094" y="289" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">RESERVED</text>
+      <rect id="Badge_BOOKED" x="1329.4" y="274" width="62.6" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1360.7" y="290" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">BOOKED</text>
+      <rect id="Wire_Value_Placeholder" x="1094" y="306" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="1102" y="323" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="1094" y="362" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">Sudah dipesan</text>
+    </g>
+  </g>
+  <g id="Floor_Section_Noulicieus_Bukittinggi">
+    <rect id="Branch_Card_Noulicieus_Bukittinggi_Surface" x="32" y="398" width="1376" height="288" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <text x="52" y="430" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Noulicieus Bukittinggi</text>
+    <text x="1388" y="430" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="end">10 meja</text>
+    <g id="Wire_Table_TB_BKT_01">
+      <rect id="Table_TB_BKT_01_Accent" x="52" y="448" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_01_Body" x="52" y="452" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="66" y="477" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-01</text>
+      <rect id="Badge_Available" x="166.1" y="460" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="208.05" y="476" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="66" y="506" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Indoor VIP</text>
+      <g id="Icon_people">
+        <circle cx="71.25" cy="524.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 67.75 531.375 C 67.75 529.013 74.75 529.013 74.75 531.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="75.62" cy="525.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 75.1875 529.188 C 76.9375 529.188 78.25 530.062 78.25 531.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="86" y="532" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_02">
+      <rect id="Table_TB_BKT_02_Accent" x="277.2" y="448" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_02_Body" x="277.2" y="452" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="291.2" y="477" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-02</text>
+      <rect id="Badge_Reserved" x="398.4" y="460" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="436.8" y="476" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Reserved</text>
+      <text x="291.2" y="506" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Garden Terrace</text>
+      <g id="Icon_people">
+        <circle cx="296.45" cy="524.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 292.95 531.375 C 292.95 529.013 299.95 529.013 299.95 531.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="300.82" cy="525.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 300.387 529.188 C 302.137 529.188 303.45 530.062 303.45 531.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="311.2" y="532" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_03">
+      <rect id="Table_TB_BKT_03_Accent" x="502.4" y="448" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_03_Body" x="502.4" y="452" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="516.4" y="477" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-03</text>
+      <rect id="Badge_Available" x="616.5" y="460" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="658.45" y="476" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="516.4" y="506" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Window Lounge</text>
+      <g id="Icon_people">
+        <circle cx="521.65" cy="524.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 518.15 531.375 C 518.15 529.013 525.15 529.013 525.15 531.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="526.02" cy="525.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 525.587 529.188 C 527.337 529.188 528.65 530.062 528.65 531.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="536.4" y="532" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">6 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_04">
+      <rect id="Table_TB_BKT_04_Accent" x="727.6" y="448" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_04_Body" x="727.6" y="452" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="741.6" y="477" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-04</text>
+      <rect id="Badge_Reserved" x="848.8" y="460" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="887.2" y="476" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Reserved</text>
+      <text x="741.6" y="506" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Main Dining</text>
+      <g id="Icon_people">
+        <circle cx="746.85" cy="524.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 743.35 531.375 C 743.35 529.013 750.35 529.013 750.35 531.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="751.22" cy="525.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 750.787 529.188 C 752.537 529.188 753.85 530.062 753.85 531.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="761.6" y="532" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">8 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_05">
+      <rect id="Table_TB_BKT_05_Accent" x="952.8" y="448" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_05_Body" x="952.8" y="452" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="966.8" y="477" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-05</text>
+      <rect id="Badge_Available" x="1066.9" y="460" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1108.85" y="476" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="966.8" y="506" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Indoor VIP</text>
+      <g id="Icon_people">
+        <circle cx="972.05" cy="524.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 968.55 531.375 C 968.55 529.013 975.55 529.013 975.55 531.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="976.42" cy="525.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 975.987 529.188 C 977.737 529.188 979.05 530.062 979.05 531.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="986.8" y="532" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">2 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_06">
+      <rect id="Table_TB_BKT_06_Accent" x="1178" y="448" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_06_Body" x="1178" y="452" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1192" y="477" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-06</text>
+      <rect id="Badge_Occupied" x="1299.2" y="460" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1337.6" y="476" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Occupied</text>
+      <text x="1192" y="506" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Garden Terrace</text>
+      <g id="Icon_people">
+        <circle cx="1197.25" cy="524.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 1193.75 531.375 C 1193.75 529.013 1200.75 529.013 1200.75 531.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="1201.62" cy="525.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 1201.19 529.188 C 1202.94 529.188 1204.25 530.062 1204.25 531.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="1212" y="532" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_07">
+      <rect id="Table_TB_BKT_07_Accent" x="52" y="566" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_07_Body" x="52" y="570" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="66" y="595" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-07</text>
+      <rect id="Badge_Available" x="166.1" y="578" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="208.05" y="594" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="66" y="624" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Window Lounge</text>
+      <g id="Icon_people">
+        <circle cx="71.25" cy="642.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 67.75 649.375 C 67.75 647.013 74.75 647.013 74.75 649.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="75.62" cy="643.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 75.1875 647.188 C 76.9375 647.188 78.25 648.062 78.25 649.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="86" y="650" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_08">
+      <rect id="Table_TB_BKT_08_Accent" x="277.2" y="566" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_08_Body" x="277.2" y="570" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="291.2" y="595" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-08</text>
+      <rect id="Badge_Occupied" x="398.4" y="578" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="436.8" y="594" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Occupied</text>
+      <text x="291.2" y="624" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Main Dining</text>
+      <g id="Icon_people">
+        <circle cx="296.45" cy="642.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 292.95 649.375 C 292.95 647.013 299.95 647.013 299.95 649.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="300.82" cy="643.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 300.387 647.188 C 302.137 647.188 303.45 648.062 303.45 649.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="311.2" y="650" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">6 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_09">
+      <rect id="Table_TB_BKT_09_Accent" x="502.4" y="566" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_09_Body" x="502.4" y="570" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="516.4" y="595" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-09</text>
+      <rect id="Badge_Reserved" x="623.6" y="578" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="662" y="594" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Reserved</text>
+      <text x="516.4" y="624" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Indoor VIP</text>
+      <g id="Icon_people">
+        <circle cx="521.65" cy="642.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 518.15 649.375 C 518.15 647.013 525.15 647.013 525.15 649.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="526.02" cy="643.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 525.587 647.188 C 527.337 647.188 528.65 648.062 528.65 649.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="536.4" y="650" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">8 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_BKT_10">
+      <rect id="Table_TB_BKT_10_Accent" x="727.6" y="566" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_BKT_10_Body" x="727.6" y="570" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="741.6" y="595" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-BKT-10</text>
+      <rect id="Badge_Available" x="841.7" y="578" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="883.65" y="594" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="741.6" y="624" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Garden Terrace</text>
+      <g id="Icon_people">
+        <circle cx="746.85" cy="642.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 743.35 649.375 C 743.35 647.013 750.35 647.013 750.35 649.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="751.22" cy="643.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 750.787 647.188 C 752.537 647.188 753.85 648.062 753.85 649.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="761.6" y="650" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">2 Kursi</text>
+    </g>
+  </g>
+  <g id="Floor_Section_Noulicieus_Padang">
+    <rect id="Branch_Card_Noulicieus_Padang_Surface" x="32" y="702" width="1376" height="288" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <text x="52" y="734" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Noulicieus Padang</text>
+    <text x="1388" y="734" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="end">10 meja</text>
+    <g id="Wire_Table_TB_PDG_01">
+      <rect id="Table_TB_PDG_01_Accent" x="52" y="752" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_01_Body" x="52" y="756" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="66" y="781" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-01</text>
+      <rect id="Badge_Available" x="166.1" y="764" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="208.05" y="780" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="66" y="810" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Indoor VIP</text>
+      <g id="Icon_people">
+        <circle cx="71.25" cy="828.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 67.75 835.375 C 67.75 833.013 74.75 833.013 74.75 835.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="75.62" cy="829.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 75.1875 833.188 C 76.9375 833.188 78.25 834.062 78.25 835.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="86" y="836" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_02">
+      <rect id="Table_TB_PDG_02_Accent" x="277.2" y="752" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_02_Body" x="277.2" y="756" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="291.2" y="781" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-02</text>
+      <rect id="Badge_Occupied" x="398.4" y="764" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="436.8" y="780" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Occupied</text>
+      <text x="291.2" y="810" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Garden Terrace</text>
+      <g id="Icon_people">
+        <circle cx="296.45" cy="828.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 292.95 835.375 C 292.95 833.013 299.95 833.013 299.95 835.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="300.82" cy="829.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 300.387 833.188 C 302.137 833.188 303.45 834.062 303.45 835.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="311.2" y="836" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_03">
+      <rect id="Table_TB_PDG_03_Accent" x="502.4" y="752" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_03_Body" x="502.4" y="756" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="516.4" y="781" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-03</text>
+      <rect id="Badge_Reserved" x="623.6" y="764" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="662" y="780" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Reserved</text>
+      <text x="516.4" y="810" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Window Lounge</text>
+      <g id="Icon_people">
+        <circle cx="521.65" cy="828.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 518.15 835.375 C 518.15 833.013 525.15 833.013 525.15 835.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="526.02" cy="829.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 525.587 833.188 C 527.337 833.188 528.65 834.062 528.65 835.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="536.4" y="836" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">6 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_04">
+      <rect id="Table_TB_PDG_04_Accent" x="727.6" y="752" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_04_Body" x="727.6" y="756" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="741.6" y="781" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-04</text>
+      <rect id="Badge_Available" x="841.7" y="764" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="883.65" y="780" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="741.6" y="810" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Main Dining</text>
+      <g id="Icon_people">
+        <circle cx="746.85" cy="828.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 743.35 835.375 C 743.35 833.013 750.35 833.013 750.35 835.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="751.22" cy="829.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 750.787 833.188 C 752.537 833.188 753.85 834.062 753.85 835.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="761.6" y="836" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">8 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_05">
+      <rect id="Table_TB_PDG_05_Accent" x="952.8" y="752" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_05_Body" x="952.8" y="756" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="966.8" y="781" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-05</text>
+      <rect id="Badge_Occupied" x="1074" y="764" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1112.4" y="780" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Occupied</text>
+      <text x="966.8" y="810" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Indoor VIP</text>
+      <g id="Icon_people">
+        <circle cx="972.05" cy="828.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 968.55 835.375 C 968.55 833.013 975.55 833.013 975.55 835.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="976.42" cy="829.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 975.987 833.188 C 977.737 833.188 979.05 834.062 979.05 835.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="986.8" y="836" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">2 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_06">
+      <rect id="Table_TB_PDG_06_Accent" x="1178" y="752" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_06_Body" x="1178" y="756" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1192" y="781" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-06</text>
+      <rect id="Badge_Reserved" x="1299.2" y="764" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1337.6" y="780" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Reserved</text>
+      <text x="1192" y="810" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Garden Terrace</text>
+      <g id="Icon_people">
+        <circle cx="1197.25" cy="828.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 1193.75 835.375 C 1193.75 833.013 1200.75 833.013 1200.75 835.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="1201.62" cy="829.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 1201.19 833.188 C 1202.94 833.188 1204.25 834.062 1204.25 835.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="1212" y="836" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_07">
+      <rect id="Table_TB_PDG_07_Accent" x="52" y="870" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_07_Body" x="52" y="874" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="66" y="899" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-07</text>
+      <rect id="Badge_Available" x="166.1" y="882" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="208.05" y="898" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="66" y="928" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Window Lounge</text>
+      <g id="Icon_people">
+        <circle cx="71.25" cy="946.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 67.75 953.375 C 67.75 951.013 74.75 951.013 74.75 953.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="75.62" cy="947.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 75.1875 951.188 C 76.9375 951.188 78.25 952.062 78.25 953.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="86" y="954" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">4 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_08">
+      <rect id="Table_TB_PDG_08_Accent" x="277.2" y="870" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_08_Body" x="277.2" y="874" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="291.2" y="899" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-08</text>
+      <rect id="Badge_Available" x="391.3" y="882" width="83.9" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="433.25" y="898" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Available</text>
+      <text x="291.2" y="928" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Main Dining</text>
+      <g id="Icon_people">
+        <circle cx="296.45" cy="946.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 292.95 953.375 C 292.95 951.013 299.95 951.013 299.95 953.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="300.82" cy="947.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 300.387 951.188 C 302.137 951.188 303.45 952.062 303.45 953.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="311.2" y="954" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">6 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_09">
+      <rect id="Table_TB_PDG_09_Accent" x="502.4" y="870" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_09_Body" x="502.4" y="874" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="516.4" y="899" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-09</text>
+      <rect id="Badge_Occupied" x="623.6" y="882" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="662" y="898" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Occupied</text>
+      <text x="516.4" y="928" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Indoor VIP</text>
+      <g id="Icon_people">
+        <circle cx="521.65" cy="946.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 518.15 953.375 C 518.15 951.013 525.15 951.013 525.15 953.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="526.02" cy="947.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 525.587 951.188 C 527.337 951.188 528.65 952.062 528.65 953.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="536.4" y="954" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">8 Kursi</text>
+    </g>
+    <g id="Wire_Table_TB_PDG_10">
+      <rect id="Table_TB_PDG_10_Accent" x="727.6" y="870" width="210" height="104" rx="8" fill="#71717A"/>
+      <rect id="Table_TB_PDG_10_Body" x="727.6" y="874" width="210" height="100" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="741.6" y="899" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">TB-PDG-10</text>
+      <rect id="Badge_Occupied" x="848.8" y="882" width="76.8" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="887.2" y="898" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Occupied</text>
+      <text x="741.6" y="928" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Garden Terrace</text>
+      <g id="Icon_people">
+        <circle cx="746.85" cy="946.81" r="2.01" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <path d="M 743.35 953.375 C 743.35 951.013 750.35 951.013 750.35 953.375" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="751.22" cy="947.25" r="1.57" fill="none" stroke="#52525B" stroke-width="1.2"/>
+        <path d="M 750.787 951.188 C 752.537 951.188 753.85 952.062 753.85 953.375" fill="none" stroke="#52525B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="761.6" y="954" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">2 Kursi</text>
+    </g>
+  </g>
+</svg>

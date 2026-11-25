@@ -1,0 +1,168 @@
+:root {
+    --brand-dark: #1B1624;
+    --brand-primary: #4A235A;
+    --brand-gold: #D4A87E;
+    --brand-bronze: #8B5A2B;
+    --bg-canvas: #FAF8FC;
+    --surface: #FFFFFF;
+    --border-soft: #E8E2EE;
+    --status-success: #1E7B4C;
+    --status-warning: #9A6700;
+    --status-danger: #B42318;
+    --radius-card: 12px;
+}
+
+body {
+    background-color: var(--bg-canvas);
+    color: var(--brand-dark);
+    font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+h1.h4 { font-size: 1.95rem; }
+h2.h6 { font-size: 1.25rem; }
+.small, small { font-size: 0.96rem; }
+
+.topbar {
+    background-color: var(--brand-dark);
+    border-bottom: 1px solid rgba(212, 168, 126, 0.2);
+}
+
+.topbar .navbar-nav .nav-link {
+    color: #D8D2E1;
+    border-radius: 8px;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    white-space: nowrap;
+}
+
+.topbar .navbar-nav .nav-link:hover {
+    background-color: rgba(212, 168, 126, 0.12);
+    color: #FFFFFF;
+}
+
+.topbar .navbar-nav .nav-link.active {
+    background-color: var(--brand-primary);
+    color: var(--brand-gold);
+    border-bottom: 2px solid var(--brand-gold);
+}
+
+@media (min-width: 992px) {
+    .border-lg-0 {
+        border: 0 !important;
+    }
+}
+
+.overview-trend-chart {
+    height: 255px;
+    min-height: 255px;
+}
+
+.overview-branch-map {
+    height: 380px;
+    min-height: 380px;
+}
+
+@media (max-width: 991.98px) {
+    .overview-trend-chart {
+        height: 300px;
+        min-height: 300px;
+    }
+}
+
+.card-noulicieus {
+    background-color: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-card);
+    box-shadow: 0 2px 8px rgba(27, 22, 36, 0.04);
+}
+
+.btn-brand {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.btn-brand:hover {
+    background-color: #381845;
+    border-color: #381845;
+    color: #FFFFFF;
+}
+
+.kpi-value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--brand-dark);
+}
+
+.table,
+.table tbody {
+    font-size: 0.98rem;
+    font-weight: 500;
+}
+
+.table thead th {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+.badge { font-size: 0.88rem; font-weight: 600; }
+
+.text-bronze { color: var(--brand-bronze); }
+.badge-pass { background-color: #E7F5EE; color: var(--status-success); }
+.badge-warn { background-color: #FDF5E6; color: var(--status-warning); }
+.badge-fail { background-color: #FDECEB; color: var(--status-danger); }
+.card-noulicieus h2,
+.card-noulicieus strong {
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+main header .page-subtitle {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #4A4356 !important;
+    margin-top: 0.15rem;
+}
+
+main .text-muted {
+    font-weight: 600;
+    color: #4A4356 !important;
+}
+
+strong.small {
+    font-size: 1.02rem;
+}
+
+.section-title,
+.orders-section-title {
+    font-size: 1.45rem;
+    color: var(--brand-dark);
+}
+
+.form-control-sm,
+.form-select-sm,
+.btn-sm {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 575.98px) {
+    h1.h4 {
+        font-size: 1.65rem;
+    }
+
+    .section-title,
+    .orders-section-title {
+        font-size: 1.25rem;
+    }
+
+    .kpi-value {
+        font-size: 1.75rem;
+    }
+}

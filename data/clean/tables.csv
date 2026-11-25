@@ -1,0 +1,21 @@
+table_id,branch_id,zone,capacity,status
+TB-PDG-01,BR-PDG,Indoor VIP,4,Available
+TB-PDG-02,BR-PDG,Garden Terrace,4,Occupied
+TB-PDG-03,BR-PDG,Window Lounge,6,Reserved
+TB-PDG-04,BR-PDG,Main Dining,8,Available
+TB-PDG-05,BR-PDG,Indoor VIP,2,Occupied
+TB-PDG-06,BR-PDG,Garden Terrace,4,Reserved
+TB-PDG-07,BR-PDG,Window Lounge,4,Available
+TB-PDG-08,BR-PDG,Main Dining,6,Available
+TB-PDG-09,BR-PDG,Indoor VIP,8,Occupied
+TB-PDG-10,BR-PDG,Garden Terrace,2,Occupied
+TB-BKT-01,BR-BKT,Indoor VIP,4,Available
+TB-BKT-02,BR-BKT,Garden Terrace,4,Reserved
+TB-BKT-03,BR-BKT,Window Lounge,6,Available
+TB-BKT-04,BR-BKT,Main Dining,8,Reserved
+TB-BKT-05,BR-BKT,Indoor VIP,2,Available
+TB-BKT-06,BR-BKT,Garden Terrace,4,Occupied
+TB-BKT-07,BR-BKT,Window Lounge,4,Available
+TB-BKT-08,BR-BKT,Main Dining,6,Occupied
+TB-BKT-09,BR-BKT,Indoor VIP,8,Reserved
+TB-BKT-10,BR-BKT,Garden Terrace,2,Available

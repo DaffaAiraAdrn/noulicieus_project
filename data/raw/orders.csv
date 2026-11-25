@@ -1,0 +1,661 @@
+order_id,branch_id,menu_id,table_id,order_datetime,service_type,quantity,prep_minutes,rating,review_text
+ORD-0001,BR-PDG,MN-01,TB-PDG-06,2026-10-01 08:33:03,Dine-in,2,10.5,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0002,BR-PDG,MN-07,TB-PDG-02,2026-10-01 09:14:37,Dine-in,2,12.6,,
+ORD-0003,BR-BKT,MN-06,TB-BKT-05,2026-10-01 09:21:26,Dine-in,3,5.2,,
+ORD-0004,BR-PDG,MN-12,TB-PDG-08,2026-10-01 09:56:51,Dine-in,2,3.9,,
+ORD-0005,BR-PDG,MN-11,,2026-10-01 10:36:22,Takeaway,1,12.0,,
+ORD-0006,BR-PDG,MN-04,TB-PDG-07,2026-10-01 12:03:54,Dine-in,3,13.0,,
+ORD-0007,BR-PDG,MN-01,TB-PDG-06,2026-10-01 12:23:07,Dine-in,2,10.8,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0008,BR-PDG,MN-11,TB-PDG-02,2026-10-01 12:42:05,Dine-in,3,20.1,3,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0009,BR-BKT,MN-09,,2026-10-01 12:59:15,Takeaway,1,12.4,,
+ORD-0010,BR-BKT,MN-01,,2026-10-01 13:03:44,Takeaway,2,13.3,,
+ORD-0011,BR-PDG,MN-11,,2026-10-01 13:22:19,Takeaway,1,17.0,,
+ORD-0012,BR-PDG,MN-10,TB-PDG-09,2026-10-01 13:33:11,Dine-in,2,14.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0013,BR-PDG,MN-03,TB-PDG-02,2026-10-01 13:51:02,Dine-in,1,18.5,,
+ORD-0014,BR-BKT,MN-11,,2026-10-01 14:12:30,Takeaway,2,8.5,,
+ORD-0015,BR-PDG,MN-10,TB-PDG-10,2026-10-01 14:39:46,Dine-in,4,13.5,,
+ORD-0016,BR-PDG,MN-04,TB-PDG-02,2026-10-01 16:09:14,Dine-in,1,8.0,,
+ORD-0017,BR-PDG,MN-10,,2026-10-01 17:25:24,Takeaway,1,11.7,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0018,BR-PDG,MN-11,TB-PDG-09,2026-10-01 17:45:35,Dine-in,2,9.8,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0019,BR-PDG,MN-10,TB-PDG-03,2026-10-02 08:03:05,Dine-in,3,11.8,,
+ORD-0020,BR-BKT,MN-12,,2026-10-02 08:10:03,Takeaway,1,7.1,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0021,BR-BKT,MN-07,TB-BKT-02,2026-10-02 08:43:30,Dine-in,1,10.7,,
+ORD-0022,BR-BKT,MN-02,TB-BKT-06,2026-10-02 09:14:48,Dine-in,3,9.7,,
+ORD-0023,BR-PDG,MN-05,TB-PDG-06,2026-10-02 10:10:13,Dine-in,2,9.5,,
+ORD-0024,BR-PDG,MN-04,TB-PDG-06,2026-10-02 10:10:53,Dine-in,1,7.3,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0025,BR-BKT,MN-09,TB-BKT-01,2026-10-02 10:12:19,Dine-in,2,8.0,,
+ORD-0026,BR-BKT,MN-08,,2026-10-02 12:15:53,Takeaway,1,16.1,,
+ORD-0027,BR-PDG,MN-10,,2026-10-02 12:19:38,Takeaway,2,12.8,,
+ORD-0028,BR-BKT,MN-07,TB-BKT-05,2026-10-02 13:22:44,Dine-in,1,8.0,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0029,BR-BKT,MN-12,,2026-10-02 13:24:04,Takeaway,1,15.7,,
+ORD-0030,BR-PDG,MN-03,TB-PDG-04,2026-10-02 15:08:38,Dine-in,4,11.4,,
+ORD-0031,BR-PDG,MN-05,TB-PDG-06,2026-10-02 16:51:08,Dine-in,1,11.0,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0032,BR-BKT,MN-05,TB-BKT-06,2026-10-02 16:56:23,Dine-in,3,6.7,,
+ORD-0033,BR-PDG,MN-06,,2026-10-02 17:07:44,Takeaway,1,11.4,,
+ORD-0034,BR-PDG,MN-07,TB-PDG-02,2026-10-03 08:49:23,Dine-in,2,10.8,,
+ORD-0035,BR-PDG,MN-02,TB-PDG-04,2026-10-03 08:57:20,Dine-in,3,8.9,,
+ORD-0036,BR-BKT,MN-12,,2026-10-03 09:17:11,Takeaway,1,8.1,,
+ORD-0037,BR-BKT,MN-01,TB-BKT-08,2026-10-03 09:18:28,Dine-in,2,9.5,,
+ORD-0038,BR-PDG,MN-08,TB-PDG-01,2026-10-03 09:31:34,Dine-in,1,8.3,,
+ORD-0039,BR-BKT,MN-12,,2026-10-03 09:45:14,Takeaway,2,9.8,,
+ORD-0040,BR-PDG,MN-11,TB-PDG-05,2026-10-03 10:50:35,Dine-in,2,11.9,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0041,BR-PDG,MN-08,,2026-10-03 12:17:22,Takeaway,2,13.4,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0042,BR-PDG,MN-04,,2026-10-03 12:18:57,Takeaway,2,12.0,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0043,BR-BKT,MN-04,TB-BKT-10,2026-10-03 12:40:46,Dine-in,2,11.1,,
+ORD-0044,BR-PDG,MN-06,,2026-10-03 12:43:10,Takeaway,1,17.9,,
+ORD-0045,BR-PDG,MN-05,TB-PDG-05,2026-10-03 12:48:57,Dine-in,3,13.2,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0046,BR-PDG,MN-04,TB-PDG-04,2026-10-03 12:54:56,Dine-in,2,11.3,,
+ORD-0047,BR-BKT,MN-08,,2026-10-03 12:57:10,Takeaway,1,12.0,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0048,BR-PDG,MN-02,TB-PDG-08,2026-10-03 13:10:46,Dine-in,1,18.8,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0049,BR-BKT,MN-03,TB-BKT-10,2026-10-03 13:19:29,Dine-in,2,,,
+ORD-0050,BR-PDG,MN-08,TB-PDG-07,2026-10-03 13:55:26,Dine-in,1,16.7,,
+ORD-0051,BR-BKT,MN-10,TB-BKT-04,2026-10-03 14:00:16,Dine-in,3,4.7,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0052,BR-PDG,MN-07,TB-PDG-09,2026-10-03 14:26:38,Dine-in,1,11.3,,
+ORD-0053,BR-BKT,MN-09,TB-BKT-02,2026-10-03 14:27:51,Dine-in,3,9.3,,
+ORD-0054,BR-PDG,MN-03,TB-PDG-06,2026-10-03 16:27:17,Dine-in,2,10.3,,
+ORD-0055,BR-PDG,MN-12,,2026-10-03 16:58:50,Takeaway,1,11.9,,
+ORD-0056,BR-PDG,MN-07,TB-PDG-05,2026-10-04 08:10:34,Dine-in,3,10.9,,
+ORD-0057,BR-PDG,MN-09,,2026-10-04 08:11:43,Takeaway,2,8.9,,
+ORD-0058,BR-BKT,MN-07,TB-BKT-10,2026-10-04 08:52:30,Dine-in,2,5.9,,
+ORD-0059,BR-PDG,MN-08,,2026-10-04 09:35:01,Takeaway,1,11.5,,
+ORD-0060,BR-PDG,MN-07,TB-PDG-04,2026-10-04 09:55:29,Dine-in,2,9.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0061,BR-PDG,MN-11,TB-PDG-09,2026-10-04 10:34:36,Dine-in,3,10.2,,
+ORD-0062,BR-BKT,MN-06,,2026-10-04 10:45:57,Takeaway,1,7.8,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0063,BR-PDG,MN-10,,2026-10-04 10:50:23,Takeaway,1,5.0,,
+ORD-0064,BR-PDG,MN-06,TB-PDG-04,2026-10-04 11:29:55,Dine-in,4,9.2,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0065,BR-PDG,MN-12,,2026-10-04 12:01:15,Takeaway,2,13.7,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0066,BR-PDG,MN-12,TB-PDG-01,2026-10-04 12:01:54,Dine-in,1,15.4,,
+ORD-0067,BR-BKT,MN-10,,2026-10-04 12:13:36,Takeaway,2,11.4,,
+ORD-0068,BR-BKT,MN-03,TB-BKT-02,2026-10-04 12:32:20,Dine-in,1,9.9,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0069,BR-PDG,MN-08,,2026-10-04 12:46:08,Takeaway,2,13.0,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0070,BR-PDG,MN-12,,2026-10-04 12:46:24,Takeaway,1,13.6,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0071,BR-BKT,MN-06,TB-BKT-10,2026-10-04 12:59:31,Dine-in,3,9.9,,
+ORD-0072,BR-PDG,MN-04,TB-PDG-02,2026-10-04 13:03:18,Dine-in,1,150.0,,
+ORD-0073,BR-BKT,MN-07,TB-BKT-05,2026-10-04 13:25:09,Dine-in,3,8.9,,
+ORD-0074,BR-BKT,MN-09,,2026-10-04 15:19:05,Takeaway,1,6.7,,
+ORD-0075,BR-PDG,MN-05,TB-PDG-06,2026-10-04 15:50:21,Dine-in,4,12.3,,
+ORD-0076,BR-BKT,MN-02,TB-BKT-05,2026-10-04 16:01:35,dine in,1,8.5,,
+ORD-0077,BR-BKT,MN-01,,2026-10-04 16:56:09,Takeaway,1,8.3,,
+ORD-0078,BR-PDG,MN-08,,2026-10-04 17:16:14,take away,1,9.6,,
+ORD-0079,BR-PDG,MN-09,,2026-10-05 08:21:38,Takeaway,2,12.9,,
+ORD-0080,BR-PDG,MN-03,TB-PDG-03,2026-10-05 08:54:25,Dine-in,2,9.5,,
+ORD-0081,BR-BKT,MN-06,TB-BKT-08,2026-10-05 09:09:08,Dine-in,4,10.5,,
+ORD-0082,BR-BKT,MN-04,TB-BKT-09,2026-10-05 09:47:51,Dine-in,4,7.1,,
+ORD-0083,BR-BKT,MN-03,TB-BKT-07,2026-10-05 10:02:58,Dine-in,2,8.6,,
+ORD-0084,BR-PDG,MN-08,,2026-10-05 10:22:15,Takeaway,1,10.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0085,BR-PDG,MN-07,TB-PDG-10,2026-10-05 10:55:36,Dine-in,1,12.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0086,BR-PDG,MN-01,TB-PDG-10,2026-10-05 11:11:35,Dine-in,1,13.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0087,BR-PDG,MN-01,TB-PDG-05,2026-10-05 12:10:34,Dine-in,4,15.5,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0088,BR-PDG,MN-02,TB-PDG-09,2026-10-05 12:14:57,Dine-in,3,11.9,,
+ORD-0089,BR-PDG,MN-05,TB-PDG-07,2026-10-05 12:21:45,Dine-in,2,10.7,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0090,BR-PDG,MN-06,TB-PDG-08,2026-10-05 12:22:07,Dine-in,2,15.6,,
+ORD-0091,BR-BKT,MN-05,TB-BKT-07,2026-10-05 12:23:34,Dine-in,2,11.0,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0092,BR-PDG,MN-07,TB-PDG-06,2026-10-05 12:35:58,Dine-in,1,16.7,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0093,BR-BKT,MN-07,TB-BKT-08,2026-10-05 12:37:01,Dine-in,4,9.9,,
+ORD-0094,BR-PDG,MN-10,,2026-10-05 12:40:49,Takeaway,1,13.4,,
+ORD-0095,BR-PDG,MN-02,,2026-10-05 12:56:43,Takeaway,2,9.9,,
+ORD-0096,BR-PDG,MN-12,TB-PDG-10,2026-10-05 12:58:34,Dine-in,3,17.4,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0097,BR-BKT,MN-06,,2026-10-05 13:01:35,Takeaway,2,11.4,,
+ORD-0098,BR-PDG,MN-10,TB-PDG-05,2026-10-05 13:05:56,Dine-in,2,11.8,,
+ORD-0099,BR-PDG,MN-06,TB-PDG-09,2026-10-05 13:07:08,dine in,1,20.5,,
+ORD-0100,BR-PDG,MN-08,TB-PDG-04,2026-10-05 13:37:31,Dine-in,2,12.3,,
+ORD-0101,BR-BKT,MN-03,,2026-10-05 13:41:10,Takeaway,2,10.2,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0102,BR-PDG,MN-02,TB-PDG-07,2026-10-05 15:13:09,Dine-in,2,12.5,,
+ORD-0103,BR-PDG,MN-06,TB-PDG-04,2026-10-05 16:05:33,Dine-in,3,6.1,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0104,BR-PDG,MN-07,TB-PDG-01,2026-10-05 16:19:33,Dine-in,2,8.7,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0105,BR-PDG,MN-01,TB-PDG-01,2026-10-05 17:05:26,Dine-in,4,11.2,,
+ORD-0106,BR-BKT,MN-07,TB-BKT-08,2026-10-05 17:10:49,Dine-in,3,7.7,,
+ORD-0107,BR-PDG,MN-05,TB-PDG-06,2026-10-05 17:39:35,Dine-in,2,13.3,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0108,BR-BKT,MN-05,TB-BKT-02,2026-10-06 08:27:23,Dine-in,2,8.5,,
+ORD-0109,BR-PDG,MN-01,TB-PDG-10,2026-10-06 09:21:01,Dine-in,2,11.7,,
+ORD-0110,BR-BKT,MN-05,TB-BKT-08,2026-10-06 09:32:31,Dine-in,2,9.4,,
+ORD-0111,BR-PDG,MN-12,TB-PDG-09,2026-10-06 09:45:15,Dine-in,1,12.2,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0112,BR-BKT,MN-06,TB-BKT-03,2026-10-06 10:36:37,Dine-in,2,10.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0113,BR-PDG,MN-10,,2026-10-06 10:38:55,Takeaway,1,10.8,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0114,BR-PDG,MN-03,TB-PDG-07,2026-10-06 11:13:19,Dine-in,1,12.0,,
+ORD-0115,BR-BKT,MN-10,,2026-10-06 11:21:57,Takeaway,2,11.3,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0116,BR-PDG,MN-06,TB-PDG-04,2026-10-06 11:24:53,Dine-in,4,10.1,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0117,BR-PDG,MN-01,TB-PDG-04,2026-10-06 12:02:21,Dine-in,1,15.0,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0118,BR-PDG,MN-01,TB-PDG-03,2026-10-06 12:58:14,Dine-in,3,17.9,,
+ORD-0119,BR-PDG,MN-03,TB-PDG-03,2026-10-06 13:14:04,Dine-in,3,15.6,,
+ORD-0120,BR-BKT,MN-07,TB-BKT-08,2026-10-06 13:32:40,Dine-in,2,9.9,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0121,BR-BKT,MN-06,TB-BKT-02,2026-10-06 13:37:09,Dine-in,3,10.5,,
+ORD-0122,BR-BKT,MN-03,TB-BKT-01,2026-10-06 14:23:40,Dine-in,2,9.3,,
+ORD-0123,BR-PDG,MN-04,TB-PDG-01,2026-10-06 14:46:27,Dine-in,2,-5.0,,
+ORD-0124,BR-PDG,MN-04,TB-PDG-09,2026-10-06 14:51:37,Dine-in,2,10.5,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0125,BR-PDG,MN-07,,2026-10-06 15:04:59,Takeaway,2,9.7,,
+ORD-0126,BR-BKT,MN-05,TB-BKT-06,2026-10-06 15:17:18,Dine-in,1,9.0,,
+ORD-0127,BR-PDG,MN-03,,2026-10-06 15:31:51,Takeaway,1,8.9,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0128,BR-PDG,MN-03,TB-PDG-09,2026-10-06 15:43:49,Dine-in,3,8.6,,
+ORD-0129,BR-BKT,MN-03,TB-BKT-02,2026-10-06 15:53:34,Dine-in,3,7.3,3,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0130,BR-BKT,MN-09,TB-BKT-03,2026-10-06 17:39:35,Dine-in,4,10.5,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0131,BR-BKT,MN-03,TB-BKT-07,2026-10-07 10:45:08,Dine-in,2,6.6,,
+ORD-0132,BR-PDG,MN-02,,2026-10-07 11:56:11,Takeaway,1,9.7,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0133,BR-PDG,MN-11,,2026-10-07 12:18:08,Takeaway,2,,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0134,BR-PDG,MN-04,TB-PDG-06,2026-10-07 12:59:25,Dine-in,2,15.6,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0135,BR-PDG,MN-05,TB-PDG-07,2026-10-07 13:35:50,Dine-in,3,15.3,,
+ORD-0136,BR-BKT,MN-10,TB-BKT-10,2026-10-07 13:46:49,dine in,1,10.6,,
+ORD-0137,BR-BKT,MN-01,TB-BKT-08,2026-10-07 13:55:45,Dine-in,2,11.5,,
+ORD-0138,BR-PDG,MN-12,,2026-10-07 14:03:43,Takeaway,1,8.8,,
+ORD-0139,BR-BKT,MN-01,,2026-10-07 14:45:52,Takeaway,1,9.4,,
+ORD-0140,BR-BKT,MN-02,TB-BKT-09,2026-10-07 17:19:35,Dine-in,3,7.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0141,BR-BKT,MN-03,TB-BKT-02,2026-10-07 17:30:36,Dine-in,3,6.3,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0142,BR-PDG,MN-02,,2026-10-08 08:06:21,Takeaway,1,13.4,,
+ORD-0143,BR-BKT,MN-05,TB-BKT-09,2026-10-08 08:19:49,Dine-in,2,9.0,,
+ORD-0144,BR-BKT,MN-12,,2026-10-08 08:41:31,Takeaway,1,8.7,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0145,BR-PDG,MN-07,TB-PDG-09,2026-10-08 09:03:34,Dine-in,4,11.6,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0146,BR-PDG,MN-12,TB-PDG-04,2026-10-08 10:57:23,Dine-in,1,9.3,,
+ORD-0147,BR-BKT,MN-07,TB-BKT-03,2026-10-08 11:33:50,Dine-in,1,9.2,,
+ORD-0148,BR-BKT,MN-05,TB-BKT-07,2026-10-08 12:09:44,Dine-in,1,13.8,,
+ORD-0149,BR-PDG,MN-02,,2026-10-08 12:19:45,Takeaway,2,13.1,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0150,BR-PDG,MN-06,,2026-10-08 12:32:21,Takeaway,1,16.1,,
+ORD-0151,BR-PDG,MN-12,TB-PDG-05,2026-10-08 12:48:05,Dine-in,3,15.9,,
+ORD-0152,BR-BKT,MN-10,,2026-10-08 13:45:05,Takeaway,1,12.3,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0153,BR-PDG,MN-03,TB-PDG-08,2026-10-08 13:51:38,Dine-in,2,16.5,,
+ORD-0154,BR-BKT,MN-06,TB-BKT-03,2026-10-08 14:49:11,Dine-in,3,6.0,1,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0155,BR-BKT,MN-02,,2026-10-08 14:49:23,Takeaway,2,9.9,,
+ORD-0156,BR-BKT,MN-01,TB-BKT-01,2026-10-08 14:57:00,Dine-in,2,6.9,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0157,BR-PDG,MN-07,TB-PDG-02,2026-10-08 15:12:35,Dine-in,3,11.1,,
+ORD-0158,BR-PDG,MN-03,TB-PDG-09,2026-10-08 15:22:11,Dine-in,4,14.4,,
+ORD-0159,BR-PDG,MN-05,TB-PDG-04,2026-10-08 15:48:02,Dine-in,1,13.3,,
+ORD-0160,BR-PDG,MN-04,,2026-10-08 16:25:29,Takeaway,1,10.3,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0161,BR-PDG,MN-10,,2026-10-08 16:27:10,Takeaway,2,9.9,,
+ORD-0162,BR-BKT,MN-06,TB-BKT-08,2026-10-08 17:31:33,Dine-in,4,5.9,,
+ORD-0163,BR-PDG,MN-12,,2026-10-08 17:56:07,Takeaway,1,6.6,,
+ORD-0164,BR-PDG,MN-01,TB-PDG-05,2026-10-09 09:29:23,Dine-in,2,12.0,,
+ORD-0165,BR-BKT,MN-11,,2026-10-09 09:30:59,Takeaway,1,9.4,,
+ORD-0166,BR-PDG,MN-05,TB-PDG-05,2026-10-09 09:57:42,Dine-in,3,9.3,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0167,BR-BKT,MN-10,,2026-10-09 10:48:32,Takeaway,1,7.5,,
+ORD-0168,BR-BKT,MN-09,,2026-10-09 11:53:39,Takeaway,1,7.8,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0169,BR-PDG,MN-09,,2026-10-09 12:07:56,Takeaway,1,11.0,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0170,BR-BKT,MN-03,,2026-10-09 12:12:35,Takeaway,1,9.5,,
+ORD-0171,BR-PDG,MN-12,,2026-10-09 12:19:13,Takeaway,1,12.5,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0172,BR-PDG,MN-06,TB-PDG-08,2026-10-09 12:48:46,Dine-in,3,13.7,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0173,BR-BKT,MN-06,TB-BKT-09,2026-10-09 12:59:30,Dine-in,2,7.8,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0174,BR-BKT,MN-02,TB-BKT-10,2026-10-09 13:08:48,Dine-in,1,10.6,,
+ORD-0175,BR-PDG,MN-12,,2026-10-09 13:09:20,Takeaway,1,16.0,,
+ORD-0176,BR-BKT,MN-10,,2026-10-09 13:28:28,Takeaway,1,13.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0177,BR-BKT,MN-08,,2026-10-09 13:35:53,Takeaway,1,11.3,,
+ORD-0178,BR-PDG,MN-03,TB-PDG-02,2026-10-09 13:37:57,Dine-in,2,17.3,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0179,BR-PDG,MN-05,TB-PDG-02,2026-10-09 13:37:59,Dine-in,4,13.6,,
+ORD-0180,BR-PDG,MN-04,TB-PDG-07,2026-10-09 13:39:48,Dine-in,1,18.4,,
+ORD-0181,BR-BKT,MN-06,TB-BKT-04,2026-10-09 13:44:05,Dine-in,1,14.9,,
+ORD-0182,BR-BKT,MN-05,TB-BKT-04,2026-10-09 13:48:18,Dine-in,3,14.4,,
+ORD-0183,BR-BKT,MN-12,,2026-10-09 15:55:25,Takeaway,1,9.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0184,BR-PDG,MN-04,TB-PDG-01,2026-10-09 16:12:05,Dine-in,2,9.3,,
+ORD-0185,BR-PDG,MN-12,,2026-10-09 17:40:04,Takeaway,2,13.1,,
+ORD-0186,BR-PDG,MN-11,TB-PDG-06,2026-10-09 17:49:36,Dine-in,2,9.8,,
+ORD-0187,BR-BKT,MN-02,TB-BKT-10,2026-10-09 17:49:48,Dine-in,2,5.7,,
+ORD-0188,BR-PDG,MN-11,,2026-10-10 08:19:17,Takeaway,1,11.5,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0189,BR-BKT,MN-12,,2026-10-10 08:36:17,Takeaway,2,10.6,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0190,BR-PDG,MN-05,TB-PDG-04,2026-10-10 08:49:16,Dine-in,2,16.1,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0191,BR-BKT,MN-09,,2026-10-10 10:19:14,Takeaway,1,7.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0192,BR-BKT,MN-10,,2026-10-10 11:06:16,Takeaway,2,10.1,,
+ORD-0193,BR-BKT,MN-10,,2026-10-10 12:06:26,Takeaway,2,15.8,,
+ORD-0194,BR-BKT,MN-09,,2026-10-10 12:11:32,Takeaway,2,12.1,,
+ORD-0195,BR-PDG,MN-08,TB-PDG-02,2026-10-10 12:19:13,Dine-in,2,15.7,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0196,BR-BKT,MN-05,TB-BKT-09,2026-10-10 12:30:15,Dine-in,2,13.1,,
+ORD-0197,BR-PDG,MN-05,TB-PDG-03,2026-10-10 12:34:11,Dine-in,2,13.0,,
+ORD-0198,BR-PDG,MN-11,,2026-10-10 12:56:47,Takeaway,1,13.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0199,BR-PDG,MN-07,,2026-10-10 12:57:38,Takeaway,1,12.4,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0200,BR-BKT,MN-07,TB-BKT-10,2026-10-10 13:02:24,Dine-in,1,11.1,,
+ORD-0201,BR-BKT,MN-04,TB-BKT-08,2026-10-10 13:19:25,Dine-in,3,14.4,,
+ORD-0202,BR-PDG,MN-06,TB-PDG-09,2026-10-10 13:25:21,Dine-in,4,12.2,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0203,BR-PDG,MN-12,TB-PDG-09,2026-10-10 13:45:45,Dine-in,1,12.5,,
+ORD-0204,BR-BKT,MN-04,TB-BKT-05,2026-10-10 13:47:47,Dine-in,3,10.7,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0205,BR-BKT,MN-03,TB-BKT-02,2026-10-10 13:48:19,Dine-in,2,10.6,,
+ORD-0206,BR-PDG,MN-06,TB-PDG-06,2026-10-10 13:56:45,Dine-in,2,0.5,,
+ORD-0207,BR-PDG,MN-08,,2026-10-10 14:07:45,Takeaway,2,7.0,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0208,BR-PDG,MN-11,,2026-10-10 14:24:00,Takeaway,1,10.4,,
+ORD-0209,BR-BKT,MN-10,,2026-10-10 14:42:51,Takeaway,1,9.1,,
+ORD-0210,BR-PDG,MN-01,TB-PDG-01,2026-10-10 15:39:19,Dine-in,4,11.1,,
+ORD-0211,BR-BKT,MN-04,,2026-10-10 17:00:04,Takeaway,2,8.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0212,BR-BKT,MN-03,TB-BKT-04,2026-10-10 17:09:44,Dine-in,1,10.2,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0213,BR-PDG,MN-10,,2026-10-10 17:26:10,Takeaway,1,8.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0214,BR-PDG,MN-12,,2026-10-10 17:27:42,Takeaway,2,9.5,,
+ORD-0215,BR-PDG,MN-11,,2026-10-11 09:32:45,Takeaway,2,13.9,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0216,BR-PDG,MN-07,TB-PDG-02,2026-10-11 10:18:18,Dine-in,1,9.5,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0217,BR-PDG,MN-05,TB-PDG-07,2026-10-11 12:05:55,Dine-in,2,18.0,,
+ORD-0218,BR-BKT,MN-06,TB-BKT-07,2026-10-11 12:16:15,Dine-in,4,8.3,,
+ORD-0219,BR-PDG,MN-07,TB-PDG-01,2026-10-11 12:38:21,Dine-in,3,19.8,,
+ORD-0220,BR-PDG,MN-10,,2026-10-11 12:59:54,Takeaway,1,14.7,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0221,BR-BKT,MN-04,TB-BKT-01,2026-10-11 13:09:57,Dine-in,2,10.2,,
+ORD-0222,BR-PDG,MN-07,TB-PDG-08,2026-10-11 13:20:10,Dine-in,2,13.5,,
+ORD-0223,BR-PDG,MN-12,,2026-10-11 13:38:20,Takeaway,2,18.1,,
+ORD-0224,BR-PDG,MN-05,TB-PDG-04,2026-10-11 13:50:50,Dine-in,2,13.4,,
+ORD-0225,BR-PDG,MN-05,TB-PDG-03,2026-10-11 14:19:08,Dine-in,1,14.7,,
+ORD-0226,BR-PDG,MN-01,TB-PDG-10,2026-10-11 16:10:35,Dine-in,1,9.7,,
+ORD-0227,BR-PDG,MN-02,TB-PDG-02,2026-10-11 16:47:54,Dine-in,2,12.4,,
+ORD-0228,BR-PDG,MN-11,TB-PDG-01,2026-10-11 17:06:42,Dine-in,1,10.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0229,BR-BKT,MN-03,,2026-10-11 17:27:42,Takeaway,2,10.1,,
+ORD-0230,BR-PDG,MN-10,TB-PDG-07,2026-10-11 17:36:50,Dine-in,1,13.5,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0231,BR-PDG,MN-09,,2026-10-12 08:53:32,Takeaway,2,-3.0,,
+ORD-0232,BR-BKT,MN-02,TB-BKT-10,2026-10-12 09:39:08,Dine-in,2,10.7,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0233,BR-PDG,MN-06,TB-PDG-10,2026-10-12 12:01:34,Dine-in,1,11.1,,
+ORD-0234,BR-BKT,MN-06,TB-BKT-06,2026-10-12 12:19:26,Dine-in,1,14.6,,
+ORD-0235,BR-BKT,MN-03,TB-BKT-06,2026-10-12 12:24:31,Dine-in,1,7.7,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0236,BR-BKT,MN-03,TB-BKT-03,2026-10-12 12:27:03,Dine-in,2,13.3,,
+ORD-0237,BR-BKT,MN-04,,2026-10-12 12:36:36,Takeaway,2,11.8,,
+ORD-0238,BR-PDG,MN-02,TB-PDG-06,2026-10-12 12:43:34,Dine-in,2,13.4,,
+ORD-0239,BR-BKT,MN-05,TB-BKT-01,2026-10-12 13:01:23,Dine-in,2,9.8,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0240,BR-PDG,MN-06,TB-PDG-06,2026-10-12 13:09:11,Dine-in,1,18.2,,
+ORD-0241,BR-BKT,MN-10,,2026-10-12 13:21:12,Takeaway,2,11.5,,
+ORD-0242,BR-PDG,MN-06,TB-PDG-02,2026-10-12 13:32:44,Dine-in,2,17.6,,
+ORD-0243,BR-PDG,MN-07,TB-PDG-01,2026-10-12 14:30:23,Dine-in,3,12.8,,
+ORD-0244,BR-PDG,MN-06,TB-PDG-02,2026-10-12 14:34:04,Dine-in,4,13.4,,
+ORD-0245,BR-BKT,MN-07,TB-BKT-03,2026-10-12 15:19:41,Dine-in,1,7.9,,
+ORD-0246,BR-PDG,MN-07,TB-PDG-03,2026-10-12 15:23:51,Dine-in,4,11.1,,
+ORD-0247,BR-PDG,MN-12,,2026-10-12 16:38:46,Takeaway,1,12.4,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0248,BR-BKT,MN-05,TB-BKT-02,2026-10-12 16:39:31,Dine-in,1,8.8,,
+ORD-0249,BR-BKT,MN-07,TB-BKT-04,2026-10-13 08:11:52,Dine-in,1,8.5,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0250,BR-BKT,MN-02,TB-BKT-08,2026-10-13 09:36:05,Dine-in,3,8.5,,
+ORD-0251,BR-BKT,MN-07,TB-BKT-03,2026-10-13 10:51:38,Dine-in,2,8.3,,
+ORD-0252,BR-PDG,MN-03,,2026-10-13 10:54:37,Takeaway,1,11.2,,
+ORD-0253,BR-PDG,MN-02,TB-PDG-10,2026-10-13 12:02:39,Dine-in,1,15.7,,
+ORD-0254,BR-PDG,MN-09,TB-PDG-04,2026-10-13 12:20:17,Dine-in,2,13.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0255,BR-PDG,MN-11,TB-PDG-01,2026-10-13 12:24:03,Dine-in,3,10.9,,
+ORD-0256,BR-PDG,MN-06,TB-PDG-09,2026-10-13 12:44:58,Dine-in,2,17.1,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0257,BR-BKT,MN-02,TB-BKT-08,2026-10-13 13:23:29,Dine-in,2,13.6,,
+ORD-0258,BR-BKT,MN-11,,2026-10-13 13:41:56,Takeaway,2,14.5,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0259,BR-PDG,MN-11,TB-PDG-04,2026-10-13 13:44:29,Dine-in,1,12.8,,
+ORD-0260,BR-BKT,MN-08,,2026-10-13 13:48:04,Takeaway,1,13.7,,
+ORD-0261,BR-PDG,MN-06,TB-PDG-06,2026-10-13 13:52:22,Dine-in,2,14.8,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0262,BR-PDG,MN-02,TB-PDG-10,2026-10-13 14:05:59,Dine-in,2,14.0,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0263,BR-PDG,MN-06,TB-PDG-08,2026-10-13 14:20:08,Dine-in,2,9.5,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0264,BR-BKT,MN-11,,2026-10-13 14:53:40,Takeaway,1,8.0,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0265,BR-BKT,MN-07,TB-BKT-02,2026-10-13 16:38:51,Dine-in,3,6.0,,
+ORD-0266,BR-BKT,MN-01,TB-BKT-02,2026-10-13 17:54:51,Dine-in,2,10.2,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0267,BR-PDG,MN-10,TB-PDG-05,2026-10-14 08:35:18,Dine-in,4,8.4,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0268,BR-BKT,MN-03,,2026-10-14 08:54:45,Takeaway,1,11.4,,
+ORD-0269,BR-BKT,MN-10,,2026-10-14 09:10:19,Takeaway,2,6.9,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0270,BR-PDG,MN-11,TB-PDG-04,2026-10-14 09:17:28,Dine-in,2,7.5,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0271,BR-BKT,MN-04,,2026-10-14 10:06:13,Takeaway,1,7.4,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0272,BR-BKT,MN-08,,2026-10-14 10:33:09,Takeaway,1,9.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0273,BR-BKT,MN-10,,2026-10-14 10:48:04,Takeaway,2,7.4,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0274,BR-PDG,MN-03,TB-PDG-02,2026-10-14 11:01:11,Dine-in,3,15.3,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0275,BR-PDG,MN-03,TB-PDG-01,2026-10-14 11:09:03,Dine-in,2,12.6,,
+ORD-0276,BR-BKT,MN-07,TB-BKT-04,2026-10-14 11:48:07,Dine-in,3,9.2,,
+ORD-0277,BR-PDG,MN-01,TB-PDG-02,2026-10-14 12:11:01,Dine-in,1,13.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0278,BR-PDG,MN-03,TB-PDG-07,2026-10-14 12:17:22,Dine-in,2,13.4,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0279,BR-PDG,MN-07,TB-PDG-07,2026-10-14 13:10:38,Dine-in,2,10.3,,
+ORD-0280,BR-PDG,MN-01,TB-PDG-09,2026-10-14 13:24:41,Dine-in,3,11.1,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0281,BR-PDG,MN-02,,2026-10-14 13:41:07,Takeaway,1,11.4,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0282,BR-BKT,MN-04,,2026-10-14 13:52:16,Takeaway,2,8.9,,
+ORD-0283,BR-BKT,MN-11,,2026-10-14 13:52:44,Takeaway,1,,3,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0284,BR-PDG,MN-01,TB-PDG-07,2026-10-14 13:56:09,Dine-in,1,15.2,,
+ORD-0285,BR-PDG,MN-04,TB-PDG-05,2026-10-14 15:11:22,Dine-in,3,13.5,,
+ORD-0286,BR-PDG,MN-11,,2026-10-14 15:15:28,Takeaway,1,6.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0287,BR-PDG,MN-12,TB-PDG-01,2026-10-14 15:27:02,Dine-in,1,7.1,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0288,BR-PDG,MN-12,,2026-10-14 16:10:34,Takeaway,1,13.2,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0289,BR-PDG,MN-03,TB-PDG-08,2026-10-15 08:20:32,Dine-in,1,11.8,,
+ORD-0290,BR-BKT,MN-08,TB-BKT-10,2026-10-15 08:28:33,Dine-in,3,8.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0291,BR-PDG,MN-03,TB-PDG-05,2026-10-15 08:53:05,Dine-in,2,9.8,,
+ORD-0292,BR-PDG,MN-03,TB-PDG-04,2026-10-15 09:21:31,Dine-in,3,11.5,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0293,BR-BKT,MN-07,TB-BKT-07,2026-10-15 09:42:16,Dine-in,2,7.9,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0294,BR-PDG,MN-05,TB-PDG-04,2026-10-15 10:27:39,Dine-in,2,12.4,,
+ORD-0295,BR-PDG,MN-05,TB-PDG-09,2026-10-15 10:43:11,Dine-in,2,9.6,,
+ORD-0296,BR-BKT,MN-04,TB-BKT-06,2026-10-15 10:55:58,Dine-in,4,7.6,,
+ORD-0297,BR-PDG,MN-04,TB-PDG-07,2026-10-15 11:30:02,Dine-in,4,15.5,,
+ORD-0298,BR-PDG,MN-12,,2026-10-15 11:41:59,Takeaway,1,12.3,,
+ORD-0299,BR-PDG,MN-09,,2026-10-15 12:15:18,Takeaway,1,15.5,,
+ORD-0300,BR-BKT,MN-07,TB-BKT-01,2026-10-15 12:27:29,Dine-in,4,13.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0301,BR-PDG,MN-09,,2026-10-15 12:37:10,Takeaway,2,,,
+ORD-0302,BR-PDG,MN-05,TB-PDG-07,2026-10-15 12:39:29,Dine-in,1,14.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0303,BR-PDG,MN-06,TB-PDG-01,2026-10-15 13:01:37,Dine-in,3,17.2,,
+ORD-0304,BR-BKT,MN-06,TB-BKT-02,2026-10-15 13:05:12,Dine-in,1,12.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0305,BR-BKT,MN-09,,2026-10-15 13:27:01,Takeaway,1,6.1,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0306,BR-PDG,MN-01,TB-PDG-06,2026-10-15 13:28:22,Dine-in,2,,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0307,BR-BKT,MN-06,TB-BKT-04,2026-10-15 13:52:39,Dine-in,3,11.0,,
+ORD-0308,BR-BKT,MN-01,TB-BKT-01,2026-10-15 14:49:35,Dine-in,4,8.1,,
+ORD-0309,BR-BKT,MN-07,TB-BKT-01,2026-10-15 15:14:39,Dine-in,2,7.4,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0310,BR-BKT,MN-03,TB-BKT-08,2026-10-15 16:05:40,Dine-in,2,5.7,,
+ORD-0311,BR-PDG,MN-04,TB-PDG-04,2026-10-15 16:23:39,Dine-in,2,6.1,,
+ORD-0312,BR-BKT,MN-04,TB-BKT-06,2026-10-15 16:40:52,Dine-in,3,6.1,,
+ORD-0313,BR-BKT,MN-10,,2026-10-15 17:44:41,Takeaway,2,9.3,,
+ORD-0314,BR-BKT,MN-08,TB-BKT-06,2026-10-16 08:19:13,Dine-in,1,7.9,,
+ORD-0315,BR-BKT,MN-08,TB-BKT-07,2026-10-16 08:59:32,Dine-in,2,10.5,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0316,BR-PDG,MN-07,TB-PDG-08,2026-10-16 09:10:31,Dine-in,3,11.9,,
+ORD-0317,BR-BKT,MN-12,,2026-10-16 10:04:10,Takeaway,2,8.7,,
+ORD-0318,BR-PDG,MN-07,TB-PDG-06,2026-10-16 10:08:16,Dine-in,3,15.4,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0319,BR-PDG,MN-02,TB-PDG-04,2026-10-16 11:31:10,Dine-in,2,9.3,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0320,BR-PDG,MN-11,,2026-10-16 12:00:27,Takeaway,1,12.8,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0321,BR-PDG,MN-06,,2026-10-16 12:16:49,Takeaway,1,11.4,,
+ORD-0322,BR-BKT,MN-08,TB-BKT-09,2026-10-16 12:18:32,Dine-in,3,13.4,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0323,BR-BKT,MN-10,TB-BKT-03,2026-10-16 13:26:25,Dine-in,3,11.1,,
+ORD-0324,BR-PDG,MN-05,,2026-10-16 13:44:55,Takeaway,2,18.6,,
+ORD-0325,BR-PDG,MN-08,,2026-10-16 13:47:52,Takeaway,2,14.5,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0326,BR-PDG,MN-07,,2026-10-16 14:06:55,Takeaway,2,13.2,,
+ORD-0327,BR-BKT,MN-07,TB-BKT-04,2026-10-16 14:13:14,Dine-in,4,6.6,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0328,BR-PDG,MN-08,,2026-10-16 14:58:09,Takeaway,2,7.3,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0329,BR-BKT,MN-12,,2026-10-16 15:28:23,Takeaway,1,9.2,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0330,BR-BKT,MN-02,TB-BKT-03,2026-10-16 15:38:01,Dine-in,2,7.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0331,BR-BKT,MN-10,,2026-10-16 15:51:23,Takeaway,2,10.6,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0332,BR-BKT,MN-07,,2026-10-16 15:57:45,Takeaway,1,7.2,,
+ORD-0333,BR-PDG,MN-10,,2026-10-16 16:01:56,Takeaway,1,9.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0334,BR-PDG,MN-01,TB-PDG-06,2026-10-16 16:35:22,Dine-in,3,6.5,,
+ORD-0335,BR-PDG,MN-01,TB-PDG-02,2026-10-16 16:44:45,Dine-in,1,12.3,,
+ORD-0336,BR-PDG,MN-03,TB-PDG-09,2026-10-16 16:51:47,Dine-in,3,12.3,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0337,BR-PDG,MN-02,TB-PDG-03,2026-10-16 16:51:58,Dine-in,2,10.5,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0338,BR-BKT,MN-06,,2026-10-16 17:22:04,Takeaway,1,11.8,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0339,BR-PDG,MN-06,TB-PDG-08,2026-10-17 08:50:25,Dine-in,2,9.3,,
+ORD-0340,BR-PDG,MN-03,TB-PDG-03,2026-10-17 09:00:01,Dine-in,1,16.6,2,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0341,BR-PDG,MN-03,TB-PDG-05,2026-10-17 09:26:02,Dine-in,4,14.1,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0342,BR-PDG,MN-07,TB-PDG-07,2026-10-17 09:45:47,Dine-in,2,8.8,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0343,BR-BKT,MN-05,TB-BKT-05,2026-10-17 11:43:23,Dine-in,3,7.4,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0344,BR-PDG,MN-12,,2026-10-17 12:15:06,Takeaway,2,20.6,,
+ORD-0345,BR-BKT,MN-11,,2026-10-17 12:16:02,Takeaway,2,13.9,,
+ORD-0346,BR-BKT,MN-08,TB-BKT-07,2026-10-17 12:17:42,Dine-in,2,14.2,,
+ORD-0347,BR-BKT,MN-06,TB-BKT-02,2026-10-17 12:31:30,Dine-in,4,11.0,,
+ORD-0348,BR-PDG,MN-12,TB-PDG-08,2026-10-17 12:36:59,Dine-in,2,19.0,,
+ORD-0349,BR-PDG,MN-02,TB-PDG-01,2026-10-17 12:40:35,Dine-in,2,20.3,,
+ORD-0350,BR-PDG,MN-08,,2026-10-17 12:49:57,Takeaway,1,15.9,,
+ORD-0351,BR-PDG,MN-09,,2026-10-17 13:28:34,Takeaway,1,15.5,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0352,BR-PDG,MN-08,,2026-10-17 13:37:34,Takeaway,1,12.3,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0353,BR-PDG,MN-10,,2026-10-17 13:42:39,TAKEAWAY,2,12.3,,
+ORD-0354,BR-BKT,MN-09,,2026-10-17 13:45:19,Takeaway,2,12.9,,
+ORD-0355,BR-BKT,MN-08,TB-BKT-06,2026-10-17 14:06:11,Dine-in,4,7.4,,
+ORD-0356,BR-BKT,MN-04,,2026-10-17 16:11:57,Takeaway,1,7.3,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0357,BR-PDG,MN-06,TB-PDG-01,2026-10-17 17:56:55,Dine-in,3,11.7,,
+ORD-0358,BR-PDG,MN-02,TB-PDG-01,2026-10-18 08:40:20,Dine-in,1,11.7,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0359,BR-BKT,MN-11,,2026-10-18 09:05:30,TAKEAWAY,1,8.3,,
+ORD-0360,BR-PDG,MN-04,TB-PDG-10,2026-10-18 09:57:10,Dine-in,2,12.3,,
+ORD-0361,BR-BKT,MN-09,,2026-10-18 10:49:38,Takeaway,1,11.0,,
+ORD-0362,BR-PDG,MN-11,TB-PDG-05,2026-10-18 11:47:41,Dine-in,3,12.1,,
+ORD-0363,BR-PDG,MN-03,TB-PDG-01,2026-10-18 12:16:14,Dine-in,3,14.3,,
+ORD-0364,BR-PDG,MN-10,,2026-10-18 12:28:50,Takeaway,2,14.6,,
+ORD-0365,BR-BKT,MN-03,TB-BKT-05,2026-10-18 12:31:32,Dine-in,2,12.1,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0366,BR-PDG,MN-09,,2026-10-18 13:20:37,TAKEAWAY,2,13.9,,
+ORD-0367,BR-PDG,MN-08,,2026-10-18 13:30:32,Takeaway,2,12.7,,
+ORD-0368,BR-PDG,MN-09,,2026-10-18 13:45:29,Takeaway,1,12.5,3,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0369,BR-BKT,MN-01,TB-BKT-02,2026-10-18 13:49:42,Dine-in,1,10.5,,
+ORD-0370,BR-BKT,MN-09,,2026-10-18 13:59:48,Takeaway,2,12.7,,
+ORD-0371,BR-BKT,MN-07,,2026-10-18 14:08:58,Takeaway,1,7.3,,
+ORD-0372,BR-PDG,MN-10,,2026-10-18 14:40:02,Takeaway,1,11.0,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0373,BR-PDG,MN-10,,2026-10-18 15:15:30,Takeaway,1,13.4,,
+ORD-0374,BR-BKT,MN-07,TB-BKT-02,2026-10-18 16:24:29,Dine-in,2,10.5,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0375,BR-PDG,MN-05,TB-PDG-04,2026-10-18 17:08:19,Dine-in,2,7.9,,
+ORD-0376,BR-PDG,MN-06,,2026-10-18 17:39:09,Takeaway,1,11.3,,
+ORD-0377,BR-PDG,MN-09,,2026-10-19 08:03:57,Takeaway,1,10.4,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0378,BR-PDG,MN-06,TB-PDG-05,2026-10-19 10:06:16,Dine-in,1,8.7,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0379,BR-BKT,MN-09,TB-BKT-04,2026-10-19 10:43:59,Dine-in,1,8.5,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0380,BR-BKT,MN-11,,2026-10-19 12:23:02,Takeaway,1,8.1,,
+ORD-0381,BR-BKT,MN-04,TB-BKT-04,2026-10-19 12:23:24,Dine-in,1,9.4,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0382,BR-PDG,MN-02,TB-PDG-02,2026-10-19 12:23:54,Dine-in,1,11.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0383,BR-PDG,MN-02,TB-PDG-10,2026-10-19 12:24:35,Dine-in,1,12.5,,
+ORD-0384,BR-PDG,MN-05,TB-PDG-01,2026-10-19 13:08:17,Dine-in,2,8.8,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0385,BR-BKT,MN-12,,2026-10-19 13:15:36,Takeaway,1,12.8,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0386,BR-PDG,MN-04,TB-PDG-08,2026-10-19 13:39:05,Dine-in,1,12.3,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0387,BR-PDG,MN-02,TB-PDG-01,2026-10-19 13:44:16,Dine-in,1,14.2,,
+ORD-0388,BR-PDG,MN-10,TB-PDG-05,2026-10-19 13:57:44,Dine-in,1,12.1,,
+ORD-0389,BR-PDG,MN-01,TB-PDG-04,2026-10-19 14:12:44,Dine-in,2,8.8,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0390,BR-BKT,MN-10,,2026-10-19 14:17:11,Takeaway,2,,,
+ORD-0391,BR-PDG,MN-06,TB-PDG-03,2026-10-19 14:46:22,Dine-in,1,11.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0392,BR-PDG,MN-09,,2026-10-19 15:11:33,Takeaway,2,10.5,,
+ORD-0393,BR-PDG,MN-03,TB-PDG-04,2026-10-19 15:12:50,Dine-in,2,5.8,,
+ORD-0394,BR-BKT,MN-04,TB-BKT-03,2026-10-19 15:44:36,Dine-in,3,10.6,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0395,BR-BKT,MN-10,,2026-10-19 15:53:18,Takeaway,1,6.8,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0396,BR-PDG,MN-12,,2026-10-19 15:58:44,Takeaway,1,11.4,,
+ORD-0397,BR-PDG,MN-01,TB-PDG-09,2026-10-20 08:07:32,Dine-in,3,7.3,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0398,BR-PDG,MN-07,TB-PDG-02,2026-10-20 08:42:37,Dine-in,2,8.1,,
+ORD-0399,BR-BKT,MN-02,TB-BKT-04,2026-10-20 09:15:26,Dine-in,1,8.1,,
+ORD-0400,BR-PDG,MN-03,TB-PDG-03,2026-10-20 09:17:49,Dine-in,3,14.0,,
+ORD-0401,BR-PDG,MN-09,,2026-10-20 09:25:53,Takeaway,1,11.5,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0402,BR-BKT,MN-09,,2026-10-20 09:45:03,Takeaway,1,,,
+ORD-0403,BR-PDG,MN-07,,2026-10-20 10:35:09,Takeaway,1,6.9,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0404,BR-BKT,MN-08,,2026-10-20 10:55:16,Takeaway,2,7.8,,
+ORD-0405,BR-PDG,MN-12,,2026-10-20 12:06:14,Takeaway,2,15.1,,
+ORD-0406,BR-PDG,MN-01,TB-PDG-10,2026-10-20 12:08:35,Dine-in,2,11.2,,
+ORD-0407,BR-BKT,MN-05,TB-BKT-08,2026-10-20 12:23:32,Dine-in,2,13.3,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0408,BR-BKT,MN-04,TB-BKT-10,2026-10-20 12:28:12,Dine-in,2,13.2,,
+ORD-0409,BR-BKT,MN-10,TB-BKT-03,2026-10-20 12:39:26,Dine-in,1,10.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0410,BR-BKT,MN-06,TB-BKT-03,2026-10-20 12:52:30,Dine-in,2,11.1,,
+ORD-0411,BR-PDG,MN-11,TB-PDG-03,2026-10-20 13:14:06,Dine-in,4,13.8,,
+ORD-0412,BR-PDG,MN-12,TB-PDG-08,2026-10-20 13:39:16,Dine-in,3,14.1,,
+ORD-0413,BR-PDG,MN-09,,2026-10-20 15:20:54,Takeaway,2,12.4,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0414,BR-PDG,MN-07,TB-PDG-01,2026-10-20 15:23:40,Dine-in,2,12.6,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0415,BR-BKT,MN-01,TB-BKT-02,2026-10-20 15:59:10,Dine-in,1,9.7,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0416,BR-BKT,MN-01,TB-BKT-08,2026-10-20 17:07:40,Dine-in,2,,,
+ORD-0417,BR-PDG,MN-01,TB-PDG-06,2026-10-21 09:44:18,Dine-in,1,9.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0418,BR-BKT,MN-01,TB-BKT-08,2026-10-21 11:04:13,Dine-in,1,8.2,,
+ORD-0419,BR-BKT,MN-05,TB-BKT-04,2026-10-21 11:38:49,Dine-in,2,6.8,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0420,BR-PDG,MN-04,TB-PDG-08,2026-10-21 11:39:21,Dine-in,3,10.1,,
+ORD-0421,BR-BKT,MN-09,,2026-10-21 12:20:33,Takeaway,1,15.5,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0422,BR-PDG,MN-08,,2026-10-21 12:27:16,Takeaway,1,13.6,,
+ORD-0423,BR-BKT,MN-01,TB-BKT-01,2026-10-21 12:56:18,Dine-in,2,8.8,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0424,BR-PDG,MN-10,,2026-10-21 13:16:30,Takeaway,1,16.5,,
+ORD-0425,BR-BKT,MN-12,,2026-10-21 13:18:19,Takeaway,1,10.0,,
+ORD-0426,BR-PDG,MN-04,TB-PDG-09,2026-10-21 13:40:29,Dine-in,3,13.0,,
+ORD-0427,BR-PDG,MN-06,TB-PDG-08,2026-10-21 13:45:16,Dine-in,4,16.2,,
+ORD-0428,BR-PDG,MN-10,,2026-10-21 13:53:24,Takeaway,1,16.7,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0429,BR-BKT,MN-04,TB-BKT-02,2026-10-21 14:01:25,Dine-in,2,7.2,,
+ORD-0430,BR-BKT,MN-08,,2026-10-21 14:05:42,Takeaway,1,8.5,,
+ORD-0431,BR-PDG,MN-10,,2026-10-21 14:12:52,Takeaway,1,11.9,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0432,BR-PDG,MN-11,TB-PDG-09,2026-10-21 14:13:07,Dine-in,3,9.7,,
+ORD-0433,BR-PDG,MN-01,TB-PDG-08,2026-10-21 14:59:57,Dine-in,1,11.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0434,BR-BKT,MN-11,TB-BKT-09,2026-10-21 15:24:09,Dine-in,1,10.8,,
+ORD-0435,BR-PDG,MN-01,TB-PDG-08,2026-10-21 16:02:05,Dine-in,3,10.7,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0436,BR-PDG,MN-12,,2026-10-22 08:24:11,Takeaway,2,10.5,,
+ORD-0437,BR-BKT,MN-01,TB-BKT-07,2026-10-22 11:08:03,Dine-in,1,9.3,,
+ORD-0438,BR-BKT,MN-05,TB-BKT-07,2026-10-22 11:17:13,Dine-in,3,10.9,,
+ORD-0439,BR-BKT,MN-11,,2026-10-22 11:33:15,Takeaway,1,9.9,,
+ORD-0440,BR-PDG,MN-03,TB-PDG-09,2026-10-22 11:40:08,Dine-in,2,7.5,,
+ORD-0441,BR-PDG,MN-05,,2026-10-22 11:49:23,Takeaway,2,12.4,,
+ORD-0442,BR-PDG,MN-04,TB-PDG-02,2026-10-22 11:55:46,Dine-in,3,12.5,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0443,BR-BKT,MN-07,TB-BKT-08,2026-10-22 12:32:40,Dine-in,2,10.6,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0444,BR-BKT,MN-07,TB-BKT-02,2026-10-22 12:44:43,Dine-in,3,14.9,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0445,BR-BKT,MN-08,,2026-10-22 13:05:09,Takeaway,2,12.0,3,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0446,BR-BKT,MN-03,TB-BKT-10,2026-10-22 13:16:50,Dine-in,2,12.0,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0447,BR-PDG,MN-06,TB-PDG-03,2026-10-22 13:23:58,Dine-in,2,120.0,1,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0448,BR-PDG,MN-03,TB-PDG-09,2026-10-22 13:26:22,Dine-in,3,10.3,,
+ORD-0449,BR-PDG,MN-06,,2026-10-22 13:37:56,Takeaway,1,12.8,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0450,BR-BKT,MN-03,,2026-10-22 13:42:02,Takeaway,1,11.3,,
+ORD-0451,BR-PDG,MN-08,TB-PDG-06,2026-10-22 13:50:45,Dine-in,3,16.5,,
+ORD-0452,BR-PDG,MN-05,TB-PDG-10,2026-10-22 14:04:22,Dine-in,1,8.8,,
+ORD-0453,BR-PDG,MN-12,TB-PDG-07,2026-10-22 14:31:53,Dine-in,1,,,
+ORD-0454,BR-BKT,MN-10,TB-BKT-02,2026-10-22 16:20:32,Dine-in,2,8.3,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0455,BR-PDG,MN-07,TB-PDG-07,2026-10-22 17:19:33,Dine-in,4,7.0,,
+ORD-0456,BR-BKT,MN-09,TB-BKT-07,2026-10-22 17:59:48,Dine-in,3,7.4,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0457,BR-PDG,MN-12,,2026-10-23 08:31:49,Takeaway,1,11.0,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0458,BR-BKT,MN-01,,2026-10-23 08:39:12,Takeaway,1,6.9,,
+ORD-0459,BR-PDG,MN-04,TB-PDG-05,2026-10-23 09:13:00,Dine-in,1,10.4,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0460,BR-BKT,MN-01,TB-BKT-06,2026-10-23 10:20:31,Dine-in,2,9.7,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0461,BR-PDG,MN-07,TB-PDG-03,2026-10-23 10:23:01,Dine-in,3,,,
+ORD-0462,BR-BKT,MN-06,,2026-10-23 10:26:55,Takeaway,1,8.8,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0463,BR-PDG,MN-06,TB-PDG-05,2026-10-23 11:18:27,Dine-in,3,11.0,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0464,BR-BKT,MN-03,TB-BKT-01,2026-10-23 12:13:59,Dine-in,2,7.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0465,BR-PDG,MN-01,,2026-10-23 12:14:39,Takeaway,2,15.1,,
+ORD-0466,BR-BKT,MN-01,,2026-10-23 12:35:15,Takeaway,2,16.4,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0467,BR-BKT,MN-06,TB-BKT-10,2026-10-23 12:41:00,Dine-in,1,10.3,,
+ORD-0468,BR-PDG,MN-04,,2026-10-23 13:36:36,Takeaway,1,12.9,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0469,BR-PDG,MN-01,TB-PDG-07,2026-10-23 14:27:35,Dine-in,3,9.4,,
+ORD-0470,BR-BKT,MN-09,,2026-10-23 15:15:30,Takeaway,2,8.9,,
+ORD-0471,BR-PDG,MN-07,TB-PDG-07,2026-10-23 15:57:16,Dine-in,1,9.8,,
+ORD-0472,BR-PDG,MN-03,TB-PDG-01,2026-10-23 16:56:08,Dine-in,3,9.5,,
+ORD-0473,BR-BKT,MN-08,,2026-10-23 17:17:21,Takeaway,2,6.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0474,BR-BKT,MN-06,TB-BKT-08,2026-10-23 17:34:44,Dine-in,2,8.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0475,BR-PDG,MN-02,TB-PDG-07,2026-10-23 17:43:40,Dine-in,3,9.9,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0476,BR-BKT,MN-02,TB-BKT-02,2026-10-23 17:55:39,Dine-in,2,10.2,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0477,BR-BKT,MN-03,TB-BKT-01,2026-10-24 08:03:40,Dine-in,1,11.4,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0478,BR-PDG,MN-03,TB-PDG-06,2026-10-24 08:10:04,Dine-in,4,13.1,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0479,BR-BKT,MN-04,,2026-10-24 08:55:51,Takeaway,1,8.0,,
+ORD-0480,BR-BKT,MN-05,TB-BKT-05,2026-10-24 09:47:15,Dine-in,3,9.1,,
+ORD-0481,BR-PDG,MN-04,TB-PDG-02,2026-10-24 09:50:39,Dine-in,3,7.6,,
+ORD-0482,BR-PDG,MN-03,TB-PDG-10,2026-10-24 10:00:33,Dine-in,2,11.8,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0483,BR-PDG,MN-09,TB-PDG-08,2026-10-24 10:17:26,Dine-in,1,10.4,,
+ORD-0484,BR-BKT,MN-03,TB-BKT-10,2026-10-24 10:38:41,Dine-in,2,10.2,,
+ORD-0485,BR-PDG,MN-07,TB-PDG-08,2026-10-24 12:18:20,Dine-in,2,17.3,,
+ORD-0486,BR-PDG,MN-07,TB-PDG-09,2026-10-24 12:31:56,Dine-in,4,19.2,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0487,BR-PDG,MN-04,TB-PDG-02,2026-10-24 12:32:01,Dine-in,1,17.1,,
+ORD-0488,BR-BKT,MN-02,TB-BKT-09,2026-10-24 13:25:24,Dine-in,2,11.6,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0489,BR-PDG,MN-06,TB-PDG-08,2026-10-24 13:26:24,Dine-in,2,13.9,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0490,BR-PDG,MN-10,TB-PDG-02,2026-10-24 13:34:56,Dine-in,2,12.4,,
+ORD-0491,BR-BKT,MN-02,TB-BKT-04,2026-10-24 13:46:28,Dine-in,3,13.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0492,BR-PDG,MN-04,TB-PDG-03,2026-10-24 13:52:41,Dine-in,2,10.9,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0493,BR-PDG,MN-10,TB-PDG-06,2026-10-24 13:59:16,Dine-in,2,13.5,,
+ORD-0494,BR-PDG,MN-09,,2026-10-24 14:23:34,Takeaway,1,8.6,,
+ORD-0495,BR-PDG,MN-06,TB-PDG-01,2026-10-24 15:26:33,Dine-in,1,11.6,,
+ORD-0496,BR-PDG,MN-04,TB-PDG-06,2026-10-24 16:12:54,Dine-in,1,9.1,,
+ORD-0497,BR-PDG,MN-06,TB-PDG-06,2026-10-24 17:26:16,Dine-in,4,12.7,,
+ORD-0498,BR-BKT,MN-08,,2026-10-24 17:58:35,Takeaway,2,8.3,,
+ORD-0499,BR-PDG,MN-03,TB-PDG-04,2026-10-25 08:35:05,Dine-in,4,11.5,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0500,BR-BKT,MN-09,,2026-10-25 09:08:13,Takeaway,1,7.5,,
+ORD-0501,BR-BKT,MN-08,,2026-10-25 09:40:00,Takeaway,1,10.3,,
+ORD-0502,BR-PDG,MN-09,,2026-10-25 09:55:58,Takeaway,2,12.3,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0503,BR-PDG,MN-05,TB-PDG-04,2026-10-25 10:18:10,Dine-in,2,12.3,,
+ORD-0504,BR-PDG,MN-02,TB-PDG-08,2026-10-25 10:33:42,Dine-in,2,11.6,,
+ORD-0505,BR-BKT,MN-06,TB-BKT-07,2026-10-25 11:33:40,Dine-in,2,7.9,2,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0506,BR-PDG,MN-09,TB-PDG-05,2026-10-25 12:16:51,Dine-in,2,18.1,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0507,BR-PDG,MN-04,,2026-10-25 12:19:15,Takeaway,2,21.2,,
+ORD-0508,BR-BKT,MN-01,TB-BKT-02,2026-10-25 12:20:02,Dine-in,2,11.4,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0509,BR-PDG,MN-07,,2026-10-25 12:23:51,Takeaway,2,17.1,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0510,BR-PDG,MN-09,,2026-10-25 12:33:45,Takeaway,1,19.9,,
+ORD-0511,BR-PDG,MN-02,TB-PDG-03,2026-10-25 12:41:57,Dine-in,3,15.6,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0512,BR-BKT,MN-08,TB-BKT-06,2026-10-25 12:58:12,Dine-in,3,8.5,,
+ORD-0513,BR-PDG,MN-06,,2026-10-25 13:01:35,Takeaway,1,16.9,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0514,BR-PDG,MN-09,TB-PDG-05,2026-10-25 13:07:52,DINE-IN,3,18.4,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0515,BR-BKT,MN-09,TB-BKT-09,2026-10-25 13:17:00,Dine-in,1,12.7,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0516,BR-PDG,MN-08,,2026-10-25 13:21:58,Takeaway,2,17.4,,
+ORD-0517,BR-PDG,MN-02,TB-PDG-05,2026-10-25 13:24:26,Dine-in,2,15.1,,
+ORD-0518,BR-PDG,MN-05,TB-PDG-04,2026-10-25 13:41:59,Dine-in,2,14.9,,
+ORD-0519,BR-BKT,MN-06,TB-BKT-08,2026-10-25 13:44:05,Dine-in,1,6.8,,
+ORD-0520,BR-BKT,MN-08,TB-BKT-04,2026-10-25 13:45:28,Dine-in,2,14.4,,
+ORD-0521,BR-BKT,MN-07,TB-BKT-01,2026-10-25 14:24:10,Dine-in,3,10.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0522,BR-BKT,MN-02,TB-BKT-03,2026-10-25 15:18:53,Dine-in,3,5.3,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0523,BR-PDG,MN-03,TB-PDG-02,2026-10-25 15:21:40,Dine-in,2,10.5,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0524,BR-BKT,MN-02,,2026-10-25 15:45:00,Takeaway,1,11.8,,
+ORD-0525,BR-PDG,MN-02,TB-PDG-01,2026-10-25 15:53:32,Dine-in,3,9.3,,
+ORD-0526,BR-PDG,MN-02,TB-PDG-03,2026-10-25 16:17:23,Dine-in,2,10.8,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0527,BR-PDG,MN-08,TB-PDG-03,2026-10-25 16:34:15,Dine-in,2,7.7,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0528,BR-PDG,MN-06,TB-PDG-04,2026-10-25 16:51:07,Dine-in,3,11.3,3,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0529,BR-PDG,MN-10,,2026-10-25 17:42:52,Takeaway,2,10.2,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0530,BR-BKT,MN-03,TB-BKT-03,2026-10-26 08:26:58,Dine-in,2,9.5,,
+ORD-0531,BR-PDG,MN-11,,2026-10-26 09:31:51,Takeaway,2,10.7,,
+ORD-0532,BR-BKT,MN-03,TB-BKT-08,2026-10-26 09:40:41,Dine-in,1,8.3,,
+ORD-0533,BR-PDG,MN-06,TB-PDG-06,2026-10-26 10:45:04,Dine-in,1,10.8,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0534,BR-PDG,MN-03,TB-PDG-08,2026-10-26 11:49:09,Dine-in,2,7.4,,
+ORD-0535,BR-PDG,MN-04,,2026-10-26 12:12:09,Takeaway,2,18.0,,
+ORD-0536,BR-PDG,MN-07,TB-PDG-06,2026-10-26 12:13:24,Dine-in,2,15.8,,
+ORD-0537,BR-PDG,MN-02,TB-PDG-03,2026-10-26 12:48:22,Dine-in,2,14.4,,
+ORD-0538,BR-PDG,MN-08,,2026-10-26 12:55:04,Takeaway,1,15.0,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0539,BR-PDG,MN-06,,2026-10-26 12:58:54,Takeaway,1,15.3,3,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0540,BR-PDG,MN-04,TB-PDG-04,2026-10-26 13:06:18,Dine-in,4,13.3,,
+ORD-0541,BR-PDG,MN-08,,2026-10-26 13:35:08,Takeaway,1,14.6,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0542,BR-BKT,MN-06,TB-BKT-10,2026-10-26 14:47:14,Dine-in,3,10.3,,
+ORD-0543,BR-PDG,MN-06,TB-PDG-07,2026-10-26 14:49:55,Dine-in,3,7.1,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0544,BR-BKT,MN-06,TB-BKT-06,2026-10-26 15:31:18,Dine-in,3,7.6,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0545,BR-BKT,MN-05,TB-BKT-07,2026-10-26 16:10:20,Dine-in,3,8.1,,
+ORD-0546,BR-PDG,MN-01,TB-PDG-07,2026-10-26 16:12:25,Dine-in,1,11.6,,
+ORD-0547,BR-PDG,MN-02,TB-PDG-05,2026-10-26 16:33:07,Dine-in,2,14.6,2,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0548,BR-BKT,MN-09,,2026-10-26 16:45:11,Takeaway,1,10.2,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0549,BR-BKT,MN-09,TB-BKT-08,2026-10-26 17:25:07,Dine-in,3,5.5,,
+ORD-0550,BR-PDG,MN-01,TB-PDG-03,2026-10-26 17:34:38,Dine-in,2,7.1,,
+ORD-0551,BR-PDG,MN-12,,2026-10-27 08:00:03,Takeaway,1,8.6,,
+ORD-0552,BR-BKT,MN-07,TB-BKT-03,2026-10-27 08:46:41,Dine-in,2,6.8,,
+ORD-0553,BR-BKT,MN-02,TB-BKT-02,2026-10-27 08:51:13,Dine-in,1,7.3,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0554,BR-BKT,MN-01,TB-BKT-06,2026-10-27 09:03:09,Dine-in,3,9.8,,
+ORD-0555,BR-PDG,MN-09,TB-PDG-04,2026-10-27 09:07:19,Dine-in,2,9.0,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0556,BR-BKT,MN-09,,2026-10-27 09:27:50,Takeaway,1,8.6,,
+ORD-0557,BR-PDG,MN-02,TB-PDG-03,2026-10-27 10:54:47,Dine-in,1,10.8,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0558,BR-PDG,MN-04,TB-PDG-09,2026-10-27 12:44:47,Dine-in,4,15.9,,
+ORD-0559,BR-PDG,MN-01,TB-PDG-03,2026-10-27 13:14:24,Dine-in,2,18.0,2,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0560,BR-PDG,MN-04,TB-PDG-01,2026-10-27 13:16:50,Dine-in,1,15.2,2,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0561,BR-BKT,MN-04,TB-BKT-09,2026-10-27 13:28:11,Dine-in,3,11.5,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0562,BR-PDG,MN-03,TB-PDG-05,2026-10-27 13:28:26,Dine-in,2,15.6,,
+ORD-0563,BR-BKT,MN-02,TB-BKT-06,2026-10-27 14:29:37,Dine-in,3,10.7,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0564,BR-BKT,MN-12,,2026-10-27 14:34:32,Takeaway,1,7.6,,
+ORD-0565,BR-PDG,MN-10,,2026-10-27 15:31:55,Takeaway,1,10.2,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0566,BR-BKT,MN-09,,2026-10-27 15:41:47,Takeaway,2,8.5,,
+ORD-0567,BR-BKT,MN-07,TB-BKT-04,2026-10-27 16:09:27,Dine-in,2,9.6,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0568,BR-PDG,MN-08,,2026-10-27 17:23:20,Takeaway,1,14.5,,
+ORD-0569,BR-PDG,MN-06,TB-PDG-10,2026-10-27 17:35:21,Dine-in,2,13.0,,
+ORD-0570,BR-BKT,MN-10,,2026-10-28 09:58:41,Takeaway,2,11.8,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0571,BR-BKT,MN-08,,2026-10-28 10:06:12,Takeaway,1,8.4,,
+ORD-0572,BR-PDG,MN-03,TB-PDG-06,2026-10-28 10:09:12,Dine-in,2,10.6,,
+ORD-0573,BR-PDG,MN-01,TB-PDG-01,2026-10-28 11:15:26,Dine-in,2,14.0,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0574,BR-BKT,MN-02,TB-BKT-06,2026-10-28 12:02:36,Dine-in,2,9.6,,
+ORD-0575,BR-PDG,MN-11,,2026-10-28 12:03:10,Takeaway,1,14.0,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0576,BR-BKT,MN-11,,2026-10-28 12:03:50,Takeaway,1,10.1,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0577,BR-PDG,MN-07,TB-PDG-06,2026-10-28 12:05:10,Dine-in,3,16.2,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0578,BR-BKT,MN-12,,2026-10-28 12:16:39,Takeaway,2,8.3,,
+ORD-0579,BR-PDG,MN-10,,2026-10-28 12:44:48,Takeaway,1,16.0,,
+ORD-0580,BR-BKT,MN-08,,2026-10-28 12:58:15,Takeaway,2,13.1,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0581,BR-BKT,MN-06,TB-BKT-01,2026-10-28 13:18:04,Dine-in,3,11.3,,
+ORD-0582,BR-PDG,MN-06,,2026-10-28 13:59:36,Takeaway,2,16.4,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0583,BR-BKT,MN-02,TB-BKT-05,2026-10-28 14:30:02,Dine-in,4,6.9,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0584,BR-PDG,MN-04,TB-PDG-04,2026-10-28 14:37:10,Dine-in,2,9.1,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0585,BR-PDG,MN-02,TB-PDG-02,2026-10-28 15:04:03,Dine-in,3,6.9,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0586,BR-BKT,MN-07,TB-BKT-07,2026-10-29 08:02:38,Dine-in,1,10.0,,
+ORD-0587,BR-PDG,MN-04,,2026-10-29 08:25:07,Takeaway,1,10.8,,
+ORD-0588,BR-BKT,MN-11,TB-BKT-04,2026-10-29 08:42:52,Dine-in,3,7.3,,
+ORD-0589,BR-BKT,MN-04,TB-BKT-01,2026-10-29 11:24:50,Dine-in,3,8.0,,
+ORD-0590,BR-PDG,MN-06,,2026-10-29 12:06:56,Takeaway,2,14.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0591,BR-BKT,MN-12,,2026-10-29 12:10:19,Takeaway,1,12.9,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0592,BR-PDG,MN-07,TB-PDG-05,2026-10-29 12:19:19,Dine-in,1,16.5,,
+ORD-0593,BR-PDG,MN-05,,2026-10-29 12:21:44,Takeaway,1,18.1,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0594,BR-PDG,MN-11,,2026-10-29 12:29:48,Takeaway,1,15.4,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0595,BR-PDG,MN-06,,2026-10-29 12:33:59,Takeaway,2,15.0,4,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0596,BR-BKT,MN-01,TB-BKT-06,2026-10-29 12:58:43,Dine-in,2,7.6,,
+ORD-0597,BR-BKT,MN-04,,2026-10-29 13:04:40,Takeaway,1,15.3,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0598,BR-PDG,MN-07,,2026-10-29 13:22:42,Takeaway,2,17.1,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."
+ORD-0599,BR-PDG,MN-01,TB-PDG-05,2026-10-29 13:27:40,Dine-in,3,18.8,2,"Pelayanan lambat padahal harga premium, steak datang kurang hangat."
+ORD-0600,BR-BKT,MN-01,TB-BKT-07,2026-10-29 13:28:06,Dine-in,2,14.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0601,BR-PDG,MN-02,TB-PDG-07,2026-10-29 13:31:17,Dine-in,2,10.7,,
+ORD-0602,BR-PDG,MN-08,,2026-10-29 13:46:41,Takeaway,1,16.7,,
+ORD-0603,BR-PDG,MN-09,,2026-10-29 14:08:04,Takeaway,1,7.4,,
+ORD-0604,BR-PDG,MN-04,TB-PDG-06,2026-10-29 16:37:31,Dine-in,1,8.0,,
+ORD-0605,BR-BKT,MN-05,TB-BKT-06,2026-10-29 16:39:23,Dine-in,4,5.9,,
+ORD-0606,BR-PDG,MN-01,TB-PDG-03,2026-10-29 16:58:32,Dine-in,2,7.7,,
+ORD-0607,BR-BKT,MN-03,TB-BKT-04,2026-10-30 08:54:48,Dine-in,1,10.1,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0608,BR-PDG,MN-07,,2026-10-30 10:02:18,Takeaway,2,9.0,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0609,BR-PDG,MN-08,TB-PDG-02,2026-10-30 10:05:42,Dine-in,2,10.5,,
+ORD-0610,BR-BKT,MN-11,,2026-10-30 10:58:06,Takeaway,2,8.8,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0611,BR-BKT,MN-03,TB-BKT-08,2026-10-30 11:00:23,Dine-in,2,10.5,,
+ORD-0612,BR-BKT,MN-01,TB-BKT-10,2026-10-30 11:17:20,Dine-in,3,6.9,,
+ORD-0613,BR-PDG,MN-05,TB-PDG-06,2026-10-30 11:27:50,Dine-in,1,9.9,,
+ORD-0614,BR-PDG,MN-01,TB-PDG-05,2026-10-30 11:29:10,Dine-in,2,12.1,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0615,BR-PDG,MN-10,,2026-10-30 12:07:05,Takeaway,1,17.3,,
+ORD-0616,BR-BKT,MN-04,TB-BKT-03,2026-10-30 12:20:44,Dine-in,3,6.8,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0617,BR-BKT,MN-02,,2026-10-30 12:33:45,Takeaway,1,12.9,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0618,BR-PDG,MN-07,,2026-10-30 12:43:04,Takeaway,2,13.7,,
+ORD-0619,BR-PDG,MN-11,,2026-10-30 12:51:38,Takeaway,1,10.9,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0620,BR-PDG,MN-09,,2026-10-30 12:55:18,Takeaway,1,12.4,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0621,BR-BKT,MN-07,TB-BKT-10,2026-10-30 13:21:45,Dine-in,2,11.9,,
+ORD-0622,BR-PDG,MN-06,TB-PDG-10,2026-10-30 13:24:59,Dine-in,4,16.1,,
+ORD-0623,BR-BKT,MN-08,,2026-10-30 13:27:09,Takeaway,1,11.8,,
+ORD-0624,BR-PDG,MN-07,TB-PDG-03,2026-10-30 13:29:28,Dine-in,2,19.7,1,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0625,BR-PDG,MN-01,TB-PDG-06,2026-10-30 13:50:49,Dine-in,1,14.6,,
+ORD-0626,BR-PDG,MN-05,TB-PDG-06,2026-10-30 13:51:14,Dine-in,3,16.2,4,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0627,BR-BKT,MN-07,TB-BKT-01,2026-10-30 15:25:22,Dine-in,1,8.3,,
+ORD-0628,BR-PDG,MN-11,,2026-10-30 15:54:21,Takeaway,1,13.3,,
+ORD-0629,BR-PDG,MN-10,,2026-10-30 16:26:33,Takeaway,1,11.5,,
+ORD-0630,BR-BKT,MN-01,TB-BKT-01,2026-10-30 16:47:26,Dine-in,3,7.6,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0631,BR-BKT,MN-08,,2026-10-30 17:01:51,Takeaway,2,9.2,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0632,BR-BKT,MN-04,,2026-10-30 17:16:06,Takeaway,2,10.6,,
+ORD-0633,BR-BKT,MN-07,TB-BKT-01,2026-10-30 17:33:20,Dine-in,3,8.9,,
+ORD-0634,BR-PDG,MN-11,TB-PDG-07,2026-10-31 08:37:55,Dine-in,4,12.5,4,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0635,BR-BKT,MN-06,TB-BKT-08,2026-10-31 10:22:50,Dine-in,1,9.6,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0636,BR-BKT,MN-12,,2026-10-31 11:05:45,TAKEAWAY,1,9.6,5,"Rasa wagyu steak luar biasa, suasana elegan dan pelayanan cepat."
+ORD-0637,BR-PDG,MN-11,,2026-10-31 12:20:14,Takeaway,2,8.8,,
+ORD-0638,BR-PDG,MN-06,TB-PDG-07,2026-10-31 12:27:16,Dine-in,3,17.0,,
+ORD-0639,BR-BKT,MN-09,TB-BKT-06,2026-10-31 12:27:52,Dine-in,2,8.3,,
+ORD-0640,BR-BKT,MN-09,,2026-10-31 12:54:56,Takeaway,2,10.4,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0641,BR-BKT,MN-10,TB-BKT-08,2026-10-31 13:00:08,Dine-in,3,11.0,,
+ORD-0642,BR-BKT,MN-09,,2026-10-31 13:03:03,Takeaway,1,10.2,,
+ORD-0643,BR-BKT,MN-07,TB-BKT-09,2026-10-31 13:06:55,Dine-in,1,10.5,,
+ORD-0644,BR-PDG,MN-08,,2026-10-31 13:09:44,Takeaway,1,20.2,,
+ORD-0645,BR-BKT,MN-11,,2026-10-31 13:16:51,Takeaway,1,14.2,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0646,BR-PDG,MN-07,TB-PDG-04,2026-10-31 13:32:19,Dine-in,2,21.0,,
+ORD-0647,BR-PDG,MN-09,TB-PDG-07,2026-10-31 13:53:14,Dine-in,2,18.2,2,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0648,BR-PDG,MN-04,TB-PDG-04,2026-10-31 15:10:40,dine in,4,8.7,3,Suasana elegan namun risotto dan matcha disajikan sangat lambat.
+ORD-0649,BR-BKT,MN-01,,2026-10-31 16:10:02,Takeaway,1,7.8,,
+ORD-0650,BR-BKT,MN-05,TB-BKT-08,2026-10-31 16:20:24,Dine-in,2,13.6,5,"Matcha ceremonial autentik, waktu tunggu cepat dan staf ramah."
+ORD-0612,BR-BKT,MN-01,TB-BKT-10,2026-10-30 11:17:20,Dine-in,3,6.9,,
+ORD-0014,BR-BKT,MN-11,,2026-10-01 14:12:30,Takeaway,2,8.5,,
+ORD-0382,BR-PDG,MN-02,TB-PDG-02,2026-10-19 12:23:54,Dine-in,1,11.6,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0081,BR-BKT,MN-06,TB-BKT-08,2026-10-05 09:09:08,Dine-in,4,10.5,,
+ORD-0114,BR-PDG,MN-03,TB-PDG-07,2026-10-06 11:13:19,Dine-in,1,12.0,,
+ORD-0106,BR-BKT,MN-07,TB-BKT-08,2026-10-05 17:10:49,Dine-in,3,7.7,,
+ORD-0350,BR-PDG,MN-08,,2026-10-17 12:49:57,Takeaway,1,15.9,,
+ORD-0183,BR-BKT,MN-12,,2026-10-09 15:55:25,Takeaway,1,9.4,5,"Truffle risotto lembut dan segar, harga sepadan kualitas premium."
+ORD-0203,BR-PDG,MN-12,TB-PDG-09,2026-10-10 13:45:45,Dine-in,1,12.5,,
+ORD-0293,BR-BKT,MN-07,TB-BKT-07,2026-10-15 09:42:16,Dine-in,2,7.9,2,"Waktu tunggu terlalu lambat saat jam makan siang, agak kecewa."

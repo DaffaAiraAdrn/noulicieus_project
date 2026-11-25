@@ -1,0 +1,136 @@
+# Dasbor Analitik Restoran Noulicieus: Pemantauan Operasional dan Profitabilitas
+
+> **Proyek Akhir Mata Kuliah Visualisasi Data (DIF61143)**  
+> Program Studi S1 Informatika, Departemen Informatika, Fakultas Teknologi Informasi, Universitas Andalas  
+> **Dosen Pengampu:** Dr. Derisma, MT.
+
+---
+
+## Profil Brand & Sistem
+
+**Noulicieus** (*nourriture délicieuse*) adalah restoran berkonsep *Fine Dining* yang menyajikan hidangan *Western Food & Trendy Beverages* pada dua cabang operasional di Sumatera Barat: **Noulicieus Padang (`BR-PDG`)** dan **Noulicieus Bukittinggi (`BR-BKT`)** dengan jam operasional pukul **08:00–18:00 WIB**.
+
+Repositori ini mengimplementasikan pipeline rekayasa data, pembangkitan visualisasi analitik (kualitatif, kuantitatif, dan geografis), serta aplikasi **Dashboard Manajemen Restoran Interaktif** untuk mendukung pengambilan keputusan bisnis berbasis data.
+
+---
+
+## Fitur Utama
+
+- **6 Modul Halaman Dashboard**:
+  1. **Overview** (`/`) — Ringkasan 6 KPI utama, grafik tren harian *dual-axis*, panel peringatan otomatis berbasis aturan bisnis, dan peta interaktif cabang.
+  2. **Orders** (`/orders`) — Pemantauan rincian transaksi *Dine-in* dan *Takeaway*, indikator keterlambatan SLA, serta rating pelanggan.
+  3. **Tables** (`/tables`) — Pemantauan kapasitas, zona (*Main Dining, Indoor VIP, Garden Terrace, Window Lounge*), dan status okupansi 20 meja per cabang.
+  4. **Kitchen** (`/kitchen`) — Evaluasi beban pesanan per jam operasional, distribusi waktu penyajian terhadap target SLA 15 menit, dan perbandingan waktu saji antar cabang.
+  5. **Sales & Reports** (`/sales`) — Analisis tren pendapatan, kontribusi per kategori menu, distribusi nilai belanja per kanal layanan, dan partisipasi rating.
+  6. **Food Cost & Profit** (`/profit`) — Audit HPP & margin per menu (batas minimum 20%), pemantauan stok kritis ($\le 15$ unit), serta simulasi elastisitas kenaikan harga jual $+15\%$.
+- **Filter Global Terintegrasi**: Filter rentang tanggal (`start_date` – `end_date`), cabang (`branch_id`), dan kategori menu (`category`) yang konsisten lintas halaman.
+- **Panel Insight Otomatis (5 Aturan Bisnis)**: Evaluasi otomatis kepatuhan SLA $\le 15$ menit ($>90\%$), batas toleransi $\le 20$ menit ($\ge 95\%$), margin menu ($\ge 20\%$), stok bahan kritis ($\le 15$ unit), dan *Net Profit Margin* ($\ge 10\%$).
+- **Katalog Visualisasi Lengkap**:
+  - **Kualitatif (2)**: Flowchart alur proses pesanan end-to-end (Mermaid) & Word Cloud ulasan pelanggan Bahasa Indonesia.
+  - **Kuantitatif (7)**: Dual-Axis Line Chart, Horizontal Bar Chart, Histogram + KDE, Scatter Plot, 2 Box Plot, dan Stacked Bar Chart (serta grafik interaktif Plotly.js pada dashboard).
+  - **Geografis (1)**: Peta titik interaktif lokasi cabang Sumatera Barat berukuran proporsional terhadap pendapatan dan berwarna sesuai tingkat keterlambatan SLA.
+
+---
+
+## Teknologi & Pustaka
+
+| Kategori | Tool / Pustaka | Peran dalam Proyek |
+| :--- | :--- | :--- |
+| **Bahasa & Pipeline Data** | Python 3.11+, `pandas`, `numpy` | Pembangkitan dataset sintetis (`SEED=42`), pembersihan data (*deduplication, text normalization, outlier & missing imputation*), dan kalkulasi metrik/KPI |
+| **Visualisasi Statis & Statistik** | `matplotlib`, `seaborn` | Pembuatan grafik analitik kuantitatif resolusi tinggi (`180 DPI`) bebas *chart junk* |
+| **Visualisasi Kualitatif** | `wordcloud`, Mermaid | Pemetaan kata kunci ulasan pelanggan dan pemodelan diagram alur proses & ERD |
+| **Visualisasi Geografis & Interaktif** | `plotly` (Python & Plotly.js) | Peta interaktif cabang dan seluruh grafik interaktif pada antarmuka web |
+| **Antarmuka Dashboard & Database** | Laravel 12 (PHP 8.2+), Bootstrap 5, SQLite | Aplikasi web multi-halaman, pemfilteran relasional dinamis, dan penerapan *Design System* Noulicieus |
+| **Desain UI/UX** | Figma | Perancangan *Wireframe Low-Fidelity* dan *Mockup High-Fidelity* 6 halaman |
+
+---
+
+## Struktur Folder Proyek
+
+```text
+noulicieus-dashboard/
+├── assets/                  # Logo resmi brand & definisi CSS design tokens
+├── data/
+│   ├── raw/                 # Dataset sintetis mentah (sebelum pembersihan)
+│   └── clean/               # Dataset bersih + kolom turunan siap analitik (4 tabel CSV)
+├── dashboard/               # Aplikasi web dashboard interaktif (Laravel 12 + Plotly.js)
+│   ├── app/                 # Controller, Model Eloquent, & DashboardAnalyticsService
+│   ├── database/            # Migrasi tabel relasional & NoulicieusSeeder (dari data/clean/)
+│   ├── public/              # Stylesheet kustom Noulicieus & modul helper Plotly.js
+│   ├── resources/views/     # Layout utama, komponen reusable, & 6 halaman Blade
+│   └── routes/web.php       # Definisi rute ke-6 modul dashboard
+├── prototype/
+│   ├── Low Fidelity/        # Sketsa awal & wireframe low-fidelity (PNG & SVG)
+│   └── High Fidelity/       # Mockup high-fidelity Figma untuk 6 halaman (PNG & SVG)
+├── reports/
+│   ├── figures/             # Keluaran grafik analitik (v01..v09 PNG & HTML)
+│   ├── diagrams.md          # Dokumentasi ERD 4 tabel & Flowchart proses pesanan
+│   └── SUMMARY.md           # Ringkasan audit pembersihan data, baseline KPI, & aturan bisnis
+├── src/
+│   ├── config.py            # Konstanta path, seed, ambang batas SLA/margin, & palet warna
+│   ├── generate_data.py     # Generator dataset sintetis 4 tabel beserta injeksi anomali uji
+│   ├── clean_data.py        # Pipeline pembersihan data & pembentukan metrik turunan
+│   ├── metrics.py           # Kalkulasi KPI, evaluasi 5 aturan bisnis, & proyeksi harga +15%
+│   └── charts.py            # Mesin pembangkit ke-9 artefak visualisasi
+├── main.py                  # Runner end-to-end pipeline Python
+├── requirements.txt         # Daftar dependensi pustaka Python
+└── README.md                # Dokumentasi utama proyek
+```
+
+---
+
+## Ringkasan Dataset (`1–31 Oktober 2026`)
+
+| Tabel | Jumlah Baris Bersih | Kunci Utama & Relasi | Deskripsi |
+| :--- | :---: | :--- | :--- |
+| `branches.csv` | 2 | `branch_id` (PK) | Data master cabang Padang & Bukittinggi beserta koordinat geografis |
+| `menus.csv` | 12 | `menu_id` (PK) | Katalog menu 4 kategori, harga jual, HPP (`food_cost`), stok, dan `margin_pct` |
+| `tables.csv` | 20 | `table_id` (PK), `branch_id` (FK) | Kapasitas, zona area makan, dan status okupansi meja per cabang |
+| `orders.csv` | 650 *(dari 660 raw)* | `order_id` (PK), `branch_id`, `menu_id`, `table_id` (FK) | Transaksi pesanan, durasi saji dapur, rating & ulasan, serta metrik finansial turunan |
+
+Detail lengkap audit *before vs after* pembersihan data dan nilai *baseline* KPI dapat dilihat pada [`reports/SUMMARY.md`](reports/SUMMARY.md) dan [`reports/diagrams.md`](reports/diagrams.md).
+
+---
+
+## Cara Menjalankan Proyek
+
+### 1. Prasyarat Lingkungan
+- **Python** `>= 3.11` beserta `pip`
+- **PHP** `>= 8.2` (dengan ekstensi `pdo_sqlite` & `sqlite3` aktif) dan **Composer** `>= 2.x`
+- Koneksi internet saat membuka dashboard di peramban (untuk memuat aset CDN Plotly.js, Bootstrap 5, dan *map tiles*)
+
+### 2. Menjalankan Pipeline Data & Visualisasi (Python)
+Dari direktori utama `noulicieus-dashboard/`:
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+Perintah di atas akan meregenerasi data mentah (`data/raw/`), membersihkan serta memvalidasi data ke `data/clean/`, menampilkan ringkasan audit & KPI di terminal, dan memperbarui seluruh file visualisasi di `reports/figures/`.
+
+### 3. Menjalankan Aplikasi Dashboard Interaktif (Laravel + SQLite)
+
+#### Pada Windows (PowerShell):
+```powershell
+cd dashboard
+composer install
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+php artisan key:generate
+if (!(Test-Path database/database.sqlite)) { New-Item -ItemType File -Path database/database.sqlite -Force }
+php artisan migrate:fresh --seed
+php artisan serve
+```
+
+#### Pada macOS / Linux (Bash):
+```bash
+cd dashboard
+composer install
+cp -n .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate:fresh --seed
+php artisan serve
+```
+
+Setelah server aktif, buka peramban dan akses: **`http://127.0.0.1:8000`**

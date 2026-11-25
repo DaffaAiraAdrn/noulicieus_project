@@ -1,0 +1,356 @@
+<svg id="OrdersPage_HF" width="1440" height="1060" viewBox="0 0 1440 1060" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="card_shadow" x="-8%" y="-8%" width="116%" height="120%" filterUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="4"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.105882 0 0 0 0 0.0862745 0 0 0 0 0.141176 0 0 0 0.045 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect id="Canvas_Background" x="0" y="0" width="1440" height="1060" fill="#FAF8FC"/>
+  <g id="Top_Navigation_Bar">
+    <rect id="Navbar_Surface" x="0" y="0" width="1440" height="64" fill="#1B1624"/>
+    <line id="Navbar_Bottom_Border" x1="0" y1="64" x2="1440" y2="64" stroke="#3A2E49" stroke-width="1"/>
+    <g id="Brand_Identity">
+      <rect id="Logo_Badge" x="32" y="12" width="40" height="40" rx="8" fill="#281E37" stroke="#D4A87E" stroke-width="1.2"/>
+      <path id="Logo_Monogram_N" d="M 44 40 V 24 L 60 40 V 24" fill="none" stroke="#D4A87E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle id="Logo_Accent_Dot" cx="52" cy="19" r="1.8" fill="#D4A87E"/>
+      <text id="Brand_Name" x="84" y="30" fill="#FFFFFF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Noulicieus</text>
+      <text id="Brand_Tagline" x="84" y="45" fill="#D4A87E" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.1">FINE DINING ANALYTICS</text>
+    </g>
+    <g id="Navigation_Tabs">
+      <g id="Nav_Item_Overview">
+        <g id="Icon_speedometer">
+          <path d="M 292.875 35.25 A 5.625 5.625 0 1 1 304.125 35.25" fill="none" stroke="#D8D2E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="298.5" y1="32.91" x2="301.5" y2="29.81" stroke="#D8D2E1" stroke-width="1.6"/>
+          <circle cx="298.5" cy="33.19" r="1.22" fill="#D8D2E1"/>
+        </g>
+        <text x="313" y="37" fill="#D8D2E1" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">Overview</text>
+      </g>
+      <g id="Nav_Item_Orders">
+        <rect id="Active_Pill" x="404" y="13" width="100" height="38" rx="8" fill="#4A235A"/>
+        <rect id="Active_Underline" x="412" y="49" width="84" height="2" rx="1" fill="#D4A87E"/>
+        <g id="Icon_receipt">
+          <path d="M 420.281 25.875 H 428.719 V 37.125 L 426.844 35.8125 L 424.5 37.125 L 422.156 35.8125 L 420.281 37.125 Z" fill="none" stroke="#D4A87E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="422.16" y1="29.16" x2="426.84" y2="29.16" stroke="#D4A87E" stroke-width="1.3"/>
+          <line x1="422.16" y1="31.97" x2="426.84" y2="31.97" stroke="#D4A87E" stroke-width="1.3"/>
+        </g>
+        <text x="439" y="37" fill="#D4A87E" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Orders</text>
+      </g>
+      <g id="Nav_Item_Tables">
+        <g id="Icon_grid">
+          <rect x="527.34" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#D8D2E1" stroke-width="1.4"/>
+          <rect x="532.97" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#D8D2E1" stroke-width="1.4"/>
+          <rect x="527.34" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#D8D2E1" stroke-width="1.4"/>
+          <rect x="532.97" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#D8D2E1" stroke-width="1.4"/>
+        </g>
+        <text x="547" y="37" fill="#D8D2E1" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">Tables</text>
+      </g>
+      <g id="Nav_Item_Kitchen">
+        <g id="Icon_fire">
+          <path d="M 638.688 25.875 C 639.906 28.5 643.188 30.0938 643.188 33.375 A 4.6875 4.21875 0 0 1 633.812 33.375 C 633.812 30.75 635.875 29.1562 636.812 27.9375 C 636.812 29.8125 637.938 30.0938 638.688 25.875 Z" fill="none" stroke="#D8D2E1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="653" y="37" fill="#D8D2E1" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">Kitchen</text>
+      </g>
+      <g id="Nav_Item_Sales_Reports">
+        <g id="Icon_graph">
+          <polyline points="746.88,36.66 746.88,26.34" fill="none" stroke="#D8D2E1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="746.88" y1="36.66" x2="758.12" y2="36.66" stroke="#D8D2E1" stroke-width="1.4"/>
+          <polyline points="748.75,33.84 751.56,30.75 754.19,32.44 757.66,28.22" fill="none" stroke="#D8D2E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="767" y="37" fill="#D8D2E1" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">Sales &amp; Reports</text>
+      </g>
+      <g id="Nav_Item_Food_Cost_Profit">
+        <g id="Icon_coin">
+          <circle cx="916.5" cy="31.5" r="5.16" fill="none" stroke="#D8D2E1" stroke-width="1.4"/>
+          <line x1="916.5" y1="28.69" x2="916.5" y2="34.31" stroke="#D8D2E1" stroke-width="1.3"/>
+          <path d="M 918.188 29.9062 C 918.188 29.0625 914.812 29.0625 914.812 30.375 C 914.812 31.5938 918.188 31.4062 918.188 32.7188 C 918.188 33.9375 914.812 33.9375 914.812 33" fill="none" stroke="#D8D2E1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="931" y="37" fill="#D8D2E1" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">Food Cost &amp; Profit</text>
+      </g>
+    </g>
+    <g id="User_Profile_Role">
+      <text x="1408" y="37" fill="#A89FB5" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="end">General Manager</text>
+    </g>
+  </g>
+  <g id="Page_Header">
+    <text id="Page_Title" x="32" y="112" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">Log Pesanan &amp; Layanan</text>
+    <text id="Page_Subtitle" x="32" y="136" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Rincian transaksi Dine-in dan Takeaway beserta waktu penyajian dan rating</text>
+  </g>
+  <g id="Orders_KPI_Grid">
+    <g id="KPI_Total_Pesanan">
+      <rect id="Card_Total_Pesanan_Surface" x="32" y="160" width="332" height="116" rx="12" fill="#FFFFFF" stroke="#E8E2EE" stroke-width="1" filter="url(#card_shadow)"/>
+      <text x="50" y="189" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TOTAL PESANAN</text>
+      <text id="KPI_Value" x="50" y="229" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">650</text>
+      <text id="KPI_Subtitle" x="50" y="258" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Sesuai filter aktif</text>
+    </g>
+    <g id="KPI_Dine_in">
+      <rect id="Card_Dine_in_Surface" x="380" y="160" width="332" height="116" rx="12" fill="#FFFFFF" stroke="#E8E2EE" stroke-width="1" filter="url(#card_shadow)"/>
+      <text x="398" y="189" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">DINE-IN</text>
+      <text id="KPI_Value" x="398" y="229" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">419</text>
+      <text id="KPI_Subtitle" x="398" y="258" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">64,5% dari total</text>
+    </g>
+    <g id="KPI_Takeaway">
+      <rect id="Card_Takeaway_Surface" x="32" y="292" width="332" height="116" rx="12" fill="#FFFFFF" stroke="#E8E2EE" stroke-width="1" filter="url(#card_shadow)"/>
+      <text x="50" y="321" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TAKEAWAY</text>
+      <text id="KPI_Value" x="50" y="361" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">231</text>
+      <text id="KPI_Subtitle" x="50" y="390" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">35,5% dari total</text>
+    </g>
+    <g id="KPI_Terlambat_15_menit">
+      <rect id="Card_Terlambat_15_menit_Surface" x="380" y="292" width="332" height="116" rx="12" fill="#FFFFFF" stroke="#E8E2EE" stroke-width="1" filter="url(#card_shadow)"/>
+      <text x="398" y="321" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TERLAMBAT (&gt; 15 MENIT)</text>
+      <rect id="Badge_ALERT" x="640.5" y="306" width="55.5" height="24" rx="12" fill="#FDECEB"/>
+      <text x="668.25" y="322" fill="#B42318" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">ALERT</text>
+      <text id="KPI_Value" x="398" y="361" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">96</text>
+      <text id="KPI_Subtitle" x="398" y="390" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">14,8% melampaui SLA</text>
+    </g>
+  </g>
+  <g id="Filter_Settings_Panel">
+    <rect id="Filter_Panel_Surface" x="728" y="160" width="680" height="248" rx="12" fill="#FFFFFF" stroke="#E8E2EE" stroke-width="1" filter="url(#card_shadow)"/>
+    <g id="Field_Mulai">
+      <text x="746" y="189" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Mulai</text>
+      <rect x="746" y="196" width="314" height="34" rx="7" fill="#FFFFFF" stroke="#D5CCE0" stroke-width="1"/>
+      <text x="758" y="218" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/01/2026</text>
+      <g id="Icon_calendar">
+        <rect x="1035.88" y="207.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#4A4356" stroke-width="1.3"/>
+        <line x1="1035.88" y1="211.09" x2="1047.12" y2="211.09" stroke="#4A4356" stroke-width="1.3"/>
+        <line x1="1038.88" y1="206.69" x2="1038.88" y2="208.94" stroke="#4A4356" stroke-width="1.3"/>
+        <line x1="1044.12" y1="206.69" x2="1044.12" y2="208.94" stroke="#4A4356" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Sampai">
+      <text x="1076" y="189" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Sampai</text>
+      <rect x="1076" y="196" width="314" height="34" rx="7" fill="#FFFFFF" stroke="#D5CCE0" stroke-width="1"/>
+      <text x="1088" y="218" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/31/2026</text>
+      <g id="Icon_calendar">
+        <rect x="1365.88" y="207.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#4A4356" stroke-width="1.3"/>
+        <line x1="1365.88" y1="211.09" x2="1377.12" y2="211.09" stroke="#4A4356" stroke-width="1.3"/>
+        <line x1="1368.88" y1="206.69" x2="1368.88" y2="208.94" stroke="#4A4356" stroke-width="1.3"/>
+        <line x1="1374.12" y1="206.69" x2="1374.12" y2="208.94" stroke="#4A4356" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Cabang">
+      <text x="746" y="255" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Cabang</text>
+      <rect x="746" y="262" width="314" height="34" rx="7" fill="#FFFFFF" stroke="#D5CCE0" stroke-width="1"/>
+      <text x="758" y="284" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Cabang</text>
+      <g id="Icon_chevron">
+        <polyline points="1037.75,276.62 1041.5,280.38 1045.25,276.62" fill="none" stroke="#4A4356" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Field_Kategori_Menu">
+      <text x="1076" y="255" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Kategori Menu</text>
+      <rect x="1076" y="262" width="314" height="34" rx="7" fill="#FFFFFF" stroke="#D5CCE0" stroke-width="1"/>
+      <text x="1088" y="284" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Kategori</text>
+      <g id="Icon_chevron">
+        <polyline points="1367.75,276.62 1371.5,280.38 1375.25,276.62" fill="none" stroke="#4A4356" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Filter_Buttons">
+      <rect id="Btn_Terapkan" x="1206" y="360" width="108" height="34" rx="7" fill="#4A235A"/>
+      <text x="1260" y="382" fill="#FFFFFF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Terapkan</text>
+      <rect id="Btn_Reset" x="1322" y="360" width="68" height="34" rx="7" fill="#FFFFFF" stroke="#D5CCE0" stroke-width="1"/>
+      <text x="1356" y="382" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Reset</text>
+    </g>
+  </g>
+  <g id="Orders_Transaction_Table">
+    <text x="32" y="446" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Tabel Transaksi</text>
+    <text x="1408" y="446" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="end">Menampilkan 60 dari 650 pesanan</text>
+    <rect id="Card_Orders_Table_Surface" x="32" y="462" width="1376" height="568" rx="12" fill="#FFFFFF" stroke="#E8E2EE" stroke-width="1" filter="url(#card_shadow)"/>
+    <rect id="Table_Header_Row" x="50" y="478" width="1340" height="36" rx="6" fill="#F7F4FA"/>
+    <text x="64" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">ID</text>
+    <text x="182" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">WAKTU</text>
+    <text x="374" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">CABANG</text>
+    <text x="508" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">MENU</text>
+    <text x="798" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">LAYANAN</text>
+    <text x="950" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">QTY</text>
+    <text x="1118" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">PENDAPATAN</text>
+    <text x="1228" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">SAJI (MNT)</text>
+    <text x="1340" y="501" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">RATING</text>
+    <g id="Order_Row_ORD_0650">
+      <line x1="50" y1="549.5" x2="1390" y2="549.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="537" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0650</text>
+      <text x="182" y="537" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 16:20:24</text>
+      <text x="374" y="537" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="537" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Seared Scallop Carpaccio</text>
+      <text x="798" y="537" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="537" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">2</text>
+      <text x="1118" y="537" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 190.000</text>
+      <rect id="Badge_13_6" x="1202" y="520" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="536" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">13.6</text>
+      <text x="1340" y="537" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">5.0 ★</text>
+    </g>
+    <g id="Order_Row_ORD_0649">
+      <line x1="50" y1="585" x2="1390" y2="585" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="572.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0649</text>
+      <text x="182" y="572.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 16:10:02</text>
+      <text x="374" y="572.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="572.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Wagyu Striploin Steak</text>
+      <text x="798" y="572.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Takeaway</text>
+      <text x="950" y="572.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">1</text>
+      <text x="1118" y="572.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 245.000</text>
+      <rect id="Badge_7_8" x="1202" y="555.5" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="571.5" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">7.8</text>
+      <text x="1340" y="572.5" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0648">
+      <line x1="50" y1="620.5" x2="1390" y2="620.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="608" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0648</text>
+      <text x="182" y="608" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 15:10:40</text>
+      <text x="374" y="608" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Padang</text>
+      <text x="508" y="608" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Duck Confit Herb Jus</text>
+      <text x="798" y="608" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="608" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">4</text>
+      <text x="1118" y="608" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 580.000</text>
+      <rect id="Badge_8_7" x="1202" y="591" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="607" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">8.7</text>
+      <text x="1340" y="608" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">3.0 ★</text>
+    </g>
+    <g id="Order_Row_ORD_0647">
+      <line x1="50" y1="656" x2="1390" y2="656" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="643.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0647</text>
+      <text x="182" y="643.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:53:14</text>
+      <text x="374" y="643.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Padang</text>
+      <text x="508" y="643.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Vanilla Creme Brulee</text>
+      <text x="798" y="643.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="643.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">2</text>
+      <text x="1118" y="643.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 124.000</text>
+      <rect id="Badge_18_2" x="1202" y="626.5" width="52" height="24" rx="12" fill="#FDECEB"/>
+      <text x="1228" y="642.5" fill="#B42318" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">18.2</text>
+      <text x="1340" y="643.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">2.0 ★</text>
+    </g>
+    <g id="Order_Row_ORD_0646">
+      <line x1="50" y1="691.5" x2="1390" y2="691.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="679" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0646</text>
+      <text x="182" y="679" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:32:19</text>
+      <text x="374" y="679" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Padang</text>
+      <text x="508" y="679" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Burrata Heirloom Salad</text>
+      <text x="798" y="679" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="679" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">2</text>
+      <text x="1118" y="679" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 170.000</text>
+      <rect id="Badge_21_0" x="1202" y="662" width="52" height="24" rx="12" fill="#FDECEB"/>
+      <text x="1228" y="678" fill="#B42318" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">21.0</text>
+      <text x="1340" y="679" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0645">
+      <line x1="50" y1="727" x2="1390" y2="727" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="714.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0645</text>
+      <text x="182" y="714.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:16:51</text>
+      <text x="374" y="714.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="714.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Rosemary Cold Brew</text>
+      <text x="798" y="714.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Takeaway</text>
+      <text x="950" y="714.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">1</text>
+      <text x="1118" y="714.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 52.000</text>
+      <rect id="Badge_14_2" x="1202" y="697.5" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="713.5" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">14.2</text>
+      <text x="1340" y="714.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">5.0 ★</text>
+    </g>
+    <g id="Order_Row_ORD_0644">
+      <line x1="50" y1="762.5" x2="1390" y2="762.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="750" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0644</text>
+      <text x="182" y="750" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:09:44</text>
+      <text x="374" y="750" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Padang</text>
+      <text x="508" y="750" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Valrhona Lava Cake</text>
+      <text x="798" y="750" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Takeaway</text>
+      <text x="950" y="750" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">1</text>
+      <text x="1118" y="750" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 68.000</text>
+      <rect id="Badge_20_2" x="1202" y="733" width="52" height="24" rx="12" fill="#FDECEB"/>
+      <text x="1228" y="749" fill="#B42318" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">20.2</text>
+      <text x="1340" y="750" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0643">
+      <line x1="50" y1="798" x2="1390" y2="798" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="785.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0643</text>
+      <text x="182" y="785.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:06:55</text>
+      <text x="374" y="785.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="785.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Burrata Heirloom Salad</text>
+      <text x="798" y="785.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="785.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">1</text>
+      <text x="1118" y="785.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 85.000</text>
+      <rect id="Badge_10_5" x="1202" y="768.5" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="784.5" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">10.5</text>
+      <text x="1340" y="785.5" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0642">
+      <line x1="50" y1="833.5" x2="1390" y2="833.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="821" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0642</text>
+      <text x="182" y="821" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:03:03</text>
+      <text x="374" y="821" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="821" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Vanilla Creme Brulee</text>
+      <text x="798" y="821" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Takeaway</text>
+      <text x="950" y="821" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">1</text>
+      <text x="1118" y="821" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 62.000</text>
+      <rect id="Badge_10_2" x="1202" y="804" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="820" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">10.2</text>
+      <text x="1340" y="821" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0641">
+      <line x1="50" y1="869" x2="1390" y2="869" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="856.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0641</text>
+      <text x="182" y="856.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 13:00:08</text>
+      <text x="374" y="856.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="856.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Yuzu Matcha Ceremonial</text>
+      <text x="798" y="856.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="856.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">3</text>
+      <text x="1118" y="856.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 165.000</text>
+      <rect id="Badge_11_0" x="1202" y="839.5" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="855.5" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">11.0</text>
+      <text x="1340" y="856.5" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0640">
+      <line x1="50" y1="904.5" x2="1390" y2="904.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="892" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0640</text>
+      <text x="182" y="892" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 12:54:56</text>
+      <text x="374" y="892" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="892" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Vanilla Creme Brulee</text>
+      <text x="798" y="892" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Takeaway</text>
+      <text x="950" y="892" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">2</text>
+      <text x="1118" y="892" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 124.000</text>
+      <rect id="Badge_10_4" x="1202" y="875" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="891" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">10.4</text>
+      <text x="1340" y="892" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">3.0 ★</text>
+    </g>
+    <g id="Order_Row_ORD_0639">
+      <line x1="50" y1="940" x2="1390" y2="940" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="927.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0639</text>
+      <text x="182" y="927.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 12:27:52</text>
+      <text x="374" y="927.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Bukittinggi</text>
+      <text x="508" y="927.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Vanilla Creme Brulee</text>
+      <text x="798" y="927.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="927.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">2</text>
+      <text x="1118" y="927.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 124.000</text>
+      <rect id="Badge_8_3" x="1202" y="910.5" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="926.5" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">8.3</text>
+      <text x="1340" y="927.5" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0638">
+      <line x1="50" y1="975.5" x2="1390" y2="975.5" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="963" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0638</text>
+      <text x="182" y="963" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 12:27:16</text>
+      <text x="374" y="963" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Padang</text>
+      <text x="508" y="963" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Crispy Calamari Aioli</text>
+      <text x="798" y="963" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Dine-in</text>
+      <text x="950" y="963" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">3</text>
+      <text x="1118" y="963" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 225.000</text>
+      <rect id="Badge_17_0" x="1202" y="946" width="52" height="24" rx="12" fill="#FDECEB"/>
+      <text x="1228" y="962" fill="#B42318" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">17.0</text>
+      <text x="1340" y="963" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Order_Row_ORD_0637">
+      <line x1="50" y1="1011" x2="1390" y2="1011" stroke="#EFEBF4" stroke-width="1"/>
+      <text x="64" y="998.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">ORD-0637</text>
+      <text x="182" y="998.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">2026-10-31 12:20:14</text>
+      <text x="374" y="998.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Padang</text>
+      <text x="508" y="998.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Rosemary Cold Brew</text>
+      <text x="798" y="998.5" fill="#4A4356" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Takeaway</text>
+      <text x="950" y="998.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">2</text>
+      <text x="1118" y="998.5" fill="#1B1624" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">Rp 104.000</text>
+      <rect id="Badge_8_8" x="1202" y="981.5" width="52" height="24" rx="12" fill="#E7F5EE"/>
+      <text x="1228" y="997.5" fill="#1E7B4C" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">8.8</text>
+      <text x="1340" y="998.5" fill="#7A7188" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">—</text>
+    </g>
+  </g>
+</svg>

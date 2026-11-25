@@ -1,0 +1,346 @@
+<svg id="OrdersPage_LF" width="1440" height="1060" viewBox="0 0 1440 1060" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect id="Canvas_Background" x="0" y="0" width="1440" height="1060" fill="#F4F4F6"/>
+  <g id="Top_Navigation_Bar">
+    <rect id="Navbar_Surface" x="0" y="0" width="1440" height="64" fill="#E4E4E7"/>
+    <line id="Navbar_Bottom_Border" x1="0" y1="64" x2="1440" y2="64" stroke="#A1A1AA" stroke-width="1"/>
+    <g id="Brand_Identity">
+      <rect id="Logo_Wireframe" x="32" y="12" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1.2"/>
+      <line x1="32" y1="12" x2="72" y2="52" stroke="#A1A1AA" stroke-width="1"/>
+      <line x1="72" y1="12" x2="32" y2="52" stroke="#A1A1AA" stroke-width="1"/>
+      <text id="Brand_Name" x="84" y="30" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Noulicieus</text>
+      <text id="Brand_Tagline" x="84" y="45" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.9">FINE DINING ANALYTICS</text>
+    </g>
+    <g id="Navigation_Tabs">
+      <g id="Nav_Item_Overview">
+        <rect id="Inactive_Wire_Pill" x="278" y="13" width="118" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_speedometer">
+          <path d="M 292.875 35.25 A 5.625 5.625 0 1 1 304.125 35.25" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="298.5" y1="32.91" x2="301.5" y2="29.81" stroke="#52525B" stroke-width="1.6"/>
+          <circle cx="298.5" cy="33.19" r="1.22" fill="#52525B"/>
+        </g>
+        <text x="313" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Overview</text>
+      </g>
+      <g id="Nav_Item_Orders">
+        <rect id="Active_Wire_Pill" x="404" y="13" width="100" height="38" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+        <g id="Icon_receipt">
+          <path d="M 420.281 25.875 H 428.719 V 37.125 L 426.844 35.8125 L 424.5 37.125 L 422.156 35.8125 L 420.281 37.125 Z" fill="none" stroke="#18181B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="422.16" y1="29.16" x2="426.84" y2="29.16" stroke="#18181B" stroke-width="1.3"/>
+          <line x1="422.16" y1="31.97" x2="426.84" y2="31.97" stroke="#18181B" stroke-width="1.3"/>
+        </g>
+        <text x="439" y="37" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Orders</text>
+      </g>
+      <g id="Nav_Item_Tables">
+        <rect id="Inactive_Wire_Pill" x="512" y="13" width="98" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_grid">
+          <rect x="527.34" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <rect x="532.97" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <rect x="527.34" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <rect x="532.97" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+        </g>
+        <text x="547" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Tables</text>
+      </g>
+      <g id="Nav_Item_Kitchen">
+        <rect id="Inactive_Wire_Pill" x="618" y="13" width="106" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_fire">
+          <path d="M 638.688 25.875 C 639.906 28.5 643.188 30.0938 643.188 33.375 A 4.6875 4.21875 0 0 1 633.812 33.375 C 633.812 30.75 635.875 29.1562 636.812 27.9375 C 636.812 29.8125 637.938 30.0938 638.688 25.875 Z" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="653" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Kitchen</text>
+      </g>
+      <g id="Nav_Item_Sales_Reports">
+        <rect id="Inactive_Wire_Pill" x="732" y="13" width="156" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_graph">
+          <polyline points="746.88,36.66 746.88,26.34" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="746.88" y1="36.66" x2="758.12" y2="36.66" stroke="#52525B" stroke-width="1.4"/>
+          <polyline points="748.75,33.84 751.56,30.75 754.19,32.44 757.66,28.22" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="767" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Sales &amp; Reports</text>
+      </g>
+      <g id="Nav_Item_Food_Cost_Profit">
+        <rect id="Inactive_Wire_Pill" x="896" y="13" width="176" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_coin">
+          <circle cx="916.5" cy="31.5" r="5.16" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <line x1="916.5" y1="28.69" x2="916.5" y2="34.31" stroke="#52525B" stroke-width="1.3"/>
+          <path d="M 918.188 29.9062 C 918.188 29.0625 914.812 29.0625 914.812 30.375 C 914.812 31.5938 918.188 31.4062 918.188 32.7188 C 918.188 33.9375 914.812 33.9375 914.812 33" fill="none" stroke="#52525B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="931" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Food Cost &amp; Profit</text>
+      </g>
+    </g>
+    <g id="User_Profile_Role">
+      <rect x="1264" y="17" width="144" height="30" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1336" y="36" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">General Manager</text>
+    </g>
+  </g>
+  <g id="Page_Header">
+    <text id="Page_Title" x="32" y="112" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">Log Pesanan &amp; Layanan</text>
+    <text id="Page_Subtitle" x="32" y="136" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Rincian transaksi Dine-in dan Takeaway beserta waktu penyajian dan rating</text>
+  </g>
+  <g id="Orders_KPI_Grid">
+    <g id="KPI_Total_Pesanan">
+      <rect id="Card_Total_Pesanan_Surface" x="32" y="160" width="332" height="116" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="50" y="189" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TOTAL PESANAN</text>
+      <rect id="Wire_Value_Placeholder" x="50" y="206" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="58" y="223" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="50" y="258" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">Sesuai filter aktif</text>
+    </g>
+    <g id="KPI_Dine_in">
+      <rect id="Card_Dine_in_Surface" x="380" y="160" width="332" height="116" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="398" y="189" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">DINE-IN</text>
+      <rect id="Wire_Value_Placeholder" x="398" y="206" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="406" y="223" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="398" y="258" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">XX,X% dari total</text>
+    </g>
+    <g id="KPI_Takeaway">
+      <rect id="Card_Takeaway_Surface" x="32" y="292" width="332" height="116" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="50" y="321" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TAKEAWAY</text>
+      <rect id="Wire_Value_Placeholder" x="50" y="338" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="58" y="355" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="50" y="390" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">XX,X% dari total</text>
+    </g>
+    <g id="KPI_Terlambat_15_menit">
+      <rect id="Card_Terlambat_15_menit_Surface" x="380" y="292" width="332" height="116" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="398" y="321" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TERLAMBAT (&gt; 15 MENIT)</text>
+      <rect id="Badge_ALERT" x="640.5" y="306" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="668.25" y="322" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">ALERT</text>
+      <rect id="Wire_Value_Placeholder" x="398" y="338" width="136" height="24" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+      <text x="406" y="355" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">[KPI Value]</text>
+      <text x="398" y="390" fill="#71717A" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="500">XX,X% melampaui SLA</text>
+    </g>
+  </g>
+  <g id="Filter_Settings_Panel">
+    <rect id="Filter_Panel_Surface" x="728" y="160" width="680" height="248" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <g id="Field_Mulai">
+      <text x="746" y="189" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Mulai</text>
+      <rect x="746" y="196" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="758" y="218" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/01/2026</text>
+      <g id="Icon_calendar">
+        <rect x="1035.88" y="207.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="1035.88" y1="211.09" x2="1047.12" y2="211.09" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="1038.88" y1="206.69" x2="1038.88" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="1044.12" y1="206.69" x2="1044.12" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Sampai">
+      <text x="1076" y="189" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Sampai</text>
+      <rect x="1076" y="196" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1088" y="218" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/31/2026</text>
+      <g id="Icon_calendar">
+        <rect x="1365.88" y="207.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="1365.88" y1="211.09" x2="1377.12" y2="211.09" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="1368.88" y1="206.69" x2="1368.88" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="1374.12" y1="206.69" x2="1374.12" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Cabang">
+      <text x="746" y="255" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Cabang</text>
+      <rect x="746" y="262" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="758" y="284" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Cabang</text>
+      <g id="Icon_chevron">
+        <polyline points="1037.75,276.62 1041.5,280.38 1045.25,276.62" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Field_Kategori_Menu">
+      <text x="1076" y="255" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Kategori Menu</text>
+      <rect x="1076" y="262" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1088" y="284" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Kategori</text>
+      <g id="Icon_chevron">
+        <polyline points="1367.75,276.62 1371.5,280.38 1375.25,276.62" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Filter_Buttons">
+      <rect id="Btn_Terapkan_Wire" x="1206" y="360" width="108" height="34" rx="5" fill="#3F3F46"/>
+      <text x="1260" y="382" fill="#FFFFFF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Terapkan</text>
+      <rect id="Btn_Reset_Wire" x="1322" y="360" width="68" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1356" y="382" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Reset</text>
+    </g>
+  </g>
+  <g id="Orders_Transaction_Table">
+    <text x="32" y="446" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Tabel Transaksi</text>
+    <text x="1408" y="446" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="end">Menampilkan 60 dari 650 pesanan</text>
+    <rect id="Table_Card_Surface" x="32" y="462" width="1376" height="566" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <rect id="Table_Header_Bg" x="50" y="478" width="1340" height="36" rx="4" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="64" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">ID</text>
+    <text x="180" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">WAKTU</text>
+    <text x="360" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">CABANG</text>
+    <text x="498" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">MENU</text>
+    <text x="770" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">LAYANAN</text>
+    <text x="940" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">QTY</text>
+    <text x="1110" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">PENDAPATAN</text>
+    <text x="1225" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">SAJI (MNT)</text>
+    <text x="1338" y="501" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">RATING</text>
+    <g id="Wire_Order_Row_01">
+      <line x1="50" y1="552" x2="1390" y2="552" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="538" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0650</text>
+      <rect x="180" y="527" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="527" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="527" width="176" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="527" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="527" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="527" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="521" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="537" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="538" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+    <g id="Wire_Order_Row_02">
+      <rect x="50" y="552" width="1340" height="38" fill="#FAFAFB"/>
+      <line x1="50" y1="590" x2="1390" y2="590" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="576" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0649</text>
+      <rect x="180" y="565" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="565" width="62" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="565" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="565" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="565" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="565" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="559" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="575" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="576" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Wire_Order_Row_03">
+      <line x1="50" y1="628" x2="1390" y2="628" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="614" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0648</text>
+      <rect x="180" y="603" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="603" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="603" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="603" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="603" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="603" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="597" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="613" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="614" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+    <g id="Wire_Order_Row_04">
+      <rect x="50" y="628" width="1340" height="38" fill="#FAFAFB"/>
+      <line x1="50" y1="666" x2="1390" y2="666" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="652" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0647</text>
+      <rect x="180" y="641" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="641" width="62" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="641" width="176" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="641" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="641" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="641" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="635" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="651" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="652" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Wire_Order_Row_05">
+      <line x1="50" y1="704" x2="1390" y2="704" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="690" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0646</text>
+      <rect x="180" y="679" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="679" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="679" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="679" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="679" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="679" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="673" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="689" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="690" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+    <g id="Wire_Order_Row_06">
+      <rect x="50" y="704" width="1340" height="38" fill="#FAFAFB"/>
+      <line x1="50" y1="742" x2="1390" y2="742" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="728" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0645</text>
+      <rect x="180" y="717" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="717" width="62" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="717" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="717" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="717" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="717" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="711" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="727" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="728" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Wire_Order_Row_07">
+      <line x1="50" y1="780" x2="1390" y2="780" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="766" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0644</text>
+      <rect x="180" y="755" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="755" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="755" width="176" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="755" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="755" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="755" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="749" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="765" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="766" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+    <g id="Wire_Order_Row_08">
+      <rect x="50" y="780" width="1340" height="38" fill="#FAFAFB"/>
+      <line x1="50" y1="818" x2="1390" y2="818" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="804" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0643</text>
+      <rect x="180" y="793" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="793" width="62" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="793" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="793" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="793" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="793" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="787" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="803" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="804" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Wire_Order_Row_09">
+      <line x1="50" y1="856" x2="1390" y2="856" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="842" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0642</text>
+      <rect x="180" y="831" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="831" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="831" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="831" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="831" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="831" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="825" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="841" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="842" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+    <g id="Wire_Order_Row_10">
+      <rect x="50" y="856" width="1340" height="38" fill="#FAFAFB"/>
+      <line x1="50" y1="894" x2="1390" y2="894" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="880" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0641</text>
+      <rect x="180" y="869" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="869" width="62" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="869" width="176" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="869" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="869" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="869" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="863" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="879" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="880" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Wire_Order_Row_11">
+      <line x1="50" y1="932" x2="1390" y2="932" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="918" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0640</text>
+      <rect x="180" y="907" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="907" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="907" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="907" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="907" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="907" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="901" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="917" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="918" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+    <g id="Wire_Order_Row_12">
+      <rect x="50" y="932" width="1340" height="38" fill="#FAFAFB"/>
+      <line x1="50" y1="970" x2="1390" y2="970" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="956" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0639</text>
+      <rect x="180" y="945" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="945" width="62" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="945" width="142" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="945" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="945" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="945" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="939" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="955" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="956" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">—</text>
+    </g>
+    <g id="Wire_Order_Row_13">
+      <line x1="50" y1="1008" x2="1390" y2="1008" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="64" y="994" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ORD-0638</text>
+      <rect x="180" y="983" width="118" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="360" y="983" width="76" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="498" y="983" width="176" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="770" y="983" width="64" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="916" y="983" width="24" height="11" rx="3" fill="#E4E4E7"/>
+      <rect x="1026" y="983" width="84" height="11" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1199" y="977" width="52" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1225" y="993" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X</text>
+      <text x="1338" y="994" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">X.0 ★</text>
+    </g>
+  </g>
+</svg>

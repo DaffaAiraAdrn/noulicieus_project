@@ -1,0 +1,13 @@
+menu_id,menu_name,category,selling_price,food_cost,stock_qty,margin_pct
+MN-01,Wagyu Striploin Steak,Main Course,245000,209000,8,14.69
+MN-02,Pan-Seared Salmon,Main Course,165000,136000,12,17.58
+MN-03,Truffle Mushroom Risotto,Main Course,125000,72000,28,42.4
+MN-04,Duck Confit Herb Jus,Main Course,145000,88000,32,39.31
+MN-05,Seared Scallop Carpaccio,Appetizer,95000,58000,14,38.95
+MN-06,Crispy Calamari Aioli,Appetizer,75000,39000,40,48.0
+MN-07,Burrata Heirloom Salad,Appetizer,85000,46000,35,45.88
+MN-08,Valrhona Lava Cake,Dessert,68000,29000,26,57.35
+MN-09,Vanilla Creme Brulee,Dessert,62000,24000,30,61.29
+MN-10,Yuzu Matcha Ceremonial,Trendy Beverages,55000,18000,45,67.27
+MN-11,Rosemary Cold Brew,Trendy Beverages,52000,17000,50,67.31
+MN-12,Lychee Rose Sparkling,Trendy Beverages,48000,16000,42,66.67

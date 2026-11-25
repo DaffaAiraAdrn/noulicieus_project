@@ -1,0 +1,344 @@
+<svg id="FoodCostProfit_LF" width="1440" height="1280" viewBox="0 0 1440 1280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect id="Canvas_Background" x="0" y="0" width="1440" height="1280" fill="#F4F4F6"/>
+  <g id="Top_Navigation_Bar">
+    <rect id="Navbar_Surface" x="0" y="0" width="1440" height="64" fill="#E4E4E7"/>
+    <line id="Navbar_Bottom_Border" x1="0" y1="64" x2="1440" y2="64" stroke="#A1A1AA" stroke-width="1"/>
+    <g id="Brand_Identity">
+      <rect id="Logo_Wireframe" x="32" y="12" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1.2"/>
+      <line x1="32" y1="12" x2="72" y2="52" stroke="#A1A1AA" stroke-width="1"/>
+      <line x1="72" y1="12" x2="32" y2="52" stroke="#A1A1AA" stroke-width="1"/>
+      <text id="Brand_Name" x="84" y="30" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Noulicieus</text>
+      <text id="Brand_Tagline" x="84" y="45" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.9">FINE DINING ANALYTICS</text>
+    </g>
+    <g id="Navigation_Tabs">
+      <g id="Nav_Item_Overview">
+        <rect id="Inactive_Wire_Pill" x="278" y="13" width="118" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_speedometer">
+          <path d="M 292.875 35.25 A 5.625 5.625 0 1 1 304.125 35.25" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="298.5" y1="32.91" x2="301.5" y2="29.81" stroke="#52525B" stroke-width="1.6"/>
+          <circle cx="298.5" cy="33.19" r="1.22" fill="#52525B"/>
+        </g>
+        <text x="313" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Overview</text>
+      </g>
+      <g id="Nav_Item_Orders">
+        <rect id="Inactive_Wire_Pill" x="404" y="13" width="100" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_receipt">
+          <path d="M 420.281 25.875 H 428.719 V 37.125 L 426.844 35.8125 L 424.5 37.125 L 422.156 35.8125 L 420.281 37.125 Z" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="422.16" y1="29.16" x2="426.84" y2="29.16" stroke="#52525B" stroke-width="1.3"/>
+          <line x1="422.16" y1="31.97" x2="426.84" y2="31.97" stroke="#52525B" stroke-width="1.3"/>
+        </g>
+        <text x="439" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Orders</text>
+      </g>
+      <g id="Nav_Item_Tables">
+        <rect id="Inactive_Wire_Pill" x="512" y="13" width="98" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_grid">
+          <rect x="527.34" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <rect x="532.97" y="26.34" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <rect x="527.34" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+          <rect x="532.97" y="31.97" width="4.5" height="4.5" rx="0.94" fill="none" stroke="#52525B" stroke-width="1.4"/>
+        </g>
+        <text x="547" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Tables</text>
+      </g>
+      <g id="Nav_Item_Kitchen">
+        <rect id="Inactive_Wire_Pill" x="618" y="13" width="106" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_fire">
+          <path d="M 638.688 25.875 C 639.906 28.5 643.188 30.0938 643.188 33.375 A 4.6875 4.21875 0 0 1 633.812 33.375 C 633.812 30.75 635.875 29.1562 636.812 27.9375 C 636.812 29.8125 637.938 30.0938 638.688 25.875 Z" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="653" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Kitchen</text>
+      </g>
+      <g id="Nav_Item_Sales_Reports">
+        <rect id="Inactive_Wire_Pill" x="732" y="13" width="156" height="38" rx="6" fill="#EFEFF2" stroke="#D4D4D8" stroke-width="1"/>
+        <g id="Icon_graph">
+          <polyline points="746.88,36.66 746.88,26.34" fill="none" stroke="#52525B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="746.88" y1="36.66" x2="758.12" y2="36.66" stroke="#52525B" stroke-width="1.4"/>
+          <polyline points="748.75,33.84 751.56,30.75 754.19,32.44 757.66,28.22" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="767" y="37" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Sales &amp; Reports</text>
+      </g>
+      <g id="Nav_Item_Food_Cost_Profit">
+        <rect id="Active_Wire_Pill" x="896" y="13" width="176" height="38" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+        <g id="Icon_coin">
+          <circle cx="916.5" cy="31.5" r="5.16" fill="none" stroke="#18181B" stroke-width="1.4"/>
+          <line x1="916.5" y1="28.69" x2="916.5" y2="34.31" stroke="#18181B" stroke-width="1.3"/>
+          <path d="M 918.188 29.9062 C 918.188 29.0625 914.812 29.0625 914.812 30.375 C 914.812 31.5938 918.188 31.4062 918.188 32.7188 C 918.188 33.9375 914.812 33.9375 914.812 33" fill="none" stroke="#18181B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="931" y="37" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Food Cost &amp; Profit</text>
+      </g>
+    </g>
+    <g id="User_Profile_Role">
+      <rect x="1264" y="17" width="144" height="30" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="1336" y="36" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">General Manager</text>
+    </g>
+  </g>
+  <g id="Page_Header">
+    <text id="Page_Title" x="32" y="112" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">Food Cost, Margin &amp; Simulasi Harga</text>
+    <text id="Page_Subtitle" x="32" y="136" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Identifikasi menu bermargin rendah (&lt; 20%), stok kritis, dan proyeksi kenaikan harga +15%</text>
+  </g>
+  <g id="Filter_Settings_Panel">
+    <rect id="Filter_Panel_Surface" x="32" y="160" width="680" height="208" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <g id="Field_Mulai">
+      <text x="50" y="189" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Mulai</text>
+      <rect x="50" y="196" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="62" y="218" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/01/2026</text>
+      <g id="Icon_calendar">
+        <rect x="339.88" y="207.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="339.88" y1="211.09" x2="351.12" y2="211.09" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="342.88" y1="206.69" x2="342.88" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="348.12" y1="206.69" x2="348.12" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Sampai">
+      <text x="380" y="189" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Sampai</text>
+      <rect x="380" y="196" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="392" y="218" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">10/31/2026</text>
+      <g id="Icon_calendar">
+        <rect x="669.88" y="207.81" width="11.25" height="10.31" rx="1.88" fill="none" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="669.88" y1="211.09" x2="681.12" y2="211.09" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="672.88" y1="206.69" x2="672.88" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+        <line x1="678.12" y1="206.69" x2="678.12" y2="208.94" stroke="#52525B" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g id="Field_Cabang">
+      <text x="50" y="249" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Cabang</text>
+      <rect x="50" y="256" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="62" y="278" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Cabang</text>
+      <g id="Icon_chevron">
+        <polyline points="341.75,270.62 345.5,274.38 349.25,270.62" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Field_Kategori_Menu">
+      <text x="380" y="249" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Kategori Menu</text>
+      <rect x="380" y="256" width="314" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="392" y="278" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">Semua Kategori</text>
+      <g id="Icon_chevron">
+        <polyline points="671.75,270.62 675.5,274.38 679.25,270.62" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="Filter_Buttons">
+      <rect id="Btn_Terapkan_Wire" x="510" y="320" width="108" height="34" rx="5" fill="#3F3F46"/>
+      <text x="564" y="342" fill="#FFFFFF" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Terapkan</text>
+      <rect id="Btn_Reset_Wire" x="626" y="320" width="68" height="34" rx="5" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+      <text x="660" y="342" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Reset</text>
+    </g>
+  </g>
+  <g id="Wireframe_Simulation_Card">
+    <rect id="Simulation_Card_Accent" x="728" y="160" width="680" height="208" rx="8" fill="#71717A"/>
+    <rect id="Simulation_Card_Body" x="732" y="160" width="676" height="208" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <text x="750" y="192" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Simulasi Kenaikan Harga +15% Menu Terlaris</text>
+    <rect id="Badge_Elastisitas_0_6" x="1256.4" y="174" width="133.6" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+    <text x="1323.2" y="190" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Elastisitas -0,6</text>
+    <text x="750" y="234" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Harga Jual</text>
+    <rect x="750" y="242" width="250" height="26" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="760" y="259" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Rp XX.XXX -&gt; Rp XX.XXX</text>
+    <text x="1070" y="234" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Proyeksi Volume</text>
+    <rect x="1070" y="242" width="250" height="26" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="1080" y="259" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">XXX -&gt; XXX porsi (-9,0%)</text>
+    <text x="750" y="298" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Proyeksi Pendapatan</text>
+    <rect x="750" y="306" width="250" height="26" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="760" y="323" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Rp XX.XXX.XXX (+X,XX%)</text>
+    <text x="1070" y="298" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Proyeksi Laba Kotor</text>
+    <rect x="1070" y="306" width="250" height="26" rx="4" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="1080" y="323" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Rp X.XXX.XXX (+XX,XX%)</text>
+  </g>
+  <g id="Wireframe_Chart_Margin_Keuntungan_per_Menu_Batas_Minimum_20">
+    <rect id="Card_Margin_Keuntungan_per_Menu_Batas_Minimum_20_Surface" x="32" y="384" width="680" height="388" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <text x="52" y="416" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Margin Keuntungan per Menu (Batas Minimum 20%)</text>
+    <rect id="Plot_Placeholder" x="52" y="432" width="640" height="320" rx="6" fill="#FAFAFB" stroke="#D4D4D8" stroke-width="1"/>
+    <line id="Wire_Diag_1" x1="52" y1="432" x2="692" y2="752" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line id="Wire_Diag_2" x1="692" y1="432" x2="52" y2="752" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line x1="148" y1="456" x2="148" y2="724" stroke="#A1A1AA" stroke-width="1"/>
+    <line x1="148" y1="724" x2="668" y2="724" stroke="#A1A1AA" stroke-width="1"/>
+    <rect x="88" y="479.75" width="48" height="8" rx="3" fill="#E4E4E7"/>
+    <rect x="148" y="475.34" width="410" height="34.65" rx="2" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <rect x="88" y="542.75" width="48" height="8" rx="3" fill="#E4E4E7"/>
+    <rect x="148" y="538.34" width="320" height="34.65" rx="2" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <rect x="88" y="605.75" width="48" height="8" rx="3" fill="#E4E4E7"/>
+    <rect x="148" y="601.34" width="225" height="34.65" rx="2" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <rect x="88" y="668.75" width="48" height="8" rx="3" fill="#E4E4E7"/>
+    <rect x="148" y="664.34" width="150" height="34.65" rx="2" fill="#E4E4E7" stroke="#D4D4D8" stroke-width="1"/>
+    <rect id="Placeholder_Label_Box" x="178.4" y="576" width="387.2" height="32" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1.2"/>
+    <text x="372" y="596.5" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Horizontal Bar Chart: Margin 12 Menu + Batas 20%</text>
+  </g>
+  <g id="Wireframe_Chart_Volume_Penjualan_vs_Margin">
+    <rect id="Card_Volume_Penjualan_vs_Margin_Surface" x="728" y="384" width="680" height="388" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <text x="748" y="416" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Volume Penjualan vs Margin (%)</text>
+    <rect id="Plot_Placeholder" x="748" y="432" width="640" height="320" rx="6" fill="#FAFAFB" stroke="#D4D4D8" stroke-width="1"/>
+    <line id="Wire_Diag_1" x1="748" y1="432" x2="1388" y2="752" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line id="Wire_Diag_2" x1="1388" y1="432" x2="748" y2="752" stroke="#E4E4E7" stroke-width="1.2"/>
+    <line x1="784" y1="456" x2="784" y2="724" stroke="#A1A1AA" stroke-width="1"/>
+    <line x1="784" y1="724" x2="1364" y2="724" stroke="#A1A1AA" stroke-width="1"/>
+    <line x1="784" y1="648.96" x2="1364" y2="648.96" stroke="#71717A" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <circle cx="888.4" cy="509.6" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="946.4" cy="525.68" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="992.8" cy="547.12" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="1097.2" cy="595.36" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="1178.4" cy="584.64" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="1277" cy="568.56" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="1120.4" cy="670.4" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <circle cx="1201.6" cy="681.12" r="5" fill="#D4D4D8" stroke="#71717A" stroke-width="1.3"/>
+    <rect id="Placeholder_Label_Box" x="885.5" y="576" width="365" height="32" rx="6" fill="#FFFFFF" stroke="#71717A" stroke-width="1.2"/>
+    <text x="1068" y="596.5" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Scatter Plot: Kuantitas Terjual vs Margin (%)</text>
+  </g>
+  <g id="Wireframe_Profit_Table">
+    <text x="32" y="810" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Ringkasan HPP, Margin &amp; Stok Menu</text>
+    <rect id="Menu_Summary_Table_Surface" x="32" y="824" width="1376" height="424" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1"/>
+    <rect x="50" y="840" width="1340" height="34" rx="4" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="66" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">MENU</text>
+    <text x="400" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">KATEGORI</text>
+    <text x="740" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">HARGA JUAL</text>
+    <text x="920" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">HPP</text>
+    <text x="1065" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">MARGIN</text>
+    <text x="1215" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">TERJUAL</text>
+    <text x="1328" y="862" fill="#18181B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">STOK</text>
+    <g id="Wire_Menu_Row_01">
+      <line x1="50" y1="904" x2="1390" y2="904" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="894" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Wagyu Striploin Steak</text>
+      <rect x="400" y="884" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="884" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="884" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="877" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="893" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="884" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="877" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="893" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_02">
+      <rect x="50" y="904" width="1340" height="30" fill="#FAFAFB"/>
+      <line x1="50" y1="934" x2="1390" y2="934" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="924" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Pan-Seared Salmon</text>
+      <rect x="400" y="914" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="914" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="914" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="907" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="923" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="914" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="907" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="923" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_03">
+      <line x1="50" y1="964" x2="1390" y2="964" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="954" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Seared Scallop Carpaccio</text>
+      <rect x="400" y="944" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="944" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="944" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="937" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="953" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="944" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="937" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="953" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_04">
+      <rect x="50" y="964" width="1340" height="30" fill="#FAFAFB"/>
+      <line x1="50" y1="994" x2="1390" y2="994" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="984" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Duck Confit Herb Jus</text>
+      <rect x="400" y="974" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="974" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="974" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="967" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="983" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="974" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="967" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="983" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_05">
+      <line x1="50" y1="1024" x2="1390" y2="1024" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1014" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Truffle Mushroom Risotto</text>
+      <rect x="400" y="1004" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1004" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1004" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="997" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1013" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1004" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="997" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1013" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_06">
+      <rect x="50" y="1024" width="1340" height="30" fill="#FAFAFB"/>
+      <line x1="50" y1="1054" x2="1390" y2="1054" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1044" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Burrata Heirloom Salad</text>
+      <rect x="400" y="1034" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1034" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1034" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1027" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1043" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1034" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1027" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1043" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_07">
+      <line x1="50" y1="1084" x2="1390" y2="1084" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1074" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Crispy Calamari Aioli</text>
+      <rect x="400" y="1064" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1064" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1064" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1057" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1073" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1064" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1057" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1073" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_08">
+      <rect x="50" y="1084" width="1340" height="30" fill="#FAFAFB"/>
+      <line x1="50" y1="1114" x2="1390" y2="1114" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1104" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Valrhona Lava Cake</text>
+      <rect x="400" y="1094" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1094" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1094" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1087" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1103" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1094" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1087" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1103" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_09">
+      <line x1="50" y1="1144" x2="1390" y2="1144" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1134" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Vanilla Creme Brulee</text>
+      <rect x="400" y="1124" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1124" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1124" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1117" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1133" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1124" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1117" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1133" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_10">
+      <rect x="50" y="1144" width="1340" height="30" fill="#FAFAFB"/>
+      <line x1="50" y1="1174" x2="1390" y2="1174" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1164" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Lychee Rose Sparkling</text>
+      <rect x="400" y="1154" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1154" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1154" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1147" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1163" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1154" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1147" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1163" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_11">
+      <line x1="50" y1="1204" x2="1390" y2="1204" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1194" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Yuzu Matcha Ceremonial</text>
+      <rect x="400" y="1184" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1184" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1184" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1177" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1193" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1184" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1177" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1193" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+    <g id="Wire_Menu_Row_12">
+      <rect x="50" y="1204" width="1340" height="30" fill="#FAFAFB"/>
+      <line x1="50" y1="1234" x2="1390" y2="1234" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="66" y="1224" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Rosemary Cold Brew</text>
+      <rect x="400" y="1214" width="108" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="652" y="1214" width="88" height="10" rx="3" fill="#E4E4E7"/>
+      <rect x="836" y="1214" width="84" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_X" x="1037.25" y="1207" width="55.5" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1065" y="1223" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX.X%</text>
+      <rect x="1180" y="1214" width="35" height="10" rx="3" fill="#E4E4E7"/>
+      <rect id="Badge_XX_unit" x="1293.15" y="1207" width="69.7" height="24" rx="12" fill="#F4F4F5" stroke="#A1A1AA" stroke-width="1"/>
+      <text x="1328" y="1223" fill="#52525B" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">XX unit</text>
+    </g>
+  </g>
+</svg>
