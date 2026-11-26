@@ -60,13 +60,10 @@ noulicieus-dashboard/
 │   ├── resources/views/     # Layout utama, komponen reusable, & 6 halaman Blade
 │   └── routes/web.php       # Definisi rute ke-6 modul dashboard
 ├── notebooks/               # Jupyter Notebook eksplorasi awal (EDA) & audit pembersihan data
-├── prototype/
-│   ├── Low Fidelity/        # Sketsa awal & wireframe low-fidelity (PNG & SVG)
-│   └── High Fidelity/       # Mockup high-fidelity Figma untuk 6 halaman (PNG & SVG)
 ├── reports/
 │   ├── figures/             # Keluaran grafik analitik (v01..v09 PNG & HTML)
 │   ├── diagrams.md          # Dokumentasi ERD 4 tabel & Flowchart proses pesanan
-│   └── SUMMARY.md           # Ringkasan audit pembersihan data, baseline KPI, & aturan bisnis
+│   └── Dokumentasi Pengembangan Prototype.docx
 ├── src/
 │   ├── config.py            # Konstanta path, seed, ambang batas SLA/margin, & palet warna
 │   ├── generate_data.py     # Generator dataset sintetis 4 tabel beserta injeksi anomali uji
@@ -89,7 +86,7 @@ noulicieus-dashboard/
 | `tables.csv` | 20 | `table_id` (PK), `branch_id` (FK) | Kapasitas, zona area makan, dan status okupansi meja per cabang |
 | `orders.csv` | 650 *(dari 660 raw)* | `order_id` (PK), `branch_id`, `menu_id`, `table_id` (FK) | Transaksi pesanan, durasi saji dapur, rating & ulasan, serta metrik finansial turunan |
 
-Detail lengkap audit *before vs after* pembersihan data dan nilai *baseline* KPI dapat dilihat pada [`reports/SUMMARY.md`](reports/SUMMARY.md) dan [`reports/diagrams.md`](reports/diagrams.md).
+Detail lengkap audit *before vs after* pembersihan data, skema relasional ERD, serta alur proses pesanan dapat dilihat pada [`notebooks/01_eksplorasi_dan_pembersihan.ipynb`](notebooks/01_eksplorasi_dan_pembersihan.ipynb) dan [`reports/diagrams.md`](reports/diagrams.md).
 
 ---
 
