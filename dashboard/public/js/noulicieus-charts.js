@@ -55,7 +55,15 @@ function renderChart(elementId, traces, layout = {}) {
         ...(layout.yaxis2 ? { yaxis2: normalizeAxis(layout.yaxis2) } : {}),
     };
 
-    const draw = () => Plotly.newPlot(elementId, traces, finalLayout, NOULICIEUS.config);
+    const draw = () => {
+        const container = document.getElementById(elementId);
+        if (!container) return;
+        if (typeof window.Plotly === 'undefined') {
+            container.innerHTML = '<div class="chart-load-error" role="alert"><i class="bi bi-wifi-off me-2" aria-hidden="true"></i>Gagal memuat pustaka grafik interaktif. Periksa koneksi jaringan Anda lalu muat ulang halaman.</div>';
+            return;
+        }
+        Plotly.newPlot(elementId, traces, finalLayout, NOULICIEUS.config);
+    };
     if (document.fonts && document.fonts.ready) {
         document.fonts.ready.then(draw);
     } else {
@@ -101,10 +109,40 @@ function renderBranchMap(elementId, branches) {
         },
     };
 
-    const draw = () => Plotly.newPlot(elementId, [trace], layout, NOULICIEUS.config);
+    const draw = () => {
+        const container = document.getElementById(elementId);
+        if (!container) return;
+        if (typeof window.Plotly === 'undefined') {
+            container.innerHTML = '<div class="chart-load-error" role="alert"><i class="bi bi-wifi-off me-2" aria-hidden="true"></i>Gagal memuat peta cabang interaktif. Periksa koneksi jaringan Anda lalu muat ulang halaman.</div>';
+            return;
+        }
+        Plotly.newPlot(elementId, [trace], layout, NOULICIEUS.config);
+    };
     if (document.fonts && document.fonts.ready) {
         document.fonts.ready.then(draw);
     } else {
         draw();
     }
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('form[data-filter-form]').forEach((filterForm) => {
+        filterForm.addEventListener('submit', () => {
+            const submitButton = filterForm.querySelector('[data-filter-submit]');
+            if (submitButton && !submitButton.disabled) {
+                submitButton.disabled = true;
+                submitButton.setAttribute('aria-busy', 'true');
+                submitButton.innerHTML = '<span class="spinner-border spinner-border-sm me-1" role="status" aria-hidden="true"></span>Memuat...';
+            }
+        });
+
+        const resetLink = filterForm.querySelector('[data-filter-reset]');
+        if (resetLink) {
+            resetLink.addEventListener('click', () => {
+                resetLink.classList.add('disabled');
+                resetLink.setAttribute('aria-busy', 'true');
+                resetLink.innerHTML = '<span class="spinner-border spinner-border-sm me-1" role="status" aria-hidden="true"></span>Mereset...';
+            });
+        }
+    });
+});

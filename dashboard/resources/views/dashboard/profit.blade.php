@@ -45,14 +45,14 @@
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Margin Keuntungan per Menu (Batas Minimum 20%)</h2>
-            <div id="chart-menu-margin" style="height: 370px;" role="img"
+            <div id="chart-menu-margin" class="plotly-chart-box" style="height: 370px;" role="img"
                  aria-label="Grafik batang horizontal persentase margin keuntungan per menu terhadap batas minimum 20 persen"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Volume Penjualan vs Margin (%)</h2>
-            <div id="chart-vol-margin" style="height: 370px;" role="img"
+            <div id="chart-vol-margin" class="plotly-chart-box" style="height: 370px;" role="img"
                  aria-label="Scatter plot hubungan volume porsi terjual dengan persentase margin per menu"></div>
         </div>
     </div>

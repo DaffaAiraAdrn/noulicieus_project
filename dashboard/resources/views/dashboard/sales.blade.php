@@ -9,14 +9,14 @@
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Tren Pendapatan Harian (Juta Rp)</h2>
-            <div id="chart-sales-trend" style="height: 330px;" role="img"
+            <div id="chart-sales-trend" class="plotly-chart-box" style="height: 330px;" role="img"
                  aria-label="Grafik garis tren pendapatan harian Noulicieus dalam jutaan rupiah"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Pendapatan per Kategori Menu</h2>
-            <div id="chart-category-rev" style="height: 330px;" role="img"
+            <div id="chart-category-rev" class="plotly-chart-box" style="height: 330px;" role="img"
                  aria-label="Grafik batang horizontal kontribusi pendapatan per kategori menu"></div>
         </div>
     </div>
@@ -26,14 +26,14 @@
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Partisipasi Rating Pelanggan per Cabang</h2>
-            <div id="chart-rating-bar" style="height: 330px;" role="img"
+            <div id="chart-rating-bar" class="plotly-chart-box" style="height: 330px;" role="img"
                  aria-label="Grafik batang bertumpuk persentase pesanan yang sudah dinilai dan belum dinilai per cabang"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Distribusi Nilai Transaksi: Dine-in vs Takeaway</h2>
-            <div id="chart-channel-box" style="height: 330px;" role="img"
+            <div id="chart-channel-box" class="plotly-chart-box" style="height: 330px;" role="img"
                  aria-label="Box plot perbandingan nilai transaksi antara layanan Dine-in dan Takeaway"></div>
         </div>
     </div>

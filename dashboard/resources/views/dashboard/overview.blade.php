@@ -55,7 +55,7 @@
 
         <div class="card-noulicieus p-3 flex-grow-1 d-flex flex-column">
             <h2 class="h6 fw-bold mb-2">Tren Pendapatan &amp; Volume Pesanan Harian</h2>
-            <div id="chart-overview-trend" class="flex-grow-1 overview-trend-chart" role="img"
+            <div id="chart-overview-trend" class="flex-grow-1 overview-trend-chart plotly-chart-box" role="img"
                  aria-label="Grafik kombinasi tren pendapatan harian dan jumlah pesanan bulan Oktober 2026"></div>
         </div>
     </div>
@@ -90,7 +90,7 @@
     <div class="col-12 col-lg-6 col-xl-7">
         <div class="card-noulicieus p-3 h-100 d-flex flex-column">
             <h2 class="h6 fw-bold mb-2">Lokasi Cabang Noulicieus</h2>
-            <div id="chart-branch-map" class="flex-grow-1 overview-branch-map" role="img"
+            <div id="chart-branch-map" class="flex-grow-1 overview-branch-map plotly-chart-box" role="img"
                  aria-label="Peta interaktif lokasi cabang Noulicieus Padang dan Bukittinggi berdasarkan pendapatan dan tingkat keterlambatan"></div>
         </div>
     </div>

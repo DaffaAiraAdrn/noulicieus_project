@@ -9,7 +9,7 @@
     <div class="col-12">
         <div class="card-noulicieus p-3">
             <h2 class="h6 fw-bold mb-2">Beban Pesanan &amp; Keterlambatan per Jam Operasional</h2>
-            <div id="chart-hourly-load" style="height: 340px;" role="img"
+            <div id="chart-hourly-load" class="plotly-chart-box" style="height: 340px;" role="img"
                  aria-label="Grafik batang perbandingan total pesanan dan pesanan terlambat per jam operasional"></div>
         </div>
     </div>
@@ -19,14 +19,14 @@
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Distribusi Waktu Penyajian (SLA 15 Menit)</h2>
-            <div id="chart-prep-hist" style="height: 340px;" role="img"
+            <div id="chart-prep-hist" class="plotly-chart-box" style="height: 340px;" role="img"
                  aria-label="Histogram distribusi waktu penyajian pesanan terhadap batas SLA 15 menit"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Perbandingan Waktu Saji Antar Cabang</h2>
-            <div id="chart-branch-box" style="height: 340px;" role="img"
+            <div id="chart-branch-box" class="plotly-chart-box" style="height: 340px;" role="img"
                  aria-label="Box plot perbandingan distribusi waktu penyajian antara cabang Padang dan Bukittinggi"></div>
         </div>
     </div>
