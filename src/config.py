@@ -41,4 +41,5 @@ BRAND_COLORS: dict[str, str] = {
     "success": "#1E7B4C",
     "warning": "#9A6700",
     "danger": "#B42318",
+    "neutral": "#4A4356",
 }

@@ -5,6 +5,8 @@ window.NOULICIEUS = {
         dark: '#1B1624',
         gold: '#D4A87E',
         bronze: '#8B5A2B',
+        neutral: '#4A4356',
+        canvas: '#FAF8FC',
         bg: '#FFFFFF',
         success: '#1E7B4C',
         warning: '#9A6700',

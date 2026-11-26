@@ -59,6 +59,7 @@ noulicieus-dashboard/
 │   ├── public/              # Stylesheet kustom Noulicieus & modul helper Plotly.js
 │   ├── resources/views/     # Layout utama, komponen reusable, & 6 halaman Blade
 │   └── routes/web.php       # Definisi rute ke-6 modul dashboard
+├── notebooks/               # Jupyter Notebook eksplorasi awal (EDA) & audit pembersihan data
 ├── prototype/
 │   ├── Low Fidelity/        # Sketsa awal & wireframe low-fidelity (PNG & SVG)
 │   └── High Fidelity/       # Mockup high-fidelity Figma untuk 6 halaman (PNG & SVG)

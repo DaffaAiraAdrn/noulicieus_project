@@ -51,19 +51,35 @@
     </div>
 
     <div class="col-12 col-lg-6 col-xl-7 d-flex flex-column gap-3">
+        <x-filter-bar :compact="true" />
+
         <div class="card-noulicieus p-3 flex-grow-1 d-flex flex-column">
             <h2 class="h6 fw-bold mb-2">Tren Pendapatan &amp; Volume Pesanan Harian</h2>
-            <div id="chart-overview-trend" class="flex-grow-1 overview-trend-chart"></div>
+            <div id="chart-overview-trend" class="flex-grow-1 overview-trend-chart" role="img"
+                 aria-label="Grafik kombinasi tren pendapatan harian dan jumlah pesanan bulan Oktober 2026"></div>
         </div>
-
-        <x-filter-bar :compact="true" />
     </div>
 </div>
+
+@php
+    $activeAlertsCount = collect($insights)->where('status', 'fail')->count();
+@endphp
 
 <div class="row g-3 align-items-stretch">
     <div class="col-12 col-lg-6 col-xl-5">
         <div class="card-noulicieus p-3 h-100">
-            <h2 class="h6 fw-bold mb-2">Panel Key Performance Indicator</h2>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <h2 class="h6 fw-bold mb-0">Panel Insight &amp; Peringatan Otomatis</h2>
+                @if($activeAlertsCount > 0)
+                    <span class="badge rounded-pill badge-fail">
+                        <i class="bi bi-exclamation-triangle-fill me-1" aria-hidden="true"></i>{{ $activeAlertsCount }} ALERT AKTIF
+                    </span>
+                @else
+                    <span class="badge rounded-pill badge-pass">
+                        <i class="bi bi-check-circle-fill me-1" aria-hidden="true"></i>SEMUA TARGET TERPENUHI
+                    </span>
+                @endif
+            </div>
             @foreach($insights as $item)
                 <x-insight-alert :title="$item['title']" :status="$item['status']"
                     :metric="$item['metric']" :action="$item['action']" />
@@ -74,7 +90,8 @@
     <div class="col-12 col-lg-6 col-xl-7">
         <div class="card-noulicieus p-3 h-100 d-flex flex-column">
             <h2 class="h6 fw-bold mb-2">Lokasi Cabang Noulicieus</h2>
-            <div id="chart-branch-map" class="flex-grow-1 overview-branch-map"></div>
+            <div id="chart-branch-map" class="flex-grow-1 overview-branch-map" role="img"
+                 aria-label="Peta interaktif lokasi cabang Noulicieus Padang dan Bukittinggi berdasarkan pendapatan dan tingkat keterlambatan"></div>
         </div>
     </div>
 </div>

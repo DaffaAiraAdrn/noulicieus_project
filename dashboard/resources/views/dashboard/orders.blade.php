@@ -54,6 +54,7 @@
                             <th class="text-end">Pendapatan</th>
                             <th class="text-center">Saji (mnt)</th>
                             <th class="text-center">Rating</th>
+                            <th>Ulasan Pelanggan</th>
                         </tr>
                     </thead>
                     <tbody class="small">
@@ -72,9 +73,18 @@
                                     </span>
                                 </td>
                                 <td class="text-center">{{ $order->rating ? number_format($order->rating, 1) . ' ★' : '—' }}</td>
+                                <td>
+                                    @if($order->review_text)
+                                        <span class="{{ (int) $order->rating <= 3 ? 'text-danger fw-semibold' : 'text-muted' }}">
+                                            {{ $order->review_text }}
+                                        </span>
+                                    @else
+                                        <span class="text-muted">—</span>
+                                    @endif
+                                </td>
                             </tr>
                         @empty
-                            <tr><td colspan="9" class="text-center text-muted py-4">Tidak ada transaksi pada filter ini.</td></tr>
+                            <tr><td colspan="10" class="text-center text-muted py-4">Tidak ada transaksi pada filter ini.</td></tr>
                         @endforelse
                     </tbody>
                 </table>

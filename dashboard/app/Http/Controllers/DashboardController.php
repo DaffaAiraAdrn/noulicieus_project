@@ -81,17 +81,25 @@ class DashboardController extends Controller
         $orders = $this->analytics->getOrders($filters);
         $byCat = $orders->groupBy(fn ($o) => $o->menu->category ?? 'Lainnya')
             ->map(fn ($g) => (float) $g->sum('revenue'))->sortDesc();
+        $reviewedOrders = $orders->whereNotNull('review_text');
+        $complaintOrders = $reviewedOrders->filter(fn ($o) => (int) $o->rating <= 3);
 
         return view('dashboard.sales', [
-            'trend'       => $this->analytics->dailyTrend($orders),
-            'channelData' => $orders->groupBy('service_type')
+            'trend'         => $this->analytics->dailyTrend($orders),
+            'channelData'   => $orders->groupBy('service_type')
                 ->map(fn ($g) => $g->pluck('revenue')->map(fn ($v) => (float) $v)->values()->all())->all(),
-            'ratingData'  => $orders->groupBy(fn ($o) => $o->branch->branch_name ?? $o->branch_id)
+            'ratingData'    => $orders->groupBy(fn ($o) => $o->branch->branch_name ?? $o->branch_id)
                 ->map(fn ($g) => [
                     'rated'   => round(($g->whereNotNull('rating')->count() / max($g->count(), 1)) * 100, 1),
                     'unrated' => round(($g->whereNull('rating')->count() / max($g->count(), 1)) * 100, 1),
                 ])->all(),
-            'categoryRev' => ['labels' => $byCat->keys()->all(), 'values' => $byCat->values()->all()],
+            'categoryRev'   => ['labels' => $byCat->keys()->all(), 'values' => $byCat->values()->all()],
+            'reviewSummary' => [
+                'total_reviews'     => $reviewedOrders->count(),
+                'positive_reviews'  => $reviewedOrders->filter(fn ($o) => (int) $o->rating >= 4)->count(),
+                'complaint_reviews' => $complaintOrders->count(),
+                'complaint_samples' => $complaintOrders->pluck('review_text')->unique()->take(3)->values()->all(),
+            ],
         ]);
     }
 

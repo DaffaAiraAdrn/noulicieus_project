@@ -24,11 +24,15 @@
     ];
 @endphp
 
+<a href="#main-content" class="visually-hidden-focusable position-absolute top-0 start-0 m-2 btn btn-brand btn-sm z-3">
+    Lewati ke konten utama
+</a>
+
 <div class="d-flex flex-column min-vh-100">
-    <nav class="navbar navbar-expand-lg navbar-dark topbar px-3 px-lg-4 py-2">
+    <nav class="navbar navbar-expand-lg navbar-dark topbar px-3 px-lg-4 py-2" aria-label="Navigasi modul dashboard">
         <div class="container-fluid px-0">
             <a href="{{ route('dashboard.overview', $query) }}" class="navbar-brand d-flex align-items-center gap-2 py-1 me-lg-4">
-                <img src="{{ asset('images/brand_logo.jpg') }}" alt="Noulicieus Logo"
+                <img src="{{ asset('images/brand_logo.jpg') }}" alt="Logo Resmi Restoran Noulicieus"
                      class="rounded" style="height: 40px; width: auto;">
                 <div class="lh-sm">
                     <div class="fw-bold text-white" style="font-size: 0.95rem;">Noulicieus</div>
@@ -40,7 +44,7 @@
 
             <button class="navbar-toggler border-secondary border-opacity-50" type="button"
                     data-bs-toggle="collapse" data-bs-target="#noulicieusNavbar"
-                    aria-controls="noulicieusNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="noulicieusNavbar" aria-expanded="false" aria-label="Buka atau tutup menu navigasi">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
@@ -49,8 +53,9 @@
                     @foreach($navItems as $item)
                         <li class="nav-item">
                             <a href="{{ route($item['route'], $query) }}"
-                               class="nav-link {{ request()->routeIs($item['route']) ? 'active' : '' }}">
-                                <i class="bi bi-{{ $item['icon'] }} me-2"></i>{{ $item['label'] }}
+                               class="nav-link {{ request()->routeIs($item['route']) ? 'active' : '' }}"
+                               @if(request()->routeIs($item['route'])) aria-current="page" @endif>
+                                <i class="bi bi-{{ $item['icon'] }} me-2" aria-hidden="true"></i>{{ $item['label'] }}
                             </a>
                         </li>
                     @endforeach
@@ -62,7 +67,7 @@
         </div>
     </nav>
 
-    <main class="flex-grow-1 p-3 p-lg-4 @yield('main_class')">
+    <main id="main-content" class="flex-grow-1 p-3 p-lg-4 @yield('main_class')">
         <header class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
             <div>
                 <h1 class="h4 fw-bold mb-0">@yield('page_title', 'Overview')</h1>

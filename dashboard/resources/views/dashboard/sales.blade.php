@@ -9,13 +9,15 @@
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Tren Pendapatan Harian (Juta Rp)</h2>
-            <div id="chart-sales-trend" style="height: 330px;"></div>
+            <div id="chart-sales-trend" style="height: 330px;" role="img"
+                 aria-label="Grafik garis tren pendapatan harian Noulicieus dalam jutaan rupiah"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Pendapatan per Kategori Menu</h2>
-            <div id="chart-category-rev" style="height: 330px;"></div>
+            <div id="chart-category-rev" style="height: 330px;" role="img"
+                 aria-label="Grafik batang horizontal kontribusi pendapatan per kategori menu"></div>
         </div>
     </div>
 </div>
@@ -24,13 +26,69 @@
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Partisipasi Rating Pelanggan per Cabang</h2>
-            <div id="chart-rating-bar" style="height: 330px;"></div>
+            <div id="chart-rating-bar" style="height: 330px;" role="img"
+                 aria-label="Grafik batang bertumpuk persentase pesanan yang sudah dinilai dan belum dinilai per cabang"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 h-100">
             <h2 class="h6 fw-bold mb-2">Distribusi Nilai Transaksi: Dine-in vs Takeaway</h2>
-            <div id="chart-channel-box" style="height: 330px;"></div>
+            <div id="chart-channel-box" style="height: 330px;" role="img"
+                 aria-label="Box plot perbandingan nilai transaksi antara layanan Dine-in dan Takeaway"></div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3 mt-1">
+    <div class="col-12 col-lg-7">
+        <div class="card-noulicieus p-3 h-100 d-flex flex-column">
+            <h2 class="h6 fw-bold mb-2">Kata Kunci Ulasan Pelanggan (Word Cloud)</h2>
+            <img src="{{ asset('images/v09_review_wordcloud.png') }}"
+                 alt="Word Cloud kata kunci ulasan pelanggan berbahasa Indonesia pada restoran Noulicieus"
+                 class="img-fluid rounded border my-auto" style="max-height: 340px; object-fit: contain;">
+        </div>
+    </div>
+    <div class="col-12 col-lg-5">
+        <div class="card-noulicieus p-3 h-100 d-flex flex-column justify-content-between">
+            <div>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                    <h2 class="h6 fw-bold mb-0">Sentimen &amp; Kata Kunci Keluhan</h2>
+                    <span class="badge rounded-pill {{ $reviewSummary['complaint_reviews'] > 0 ? 'badge-fail' : 'badge-pass' }}">
+                        {{ $reviewSummary['complaint_reviews'] }} Keluhan / {{ $reviewSummary['total_reviews'] }} Ulasan
+                    </span>
+                </div>
+                <div class="row g-2 mb-3">
+                    <div class="col-6">
+                        <div class="p-2 rounded border" style="background-color: var(--status-success-soft);">
+                            <div class="small text-muted">Ulasan Positif (4–5 ★)</div>
+                            <div class="fw-bold fs-5" style="color: var(--status-success);">{{ $reviewSummary['positive_reviews'] }} transaksi</div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="p-2 rounded border" style="background-color: var(--status-danger-soft);">
+                            <div class="small text-muted">Keluhan Layanan (1–3 ★)</div>
+                            <div class="fw-bold fs-5" style="color: var(--status-danger);">{{ $reviewSummary['complaint_reviews'] }} transaksi</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-2">
+                    <strong class="small d-block mb-1">Kata Kunci Keluhan Dominan:</strong>
+                    <div class="d-flex flex-wrap gap-1">
+                        <span class="badge rounded-pill badge-fail">waktu tunggu lambat</span>
+                        <span class="badge rounded-pill badge-warn">jam makan siang</span>
+                        <span class="badge rounded-pill badge-warn">kurang hangat</span>
+                        <span class="badge rounded-pill badge-warn">kecewa</span>
+                    </div>
+                </div>
+                <div>
+                    <strong class="small d-block mb-1 mt-3">Sampel Teks Keluhan pada Filter Aktif:</strong>
+                    @forelse($reviewSummary['complaint_samples'] as $complaintText)
+                        <div class="small p-2 mb-2 rounded card-insight-alert">"{{ $complaintText }}"</div>
+                    @empty
+                        <div class="small text-muted">Tidak ada ulasan keluhan pada rentang filter ini.</div>
+                    @endforelse
+                </div>
+            </div>
         </div>
     </div>
 </div>
