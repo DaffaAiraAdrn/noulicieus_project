@@ -80,7 +80,8 @@ class DashboardAnalyticsService
         $revenue = (float) $orders->sum('revenue');
         $grossProfit = (float) $orders->sum('gross_profit');
         $grossMargin = $revenue > 0 ? ($grossProfit / $revenue) * 100 : 0.0;
-        $onTime = $count > 0 ? ($orders->where('prep_minutes', '<=', self::SLA_STD_MIN)->count() / $count) * 100 : 0.0;
+        $onTimeCount = $orders->where('prep_minutes', '<=', self::SLA_STD_MIN)->count();
+        $onTime = $count > 0 ? ($onTimeCount / $count) * 100 : 0.0;
         $within20 = $count > 0 ? ($orders->where('prep_minutes', '<=', self::SLA_MAX_MIN)->count() / $count) * 100 : 0.0;
         $rated = $orders->whereNotNull('rating');
         $tableCount = $tables->count();
@@ -91,6 +92,7 @@ class DashboardAnalyticsService
             'total_orders'       => $count,
             'avg_order_value'    => $count > 0 ? $revenue / $count : 0.0,
             'avg_prep_min'       => $count > 0 ? (float) $orders->avg('prep_minutes') : 0.0,
+            'delayed_orders'     => $count - $onTimeCount,
             'on_time_rate_pct'   => $onTime,
             'delayed_rate_pct'   => $count > 0 ? 100.0 - $onTime : 0.0,
             'within_20_rate_pct' => $within20,

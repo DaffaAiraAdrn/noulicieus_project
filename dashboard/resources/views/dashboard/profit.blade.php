@@ -5,92 +5,87 @@
 
 @section('content')
 @if($simulation)
-<div class="row g-3 mb-4" id="simulasi-harga-card">
+<div class="row g-4 mb-4" id="simulasi-harga-card">
     <div class="col-12">
-        <div class="card-noulicieus p-3" style="border-left: 4px solid var(--brand-primary);">
-            <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2 pb-2 border-bottom">
+        <div class="card-noulicieus p-3 p-lg-4" style="border-left: 5px solid var(--brand-primary);">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
                 <div>
-                    <h2 class="h6 fw-bold mb-0" id="sim-card-heading">
-                        Simulasi Elastisitas Harga Menu: <span id="sim-menu-title" class="text-brand-primary">{{ $simulation['menu_name'] }}</span>
+                    <h2 class="h6 fw-bold mb-0">
+                        Simulasi Kenaikan Harga <span id="sim-hike-title">+15%</span> Menu: <span id="sim-menu-title" class="text-brand-primary">{{ $simulation['menu_name'] }}</span>
                     </h2>
-                    <small class="text-muted" id="sim-mode-note">Acuan awal PB-08 (Menu Terlaris +15%) · Pilih menu bermargin &lt; 20% untuk menguji perbaikan margin</small>
+                    <small class="text-muted">Acuan PB-08 (Menu Terlaris, Elastisitas <span id="sim-elast-badge">−0,6</span>)</small>
                 </div>
-                <div class="d-flex flex-wrap align-items-center gap-2">
-                    <span class="badge rounded-pill badge-info-neutral"
-                          title="Elastisitas permintaan mengukur kepekaan volume penjualan terhadap perubahan harga. Nilai −0,6 berarti kenaikan harga 10% diperkirakan menurunkan porsi terjual sebesar 6%.">
-                        <i class="bi bi-info-circle-fill me-1" aria-hidden="true"></i>Info Elastisitas: <span id="sim-elast-badge">−0,6</span>
-                    </span>
-                    <button type="button" id="sim-reset-pb08" class="btn btn-preset btn-sm">
-                        Reset Acuan PB-08
-                    </button>
-                </div>
+                <button class="btn btn-preset btn-sm fw-bold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#sim-custom-controls" aria-expanded="false" aria-controls="sim-custom-controls">
+                    <i class="bi bi-sliders2 me-1" aria-hidden="true"></i>Ubah Parameter Simulasi ▾
+                </button>
             </div>
 
-            <div class="row g-3 align-items-end mb-3">
-                <div class="col-12 col-md-5">
-                    <label for="sim-menu-select" class="form-label small fw-semibold mb-1">Pilih Menu yang Disimulasikan</label>
-                    <select id="sim-menu-select" class="form-select form-select-sm">
-                        @foreach($menus as $m)
-                            <option value="{{ $m['menu_name'] }}" @selected($m['menu_name'] === $simulation['menu_name'])>
-                                {{ $m['menu_name'] }}
-                                @if($m['menu_name'] === $simulation['menu_name']) (★ Terlaris — Acuan PB-08)
-                                @elseif($m['margin_pct'] < 20) (⚠ Margin {{ number_format($m['margin_pct'], 1, ',', '.') }}% &lt; 20%)
-                                @else (Margin {{ number_format($m['margin_pct'], 1, ',', '.') }}%)
-                                @endif
-                            </option>
-                        @endforeach
-                    </select>
-                </div>
-                <div class="col-7 col-md-4">
-                    <label for="sim-hike-range" class="form-label small fw-semibold mb-1 d-flex justify-content-between">
-                        <span>Persentase Kenaikan Harga</span>
-                        <strong class="text-brand-primary" id="sim-hike-label">+15%</strong>
-                    </label>
-                    <input id="sim-hike-range" type="range" class="form-range" min="0" max="35" step="1" value="15">
-                </div>
-                <div class="col-5 col-md-3">
-                    <label for="sim-elasticity-input" class="form-label small fw-semibold mb-1">Asumsi Elastisitas</label>
-                    <input id="sim-elasticity-input" type="number" class="form-control form-control-sm" step="0.1" min="-2.0" max="0.0" value="-0.6">
-                </div>
-            </div>
-
-            <div class="row g-2 small">
-                <div class="col-6 col-md-4 col-xl">
-                    <div class="p-2 rounded border bg-light h-100">
-                        <div class="text-muted">Harga Jual</div>
-                        <div class="fw-bold" id="sim-out-price">
+            <div class="row g-3">
+                <div class="col-6 col-lg-3">
+                    <div class="p-3 rounded border bg-light h-100">
+                        <div class="small text-muted mb-1">Harga Jual</div>
+                        <div class="fw-bold fs-6" id="sim-out-price">
                             Rp {{ number_format($simulation['p0'], 0, ',', '.') }} &rarr; Rp {{ number_format($simulation['p1'], 0, ',', '.') }}
                         </div>
+                        <div class="small mt-1" id="sim-out-margin"></div>
                     </div>
                 </div>
-                <div class="col-6 col-md-4 col-xl">
-                    <div class="p-2 rounded border bg-light h-100">
-                        <div class="text-muted">Margin Menu (Target ≥ 20%)</div>
-                        <div class="fw-bold" id="sim-out-margin">—</div>
-                    </div>
-                </div>
-                <div class="col-6 col-md-4 col-xl">
-                    <div class="p-2 rounded border bg-light h-100">
-                        <div class="text-muted">Proyeksi Volume</div>
-                        <div class="fw-bold" id="sim-out-qty">
+                <div class="col-6 col-lg-3">
+                    <div class="p-3 rounded border bg-light h-100">
+                        <div class="small text-muted mb-1">Proyeksi Volume</div>
+                        <div class="fw-bold fs-6" id="sim-out-qty">
                             {{ number_format($simulation['q0'], 0, ',', '.') }} &rarr; {{ number_format($simulation['q1'], 0, ',', '.') }} porsi (−9,0%)
                         </div>
                     </div>
                 </div>
-                <div class="col-6 col-md-6 col-xl">
-                    <div class="p-2 rounded border bg-light h-100">
-                        <div class="text-muted">Proyeksi Pendapatan</div>
-                        <div class="fw-bold text-success" id="sim-out-rev">
+                <div class="col-6 col-lg-3">
+                    <div class="p-3 rounded border bg-light h-100">
+                        <div class="small text-muted mb-1">Proyeksi Pendapatan</div>
+                        <div class="fw-bold fs-6 text-success" id="sim-out-rev">
                             Rp {{ number_format($simulation['rev1'], 0, ',', '.') }} ({{ str_replace('.', ',', sprintf('%+.2f%%', $simulation['rev_diff_pct'])) }})
                         </div>
                     </div>
                 </div>
-                <div class="col-12 col-md-6 col-xl">
-                    <div class="p-2 rounded border bg-light h-100">
-                        <div class="text-muted">Proyeksi Laba Kotor</div>
-                        <div class="fw-bold text-success" id="sim-out-gp">
+                <div class="col-6 col-lg-3">
+                    <div class="p-3 rounded border bg-light h-100">
+                        <div class="small text-muted mb-1">Proyeksi Laba Kotor</div>
+                        <div class="fw-bold fs-5 text-success" id="sim-out-gp">
                             Rp {{ number_format($simulation['gp1'], 0, ',', '.') }} ({{ str_replace('.', ',', sprintf('%+.2f%%', $simulation['gp_diff_pct'])) }})
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="collapse mt-3 pt-3 border-top" id="sim-custom-controls">
+                <div class="row g-3 align-items-end">
+                    <div class="col-12 col-md-5">
+                        <label for="sim-menu-select" class="form-label small fw-bold mb-1">Pilih Menu Simulasi</label>
+                        <select id="sim-menu-select" class="form-select form-select-sm">
+                            @foreach($menus as $m)
+                                <option value="{{ $m['menu_name'] }}" @selected($m['menu_name'] === $simulation['menu_name'])>
+                                    {{ $m['menu_name'] }}
+                                    @if($m['menu_name'] === $simulation['menu_name']) (★ Terlaris — Acuan PB-08)
+                                    @elseif($m['margin_pct'] < 20) (⚠ Margin {{ number_format($m['margin_pct'], 1, ',', '.') }}%)
+                                    @else (Margin {{ number_format($m['margin_pct'], 1, ',', '.') }}%)
+                                    @endif
+                                </option>
+                            @endforeach
+                        </select>
+                    </div>
+                    <div class="col-7 col-md-4">
+                        <label for="sim-hike-range" class="form-label small fw-bold mb-1 d-flex justify-content-between">
+                            <span>Kenaikan Harga</span>
+                            <strong class="text-brand-primary" id="sim-hike-label">+15%</strong>
+                        </label>
+                        <input id="sim-hike-range" type="range" class="form-range" min="0" max="35" step="1" value="15">
+                    </div>
+                    <div class="col-5 col-md-3 d-flex gap-2 align-items-end">
+                        <div class="flex-grow-1">
+                            <label for="sim-elasticity-input" class="form-label small fw-bold mb-1">Elastisitas</label>
+                            <input id="sim-elasticity-input" type="number" class="form-control form-control-sm" step="0.1" min="-2.0" max="0.0" value="-0.6">
+                        </div>
+                        <button type="button" id="sim-reset-pb08" class="btn btn-reset-filter btn-sm">Reset</button>
                     </div>
                 </div>
             </div>
@@ -99,37 +94,40 @@
 </div>
 @endif
 
-<div class="row g-3 mb-4">
+<div class="row g-4 mb-4">
     <div class="col-12 col-lg-6">
-        <div class="card-noulicieus p-3 h-100">
+        <div class="card-noulicieus p-3 p-lg-4 h-100">
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                 <h2 class="h6 fw-bold mb-0">Margin Keuntungan per Menu</h2>
-                <div class="small d-flex align-items-center gap-3">
+                <div class="chart-legend-inline d-flex align-items-center gap-3">
                     <span><span class="legend-swatch" style="background-color: var(--status-danger);"></span>&lt; 20% Perlu Tindakan</span>
                     <span><span class="legend-swatch" style="background-color: var(--brand-primary);"></span>≥ 20% Aman</span>
                 </div>
             </div>
-            <div id="chart-menu-margin" class="plotly-chart-box" style="height: 380px;" role="img"
+            <div id="chart-menu-margin" class="plotly-chart-box" style="height: 370px;" role="img"
                  aria-label="Grafik batang horizontal persentase margin keuntungan per menu terhadap batas minimum 20 persen"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
-        <div class="card-noulicieus p-3 h-100">
+        <div class="card-noulicieus p-3 p-lg-4 h-100">
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-                <h2 class="h6 fw-bold mb-0">Matriks Kuadran Volume vs Margin</h2>
-                <span class="small text-muted">Menu Engineering (Hover titik untuk detail)</span>
+                <h2 class="h6 fw-bold mb-0">Volume Penjualan vs Margin (%)</h2>
+                <div class="chart-legend-inline d-flex align-items-center gap-3">
+                    <span><span class="legend-swatch" style="background-color: var(--status-danger);"></span>Margin &lt; 20%</span>
+                    <span><span class="legend-swatch" style="background-color: var(--brand-primary);"></span>Margin ≥ 20%</span>
+                </div>
             </div>
-            <div id="chart-vol-margin" class="plotly-chart-box" style="height: 380px;" role="img"
-                 aria-label="Matriks kuadran scatter plot hubungan volume porsi terjual dengan persentase margin per menu"></div>
+            <div id="chart-vol-margin" class="plotly-chart-box" style="height: 370px;" role="img"
+                 aria-label="Scatter plot hubungan volume porsi terjual dengan persentase margin per menu"></div>
         </div>
     </div>
 </div>
 
-<div class="row g-3" id="tabel-stok-menu">
+<div class="row g-4" id="tabel-stok-menu">
     <div class="col-12">
         <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
-            <h2 class="section-title fw-bold mb-0">Ringkasan HPP, Margin &amp; Stok Siap Saji</h2>
-            <span class="small text-muted">Klik judul kolom (▲▼) untuk mengurutkan · Stok merupakan snapshot akhir periode (31 Okt 2026)</span>
+            <h2 class="section-title fw-bold mb-0">Tabel HPP, Margin &amp; Stok Menu</h2>
+            <span class="small text-muted">Klik judul kolom (▲▼) untuk mengurutkan · Stok adalah snapshot 31-10-2026</span>
         </div>
         <div class="card-noulicieus p-3">
             <div class="table-responsive">
@@ -140,10 +138,10 @@
                             <th class="sortable-th" data-sort-col="1" data-sort-type="text">Kategori <span class="sort-indicator">↕</span></th>
                             <th class="text-end sortable-th" data-sort-col="2" data-sort-type="num">Harga Jual (Rp) <span class="sort-indicator">↕</span></th>
                             <th class="text-end sortable-th" data-sort-col="3" data-sort-type="num">HPP (Rp) <span class="sort-indicator">↕</span></th>
-                            <th class="text-end sortable-th" data-sort-col="4" data-sort-type="num">Margin (Target ≥ 20%) <span class="sort-indicator">▲</span></th>
+                            <th class="text-end sortable-th" data-sort-col="4" data-sort-type="num">Margin (≥ 20%) <span class="sort-indicator">▲</span></th>
                             <th class="text-end sortable-th" data-sort-col="5" data-sort-type="num">Terjual (Porsi) <span class="sort-indicator">↕</span></th>
-                            <th class="text-end sortable-th" data-sort-col="6" data-sort-type="num">Stok Bahan (Porsi, Kritis ≤ 15) <span class="sort-indicator">↕</span></th>
-                            <th class="text-center">Tindakan</th>
+                            <th class="text-end sortable-th" data-sort-col="6" data-sort-type="num">Stok (Kritis ≤ 15) <span class="sort-indicator">↕</span></th>
+                            <th class="text-center">Simulasi</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -261,7 +259,7 @@ const classifyQuadrant = (qty, margin) => {
     if (margin >= 20 && qty >= medianVolume) return 'Star (Pertahankan)';
     if (margin < 20 && qty >= medianVolume) return 'Plowhorse (Naikkan Harga / Tekan HPP)';
     if (margin >= 20 && qty < medianVolume) return 'Puzzle (Promosikan)';
-    return 'Dog (Evaluasi / Re-engineering)';
+    return 'Dog (Evaluasi Menu)';
 };
 
 const scatterAnnotations = [];
@@ -276,33 +274,18 @@ menus.forEach((m) => {
         text: '<b>' + m.menu_name + '</b>',
         showarrow: true,
         arrowhead: 0,
-        arrowwidth: 1,
+        arrowwidth: 1.2,
         arrowcolor: m.margin_pct < 20 ? NOULICIEUS.colors.danger : NOULICIEUS.colors.primary,
         ax: isRightEdge ? -58 : 48,
         ay: isLow ? -20 : (m.margin_pct < 20 ? 20 : -18),
         font: {
-            size: 10.5,
+            size: 11,
             color: m.margin_pct < 20 ? NOULICIEUS.colors.danger : NOULICIEUS.colors.primary,
         },
-        bgcolor: 'rgba(255,255,255,0.88)',
+        bgcolor: 'rgba(255,255,255,0.9)',
         borderpad: 2,
     });
 });
-
-const quadrantLabels = [
-    { x: maxQty * 1.08, y: maxMargin * 1.06, text: '<b>STAR</b> (Laris · Margin Sehat)', xanchor: 'right', color: NOULICIEUS.colors.success },
-    { x: Math.max(minQty - 6, 0), y: maxMargin * 1.06, text: '<b>PUZZLE</b> (Margin Sehat · Kurang Laris)', xanchor: 'left', color: NOULICIEUS.colors.primary },
-    { x: maxQty * 1.08, y: 5, text: '<b>PLOWHORSE</b> (Laris · Margin < 20%)', xanchor: 'right', color: NOULICIEUS.colors.danger },
-    { x: Math.max(minQty - 6, 0), y: 5, text: '<b>DOG</b> (Kurang Laris · Margin < 20%)', xanchor: 'left', color: NOULICIEUS.colors.neutral },
-].map((q) => ({
-    x: q.x,
-    y: q.y,
-    text: q.text,
-    showarrow: false,
-    xanchor: q.xanchor,
-    font: { size: 9.5, color: q.color },
-    opacity: 0.85,
-}));
 
 renderChart('chart-vol-margin', [{
     x: menus.map((m) => m.qty_sold),
@@ -342,13 +325,12 @@ renderChart('chart-vol-margin', [{
         },
         {
             type: 'line', x0: medianVolume, x1: medianVolume, y0: 0, y1: 1, yref: 'paper',
-            line: { color: '#8C8499', width: 1.5, dash: 'dot' },
+            line: { color: '#8C8499', width: 1.4, dash: 'dot' },
         },
     ],
-    annotations: [...quadrantLabels, ...scatterAnnotations],
+    annotations: scatterAnnotations,
 });
 
-// Interactive Price Elasticity Simulator
 const menuSelect = document.getElementById('sim-menu-select');
 const hikeRange = document.getElementById('sim-hike-range');
 const elastInput = document.getElementById('sim-elasticity-input');
@@ -379,27 +361,27 @@ function updatePriceSimulation() {
     const qtyDiff = q0 > 0 ? ((q1 - q0) / q0) * 100 : 0;
 
     document.getElementById('sim-menu-title').textContent = chosen.menu_name;
+    document.getElementById('sim-hike-title').textContent = '+' + hikeRange.value + '%';
     document.getElementById('sim-hike-label').textContent = '+' + hikeRange.value + '%';
     document.getElementById('sim-elast-badge').textContent = formatIdNumber(elasticity, 1).replace('-', '−');
 
     document.getElementById('sim-out-price').innerHTML =
         `Rp ${Math.round(p0).toLocaleString('id-ID')} &rarr; Rp ${p1.toLocaleString('id-ID')}`;
 
-    const marginTone = m1 >= 20 ? 'text-success' : 'text-danger';
-    const marginStatus = m1 >= 20 ? '✓ Aman' : '⚠ < 20%';
+    const marginTone = m1 >= 20 ? 'text-success fw-semibold' : 'text-danger fw-semibold';
     document.getElementById('sim-out-margin').innerHTML =
-        `${formatIdNumber(m0, 1)}% &rarr; <span class="${marginTone}">${formatIdNumber(m1, 1)}% (${marginStatus})</span>`;
+        `Margin: ${formatIdNumber(m0, 1)}% &rarr; <span class="${marginTone}">${formatIdNumber(m1, 1)}%</span>`;
 
     document.getElementById('sim-out-qty').innerHTML =
         `${q0.toLocaleString('id-ID')} &rarr; ${q1.toLocaleString('id-ID')} porsi (${qtyDiff >= 0 ? '+' : ''}${formatIdNumber(qtyDiff, 1)}%)`;
 
     const revClass = revDiff >= 0 ? 'text-success' : 'text-danger';
-    document.getElementById('sim-out-rev').className = 'fw-bold ' + revClass;
+    document.getElementById('sim-out-rev').className = 'fw-bold fs-6 ' + revClass;
     document.getElementById('sim-out-rev').textContent =
         `Rp ${rev1.toLocaleString('id-ID')} (${revDiff >= 0 ? '+' : ''}${formatIdNumber(revDiff, 2)}%)`;
 
     const gpClass = gpDiff >= 0 ? 'text-success' : 'text-danger';
-    document.getElementById('sim-out-gp').className = 'fw-bold ' + gpClass;
+    document.getElementById('sim-out-gp').className = 'fw-bold fs-5 ' + gpClass;
     document.getElementById('sim-out-gp').textContent =
         `Rp ${gp1.toLocaleString('id-ID')} (${gpDiff >= 0 ? '+' : ''}${formatIdNumber(gpDiff, 2)}%)`;
 }
@@ -422,6 +404,10 @@ if (menuSelect && hikeRange && elastInput) {
 document.querySelectorAll('[data-simulate-menu]').forEach((btn) => {
     btn.addEventListener('click', () => {
         const targetMenu = btn.getAttribute('data-simulate-menu');
+        const collapseEl = document.getElementById('sim-custom-controls');
+        if (collapseEl && window.bootstrap) {
+            new bootstrap.Collapse(collapseEl, { toggle: false }).show();
+        }
         if (menuSelect && targetMenu) {
             menuSelect.value = targetMenu;
             const item = menus.find((m) => m.menu_name === targetMenu);
@@ -436,7 +422,6 @@ document.querySelectorAll('[data-simulate-menu]').forEach((btn) => {
     });
 });
 
-// Client-side sortable table headers
 const profitTable = document.getElementById('menu-profit-table');
 if (profitTable) {
     let sortState = { col: 4, asc: true };

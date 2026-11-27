@@ -48,9 +48,23 @@ function normalizeAxis(axis) {
 
 function renderChart(elementId, traces, layout = {}) {
     const defaultRight = layout.yaxis2 ? 80 : 40;
+    const mergedLegend = {
+        font: {
+            family: NOULICIEUS.fontFamily,
+            size: 13,
+            weight: 700,
+            color: NOULICIEUS.colors.dark,
+        },
+        ...(layout.legend || {}),
+        ...(layout.legend && layout.legend.font
+            ? { font: { family: NOULICIEUS.fontFamily, size: 13, weight: 700, color: NOULICIEUS.colors.dark, ...layout.legend.font } }
+            : {}),
+    };
+
     const finalLayout = {
         separators: ',.',
         ...layout,
+        legend: mergedLegend,
         paper_bgcolor: NOULICIEUS.colors.bg,
         plot_bgcolor: NOULICIEUS.colors.bg,
         font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 12.5 },
@@ -118,9 +132,9 @@ function renderBranchMap(elementId, branches) {
                 [1, NOULICIEUS.colors.cbSafeHigh],
             ],
             colorbar: {
-                title: { text: 'Telat (%)', font: { size: 12 } },
-                thickness: 12,
-                tickfont: { size: 11 },
+                title: { text: '<b>Telat (%)</b>', font: { size: 12.5, weight: 700, color: NOULICIEUS.colors.dark } },
+                thickness: 14,
+                tickfont: { size: 12, weight: 700, color: NOULICIEUS.colors.dark },
             },
         },
     };
@@ -161,7 +175,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => window.dispatchEvent(new Event('resize')), 220);
         };
         try {
-            if (localStorage.getItem('nl_sidebar_collapsed') === '1' && window.innerWidth >= 1200) {
+            if (localStorage.getItem('nl_sidebar_collapsed') === '1' && window.innerWidth >= 992) {
                 sidebar.classList.add('is-collapsed');
             }
         } catch (_) {}

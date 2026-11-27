@@ -32,7 +32,7 @@
     $branchNames = ['BR-PDG' => 'Cabang Padang', 'BR-BKT' => 'Cabang Bukittinggi'];
     $contextBranch = $branchNames[request('branch_id', '')] ?? 'Semua Cabang';
     $contextCat = request('category') ?: 'Semua Kategori';
-    $defaultContextSubtitle = "Periode {$formatDmyDate($activeStart)} s.d. {$formatDmyDate($activeEnd)} · {$contextBranch} · {$contextCat} · Operasional 08:00–18:00 WIB";
+    $defaultContextSubtitle = "Periode {$formatDmyDate($activeStart)} s.d. {$formatDmyDate($activeEnd)} · {$contextBranch} · {$contextCat}";
 @endphp
 
 <a href="#main-content" class="visually-hidden-focusable position-absolute top-0 start-0 m-2 btn btn-brand btn-sm z-3">
@@ -40,7 +40,7 @@
 </a>
 
 <div class="d-flex flex-column min-vh-100">
-    <nav class="navbar navbar-expand-lg navbar-dark topbar px-3 px-lg-4 py-2" aria-label="Navigasi modul dashboard">
+    <nav class="navbar navbar-expand-lg navbar-dark topbar sticky-top px-3 px-lg-4 py-2" aria-label="Navigasi modul dashboard">
         <div class="container-fluid px-0">
             <a href="{{ route('dashboard.overview', $query) }}" class="navbar-brand d-flex align-items-center gap-2 py-1 me-lg-4">
                 <img src="{{ asset('images/brand_logo.jpg') }}" alt="Logo Resmi Restoran Noulicieus"
@@ -79,19 +79,18 @@
         </div>
     </nav>
 
-    <div class="d-flex flex-column flex-xl-row flex-grow-1" id="dashboard-shell">
-        <aside class="filter-sidebar p-3" id="filter-sidebar" aria-label="Bilah samping Panel Filter">
-            <div class="filter-sidebar-sticky">
-                <x-filter-bar />
-            </div>
+    <div class="d-flex flex-column flex-lg-row flex-grow-1" id="dashboard-shell">
+        <aside class="filter-sidebar" id="filter-sidebar" aria-label="Bilah samping Panel Filter">
+            <x-filter-bar />
         </aside>
 
         <main id="main-content" class="flex-grow-1 min-w-0 p-3 p-lg-4 @yield('main_class')">
-            <header class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+            <header class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
                 <div>
                     <h1 class="h4 fw-bold mb-0">@yield('page_title', 'Overview')</h1>
                     <small class="page-subtitle text-muted d-inline-block">@yield('page_subtitle', $defaultContextSubtitle)</small>
                 </div>
+                @yield('header_badge')
             </header>
 
             @yield('content')

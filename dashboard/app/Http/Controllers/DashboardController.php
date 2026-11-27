@@ -46,22 +46,38 @@ class DashboardController extends Controller
         $tables = $this->analytics->getTables($filters);
         $orders = $this->analytics->getOrders($filters);
         $ordersByTable = $orders->whereNotNull('table_id')->groupBy('table_id');
+        $byBranch = $tables->groupBy(fn ($t) => $t->branch->branch_name ?? $t->branch_id);
 
-        $tableStats = [];
-        foreach ($tables as $table) {
-            $tOrders = $ordersByTable->get($table->table_id, collect());
-            $tableStats[$table->table_id] = [
-                'orders_count' => $tOrders->count(),
-                'revenue'      => (float) $tOrders->sum('revenue'),
-                'avg_prep'     => $tOrders->isNotEmpty() ? round((float) $tOrders->avg('prep_minutes'), 1) : null,
-            ];
+        $zoneMetrics = [];
+        foreach ($byBranch as $branchName => $branchTables) {
+            $branchTotalRev = 0.0;
+            $rawZones = [];
+            foreach ($branchTables->groupBy('zone') as $zoneName => $zoneTables) {
+                $zoneOrders = $zoneTables->flatMap(fn ($t) => $ordersByTable->get($t->table_id, collect()));
+                $rev = (float) $zoneOrders->sum('revenue');
+                $cnt = $zoneOrders->count();
+                $branchTotalRev += $rev;
+                $rawZones[$zoneName] = [
+                    'orders_count' => $cnt,
+                    'revenue'      => $rev,
+                    'avg_spend'    => $cnt > 0 ? $rev / $cnt : 0.0,
+                ];
+            }
+            $maxZoneRev = !empty($rawZones) ? max(array_column($rawZones, 'revenue')) : 0.0;
+            foreach ($rawZones as $zoneName => $zData) {
+                $zoneMetrics[$branchName][$zoneName] = [
+                    ...$zData,
+                    'rev_share_pct' => $branchTotalRev > 0 ? ($zData['revenue'] / $branchTotalRev) * 100 : 0.0,
+                    'is_top_zone'   => $maxZoneRev > 0 && abs($zData['revenue'] - $maxZoneRev) < 0.01,
+                ];
+            }
         }
 
         return view('dashboard.tables', [
-            'tables'     => $tables,
-            'byBranch'   => $tables->groupBy(fn ($t) => $t->branch->branch_name ?? $t->branch_id),
-            'tableStats' => $tableStats,
-            'summary'    => [
+            'tables'      => $tables,
+            'byBranch'    => $byBranch,
+            'zoneMetrics' => $zoneMetrics,
+            'summary'     => [
                 'occupied'        => $tables->where('status', 'Occupied')->count(),
                 'available'       => $tables->where('status', 'Available')->count(),
                 'reserved'        => $tables->where('status', 'Reserved')->count(),
