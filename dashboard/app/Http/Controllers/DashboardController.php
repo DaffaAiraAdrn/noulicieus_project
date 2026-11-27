@@ -44,15 +44,32 @@ class DashboardController extends Controller
     {
         $filters = $this->analytics->extractFilters($request);
         $tables = $this->analytics->getTables($filters);
+        $orders = $this->analytics->getOrders($filters);
+        $ordersByTable = $orders->whereNotNull('table_id')->groupBy('table_id');
+
+        $tableStats = [];
+        foreach ($tables as $table) {
+            $tOrders = $ordersByTable->get($table->table_id, collect());
+            $tableStats[$table->table_id] = [
+                'orders_count' => $tOrders->count(),
+                'revenue'      => (float) $tOrders->sum('revenue'),
+                'avg_prep'     => $tOrders->isNotEmpty() ? round((float) $tOrders->avg('prep_minutes'), 1) : null,
+            ];
+        }
 
         return view('dashboard.tables', [
-            'tables'   => $tables,
-            'byBranch' => $tables->groupBy(fn ($t) => $t->branch->branch_name ?? $t->branch_id),
-            'summary'  => [
-                'occupied'  => $tables->where('status', 'Occupied')->count(),
-                'available' => $tables->where('status', 'Available')->count(),
-                'reserved'  => $tables->where('status', 'Reserved')->count(),
-                'total'     => $tables->count(),
+            'tables'     => $tables,
+            'byBranch'   => $tables->groupBy(fn ($t) => $t->branch->branch_name ?? $t->branch_id),
+            'tableStats' => $tableStats,
+            'summary'    => [
+                'occupied'        => $tables->where('status', 'Occupied')->count(),
+                'available'       => $tables->where('status', 'Available')->count(),
+                'reserved'        => $tables->where('status', 'Reserved')->count(),
+                'total'           => $tables->count(),
+                'occupied_seats'  => (int) $tables->where('status', 'Occupied')->sum('capacity'),
+                'available_seats' => (int) $tables->where('status', 'Available')->sum('capacity'),
+                'reserved_seats'  => (int) $tables->where('status', 'Reserved')->sum('capacity'),
+                'total_seats'     => (int) $tables->sum('capacity'),
             ],
         ]);
     }

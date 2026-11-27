@@ -1,8 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Sales & Reports')
-@section('page_title', 'Penjualan, Kanal Layanan & Rating')
-@section('page_subtitle', 'Kontribusi kategori menu, perbandingan Dine-in vs Takeaway, dan partisipasi ulasan')
+@section('page_title', 'Penjualan, Kanal Layanan & Ulasan')
 
 @section('content')
 <div class="row g-3 mb-4">
@@ -54,7 +53,7 @@
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
                     <h2 class="h6 fw-bold mb-0">Sentimen &amp; Kata Kunci Keluhan</h2>
                     <span class="badge rounded-pill {{ $reviewSummary['complaint_reviews'] > 0 ? 'badge-fail' : 'badge-pass' }}">
-                        {{ $reviewSummary['complaint_reviews'] }} Keluhan / {{ $reviewSummary['total_reviews'] }} Ulasan
+                        {{ $reviewSummary['complaint_reviews'] }} Keluhan dari {{ $reviewSummary['total_reviews'] }} Ulasan
                     </span>
                 </div>
                 <div class="row g-2 mb-3">
@@ -109,7 +108,7 @@ renderChart('chart-category-rev', [{
     type: 'bar',
     orientation: 'h',
     marker: { color: NOULICIEUS.colors.primary },
-    text: catRev.values.map((v) => '\u00A0<b>Rp ' + (v / 1_000_000).toFixed(1) + ' Juta</b>'),
+    text: catRev.values.map((v) => '\u00A0<b>Rp ' + formatIdNumber(v / 1_000_000, 1) + ' Juta</b>'),
     textposition: 'outside',
     textfont: { size: 12, weight: 700, color: NOULICIEUS.colors.dark },
     cliponaxis: false,
@@ -196,7 +195,7 @@ renderChart('chart-sales-trend', [{
     line: { color: NOULICIEUS.colors.primary, width: 2.5 },
     marker: { size: 7, color: NOULICIEUS.colors.primary },
     hovertemplate:
-        '<b>%{x|%d %b %Y}</b><br>' +
+        '<b>%{x|%d-%m-%Y}</b><br>' +
         'Pendapatan: <b>Rp %{y:.2f} Juta</b><br>' +
         'Volume: <b>%{customdata} pesanan</b><extra></extra>',
 }], {
@@ -204,7 +203,7 @@ renderChart('chart-sales-trend', [{
     xaxis: {
         title: 'Tanggal (Oktober 2026)',
         tickformat: '%d %b',
-        hoverformat: '%d %b %Y',
+        hoverformat: '%d-%m-%Y',
     },
     yaxis: {
         title: 'Pendapatan (Juta Rp)',

@@ -2,7 +2,6 @@
 
 @section('title', 'Kitchen')
 @section('page_title', 'Performa Dapur & SLA Penyajian')
-@section('page_subtitle', 'Distribusi waktu saji, perbandingan antar cabang, dan beban jam puncak')
 
 @section('content')
 <div class="row g-3 mb-4">
@@ -125,14 +124,14 @@ const summaryTrace = {
     x: branchStats.map((s) => s.name),
     y: branchStats.map((s) => s.median),
     customdata: branchStats.map((s) => [
-        s.max.toFixed(1),
-        s.q3.toFixed(1),
-        s.median.toFixed(1),
-        s.mean.toFixed(1),
-        s.q1.toFixed(1),
-        s.min.toFixed(1),
+        formatIdNumber(s.max, 1),
+        formatIdNumber(s.q3, 1),
+        formatIdNumber(s.median, 1),
+        formatIdNumber(s.mean, 1),
+        formatIdNumber(s.q1, 1),
+        formatIdNumber(s.min, 1),
         s.count,
-        s.delayedPct.toFixed(1),
+        formatIdNumber(s.delayedPct, 1),
     ]),
     type: 'scatter',
     mode: 'markers',
@@ -190,7 +189,7 @@ renderChart('chart-branch-box', [...boxTraces, summaryTrace], {
 });
 
 const delayedPct = hourly.total.map((total, idx) =>
-    total > 0 ? ((hourly.delayed[idx] / total) * 100).toFixed(1) : '0.0'
+    total > 0 ? formatIdNumber((hourly.delayed[idx] / total) * 100, 1) : '0,0'
 );
 
 renderChart('chart-hourly-load', [

@@ -25,11 +25,23 @@ class DashboardAnalyticsService
     public function extractFilters(Request $request): array
     {
         return [
-            'start_date' => $request->input('start_date', '2026-10-01'),
-            'end_date'   => $request->input('end_date', '2026-10-31'),
+            'start_date' => $this->normalizeIsoDate((string) $request->input('start_date', '2026-10-01'), '2026-10-01'),
+            'end_date'   => $this->normalizeIsoDate((string) $request->input('end_date', '2026-10-31'), '2026-10-31'),
             'branch_id'  => $request->input('branch_id') ?: null,
             'category'   => $request->input('category') ?: null,
         ];
+    }
+
+    private function normalizeIsoDate(string $value, string $fallback): string
+    {
+        $trimmed = trim($value);
+        if (preg_match('/^(\d{2})[-\/](\d{2})[-\/](\d{4})$/', $trimmed, $m)) {
+            return "{$m[3]}-{$m[2]}-{$m[1]}";
+        }
+        if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $trimmed)) {
+            return $trimmed;
+        }
+        return $fallback;
     }
 
     public function getMenus(array $filters): Collection
@@ -97,49 +109,73 @@ class DashboardAnalyticsService
     {
         $lowMargin = $menus->where('margin_pct', '<', self::MIN_MARGIN_PCT);
         $lowStock = $menus->where('stock_qty', '<=', self::CRITICAL_STOCK);
+        $slaPassed = $kpis['on_time_rate_pct'] > self::TARGET_ON_TIME_PCT;
+        $tolPassed = $kpis['within_20_rate_pct'] >= self::TARGET_WITHIN_20_PCT;
+        $netPassed = $kpis['net_margin_pct'] >= self::TARGET_NET_MARGIN_PCT;
 
-        return [
+        $rules = [
             [
-                'title'  => 'SLA Penyajian <= 15 Menit (Target > 90%)',
-                'status' => $kpis['on_time_rate_pct'] > self::TARGET_ON_TIME_PCT ? 'pass' : 'fail',
-                'metric' => number_format($kpis['on_time_rate_pct'], 2) . '%',
-                'action' => $kpis['on_time_rate_pct'] > self::TARGET_ON_TIME_PCT
-                    ? 'Kecepatan dapur memenuhi standar layanan.'
-                    : 'Tambah staf prep pada jam puncak (12:00–14:00) terutama di cabang dengan antrean tinggi.',
+                'title'      => $slaPassed
+                    ? 'Ketepatan SLA ≤ 15 Menit Memenuhi Target (> 90%)'
+                    : 'Ketepatan SLA ≤ 15 Menit di Bawah Target (> 90%)',
+                'status'     => $slaPassed ? 'pass' : 'fail',
+                'metric'     => number_format($kpis['on_time_rate_pct'], 2, ',', '.') . '%',
+                'action'     => $slaPassed
+                    ? 'Kecepatan penyajian dapur sudah melampaui target layanan standar.'
+                    : 'Tambah staf prep pada jam puncak (12:00–14:00 WIB) di cabang dengan antrean tinggi.',
+                'link_route' => 'dashboard.kitchen',
+                'link_label' => 'Buka Performa Dapur →',
             ],
             [
-                'title'  => 'Margin Menu >= 20% (Target 0 Menu Rendah)',
-                'status' => $lowMargin->isEmpty() ? 'pass' : 'fail',
-                'metric' => $lowMargin->count() . ' menu',
-                'action' => $lowMargin->isEmpty()
-                    ? 'Seluruh menu pada filter aktif memiliki margin sehat.'
+                'title'      => $lowMargin->isEmpty()
+                    ? 'Seluruh Menu Memiliki Margin Sehat (≥ 20%)'
+                    : $lowMargin->count() . ' Menu Memiliki Margin di Bawah 20%',
+                'status'     => $lowMargin->isEmpty() ? 'pass' : 'fail',
+                'metric'     => $lowMargin->count() . ' menu',
+                'action'     => $lowMargin->isEmpty()
+                    ? 'Tidak ada menu dengan margin kotor di bawah batas minimum 20%.'
                     : 'Evaluasi HPP atau harga jual: ' . $lowMargin->pluck('menu_name')->join(', ') . '.',
+                'link_route' => 'dashboard.profit',
+                'link_label' => 'Buka Food Cost & Profit →',
             ],
             [
-                'title'  => 'Batas Toleransi <= 20 Menit (Target >= 95%)',
-                'status' => $kpis['within_20_rate_pct'] >= self::TARGET_WITHIN_20_PCT ? 'pass' : 'fail',
-                'metric' => number_format($kpis['within_20_rate_pct'], 2) . '%',
-                'action' => $kpis['within_20_rate_pct'] >= self::TARGET_WITHIN_20_PCT
-                    ? 'Keterlambatan ekstrem terkendali di bawah batas toleransi.'
-                    : 'Audit bottleneck dapur untuk pesanan yang melewati 20 menit.',
-            ],
-            [
-                'title'  => 'Stok Bahan Kritis <= 15 Unit (Target 0 Menu)',
-                'status' => $lowStock->isEmpty() ? 'pass' : 'fail',
-                'metric' => $lowStock->count() . ' menu',
-                'action' => $lowStock->isEmpty()
-                    ? 'Ketersediaan stok menu berada di level aman.'
+                'title'      => $lowStock->isEmpty()
+                    ? 'Stok Bahan Baku Seluruh Menu Aman (> 15 Unit)'
+                    : $lowStock->count() . ' Menu Berada pada Stok Kritis (≤ 15 Unit)',
+                'status'     => $lowStock->isEmpty() ? 'pass' : 'fail',
+                'metric'     => $lowStock->count() . ' menu',
+                'action'     => $lowStock->isEmpty()
+                    ? 'Ketersediaan stok bahan baku berada di atas batas minimum.'
                     : 'Segera restock bahan baku: ' . $lowStock->pluck('menu_name')->join(', ') . '.',
+                'link_route' => 'dashboard.profit',
+                'link_hash'  => '#tabel-stok-menu',
+                'link_label' => 'Lihat Tabel Stok →',
             ],
             [
-                'title'  => 'Net Profit Margin >= 10% (OPEX 25%)',
-                'status' => $kpis['net_margin_pct'] >= self::TARGET_NET_MARGIN_PCT ? 'pass' : 'fail',
-                'metric' => number_format($kpis['net_margin_pct'], 2) . '%',
-                'action' => $kpis['net_margin_pct'] >= self::TARGET_NET_MARGIN_PCT
-                    ? 'Profitabilitas bersih berada di atas ambang aman.'
-                    : 'Kendalikan biaya bahan baku dan dorong penjualan kategori margin tinggi.',
+                'title'      => 'Toleransi Waktu Saji ≤ 20 Menit (Target ≥ 95%)',
+                'status'     => $tolPassed ? 'pass' : 'fail',
+                'metric'     => number_format($kpis['within_20_rate_pct'], 2, ',', '.') . '%',
+                'action'     => $tolPassed
+                    ? 'Keterlambatan ekstrem terkendali di bawah batas toleransi maksimum.'
+                    : 'Audit bottleneck dapur untuk pesanan yang melewati 20 menit.',
+                'link_route' => 'dashboard.kitchen',
+                'link_label' => 'Lihat Distribusi Saji →',
+            ],
+            [
+                'title'      => 'Net Profit Margin ≥ 10% (Asumsi OPEX 25%)',
+                'status'     => $netPassed ? 'pass' : 'fail',
+                'metric'     => number_format($kpis['net_margin_pct'], 2, ',', '.') . '%',
+                'action'     => $netPassed
+                    ? 'Profitabilitas bersih terjaga di atas ambang batas aman.'
+                    : 'Kendalikan biaya bahan baku dan dorong kategori bermargin tinggi.',
+                'link_route' => 'dashboard.profit',
+                'link_label' => 'Lihat Analisis Laba →',
             ],
         ];
+
+        usort($rules, fn (array $first, array $second) => ($first['status'] === 'fail' ? 0 : 1) <=> ($second['status'] === 'fail' ? 0 : 1));
+
+        return $rules;
     }
 
     public function dailyTrend(Collection $orders): array
@@ -158,18 +194,21 @@ class DashboardAnalyticsService
         return Branch::all()->map(function (Branch $branch) use ($orders) {
             $subset = $orders->where('branch_id', $branch->branch_id);
             $count = $subset->count();
-            $delayedPct = $count > 0 ? ($subset->where('prep_minutes', '>', self::SLA_STD_MIN)->count() / $count) * 100 : 0.0;
+            $onTimePct = $count > 0 ? ($subset->where('prep_minutes', '<=', self::SLA_STD_MIN)->count() / $count) * 100 : 0.0;
+            $delayedPct = $count > 0 ? 100.0 - $onTimePct : 0.0;
 
             return [
-                'branch_id'   => $branch->branch_id,
-                'branch_name' => $branch->branch_name,
-                'city'        => $branch->city,
-                'lat'         => (float) $branch->latitude,
-                'lon'         => (float) $branch->longitude,
-                'revenue'     => (float) $subset->sum('revenue'),
-                'orders'      => $count,
-                'avg_prep'    => $count > 0 ? round((float) $subset->avg('prep_minutes'), 1) : 0.0,
-                'delayed_pct' => round($delayedPct, 1),
+                'branch_id'    => $branch->branch_id,
+                'branch_name'  => $branch->branch_name,
+                'city'         => $branch->city,
+                'lat'          => (float) $branch->latitude,
+                'lon'          => (float) $branch->longitude,
+                'revenue'      => (float) $subset->sum('revenue'),
+                'orders'       => $count,
+                'avg_prep'     => $count > 0 ? round((float) $subset->avg('prep_minutes'), 1) : 0.0,
+                'on_time_pct'  => round($onTimePct, 2),
+                'delayed_pct'  => round($delayedPct, 2),
+                'sla_passed'   => $onTimePct > self::TARGET_ON_TIME_PCT,
             ];
         })->values()->all();
     }

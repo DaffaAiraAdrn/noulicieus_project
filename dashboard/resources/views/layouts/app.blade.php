@@ -6,7 +6,7 @@
     <title>@yield('title', 'Dashboard') — Noulicieus</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="{{ asset('css/noulicieus.css') }}" rel="stylesheet">
@@ -22,6 +22,17 @@
         ['route' => 'dashboard.sales',    'icon' => 'graph-up',     'label' => 'Sales & Reports'],
         ['route' => 'dashboard.profit',   'icon' => 'cash-coin',    'label' => 'Food Cost & Profit'],
     ];
+
+    $formatDmyDate = function (string $isoDate): string {
+        $parts = explode('-', $isoDate);
+        return count($parts) === 3 ? "{$parts[2]}-{$parts[1]}-{$parts[0]}" : $isoDate;
+    };
+    $activeStart = request('start_date', '2026-10-01');
+    $activeEnd = request('end_date', '2026-10-31');
+    $branchNames = ['BR-PDG' => 'Cabang Padang', 'BR-BKT' => 'Cabang Bukittinggi'];
+    $contextBranch = $branchNames[request('branch_id', '')] ?? 'Semua Cabang';
+    $contextCat = request('category') ?: 'Semua Kategori';
+    $defaultContextSubtitle = "Periode {$formatDmyDate($activeStart)} s.d. {$formatDmyDate($activeEnd)} · {$contextBranch} · {$contextCat} · Operasional 08:00–18:00 WIB";
 @endphp
 
 <a href="#main-content" class="visually-hidden-focusable position-absolute top-0 start-0 m-2 btn btn-brand btn-sm z-3">
@@ -60,27 +71,32 @@
                         </li>
                     @endforeach
                 </ul>
-                <div class="small text-secondary d-lg-none d-xl-block pt-2 pt-lg-0 border-top border-lg-0 border-secondary border-opacity-25">
-                    General Manager
+                <div class="topbar-role-badge mt-2 mt-lg-0">
+                    <i class="bi bi-person-badge-fill me-1" aria-hidden="true"></i>
+                    <span>General Manager</span>
                 </div>
             </div>
         </div>
     </nav>
 
-    <main id="main-content" class="flex-grow-1 p-3 p-lg-4 @yield('main_class')">
-        <header class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
-            <div>
-                <h1 class="h4 fw-bold mb-0">@yield('page_title', 'Overview')</h1>
-                <small class="page-subtitle text-muted d-inline-block">@yield('page_subtitle', 'Ringkasan operasional Noulicieus')</small>
+    <div class="d-flex flex-column flex-xl-row flex-grow-1" id="dashboard-shell">
+        <aside class="filter-sidebar p-3" id="filter-sidebar" aria-label="Bilah samping Panel Filter">
+            <div class="filter-sidebar-sticky">
+                <x-filter-bar />
             </div>
-        </header>
+        </aside>
 
-        @unless(View::hasSection('hide_top_filter'))
-            <x-filter-bar class="mb-4" />
-        @endunless
+        <main id="main-content" class="flex-grow-1 min-w-0 p-3 p-lg-4 @yield('main_class')">
+            <header class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+                <div>
+                    <h1 class="h4 fw-bold mb-0">@yield('page_title', 'Overview')</h1>
+                    <small class="page-subtitle text-muted d-inline-block">@yield('page_subtitle', $defaultContextSubtitle)</small>
+                </div>
+            </header>
 
-        @yield('content')
-    </main>
+            @yield('content')
+        </main>
+    </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
