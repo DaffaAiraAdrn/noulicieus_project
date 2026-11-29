@@ -67,17 +67,19 @@
 
     <div class="col-12 col-xl-7 d-flex">
         <div class="card-noulicieus p-3 p-lg-4 flex-grow-1 d-flex flex-column w-100">
-            <h2 class="h6 fw-bold mb-2">Tren Pendapatan &amp; Volume Pesanan Harian</h2>
+            <div class="card-header-divider">
+                <h2 class="h6 fw-bold mb-0">Tren Pendapatan &amp; Volume Pesanan Harian</h2>
+            </div>
             <div id="chart-overview-trend" class="flex-grow-1 overview-trend-chart plotly-chart-box" role="img"
                  aria-label="Grafik kombinasi tren pendapatan harian dan jumlah pesanan bulan Oktober 2026"></div>
         </div>
     </div>
 </div>
 
-<div class="row g-4 align-items-stretch" id="panel-insight">
+<div class="row g-4 align-items-stretch section-divider" id="panel-insight">
     <div class="col-12 col-xl-5">
         <div class="card-noulicieus p-3 p-lg-4 h-100">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div class="card-header-divider d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <h2 class="h6 fw-bold mb-0">Panel Insight &amp; Peringatan Otomatis</h2>
                 @if($activeAlertsCount > 0)
                     <span class="badge rounded-pill badge-fail">
@@ -101,9 +103,9 @@
 
     <div class="col-12 col-xl-7">
         <div class="card-noulicieus p-3 p-lg-4 h-100 d-flex flex-column">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+            <div class="card-header-divider d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <h2 class="h6 fw-bold mb-0">Peta Lokasi &amp; Kinerja Cabang</h2>
-                <span class="chart-legend-inline small">Ukuran = Pendapatan · Warna = % Terlambat</span>
+                <span class="chart-legend-inline">Ukuran = Pendapatan · Warna = % Terlambat</span>
             </div>
             <div id="chart-branch-map" class="flex-grow-1 overview-branch-map plotly-chart-box" role="img"
                  aria-label="Peta interaktif lokasi cabang Noulicieus Padang dan Bukittinggi berdasarkan pendapatan dan persentase keterlambatan"></div>
@@ -151,11 +153,6 @@ renderChart('chart-overview-trend', [
     },
 ], {
     hovermode: 'x unified',
-    hoverlabel: {
-        bgcolor: '#FFFFFF',
-        bordercolor: '#D8D2E1',
-        font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 12.5 },
-    },
     legend: { orientation: 'h', y: 1.14 },
     margin: { t: 28, b: 56 },
     xaxis: {

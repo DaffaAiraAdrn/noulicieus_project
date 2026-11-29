@@ -6,25 +6,31 @@
 @section('content')
 <div class="row g-3 mb-4">
     <div class="col-12">
-        <div class="card-noulicieus p-3">
-            <h2 class="h6 fw-bold mb-2">Beban Pesanan &amp; Keterlambatan per Jam Operasional</h2>
+        <div class="card-noulicieus p-3 p-lg-4">
+            <div class="card-header-divider">
+                <h2 class="h6 fw-bold mb-0">Beban Pesanan &amp; Keterlambatan per Jam Operasional</h2>
+            </div>
             <div id="chart-hourly-load" class="plotly-chart-box" style="height: 340px;" role="img"
                  aria-label="Grafik batang perbandingan total pesanan dan pesanan terlambat per jam operasional"></div>
         </div>
     </div>
 </div>
 
-<div class="row g-3">
+<div class="row g-3 section-divider">
     <div class="col-12 col-lg-6">
-        <div class="card-noulicieus p-3 h-100">
-            <h2 class="h6 fw-bold mb-2">Distribusi Waktu Penyajian (SLA 15 Menit)</h2>
+        <div class="card-noulicieus p-3 p-lg-4 h-100">
+            <div class="card-header-divider">
+                <h2 class="h6 fw-bold mb-0">Distribusi Waktu Penyajian (SLA 15 Menit)</h2>
+            </div>
             <div id="chart-prep-hist" class="plotly-chart-box" style="height: 340px;" role="img"
                  aria-label="Histogram distribusi waktu penyajian pesanan terhadap batas SLA 15 menit"></div>
         </div>
     </div>
     <div class="col-12 col-lg-6">
-        <div class="card-noulicieus p-3 h-100">
-            <h2 class="h6 fw-bold mb-2">Perbandingan Waktu Saji Antar Cabang</h2>
+        <div class="card-noulicieus p-3 p-lg-4 h-100">
+            <div class="card-header-divider">
+                <h2 class="h6 fw-bold mb-0">Perbandingan Waktu Saji Antar Cabang</h2>
+            </div>
             <div id="chart-branch-box" class="plotly-chart-box" style="height: 340px;" role="img"
                  aria-label="Box plot perbandingan distribusi waktu penyajian antara cabang Padang dan Bukittinggi"></div>
         </div>
@@ -151,12 +157,7 @@ const summaryTrace = {
 renderChart('chart-branch-box', [...boxTraces, summaryTrace], {
     margin: { l: 92, r: 30, t: 36, b: 56 },
     hovermode: 'x',
-    hoverlabel: {
-        bgcolor: '#FFFFFF',
-        bordercolor: '#D8D2E1',
-        align: 'left',
-        font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 13 },
-    },
+    hoverlabel: { align: 'left' },
     xaxis: {
         tickfont: { size: 13, weight: 700 },
     },
@@ -213,11 +214,6 @@ renderChart('chart-hourly-load', [
 ], {
     barmode: 'group',
     hovermode: 'x unified',
-    hoverlabel: {
-        bgcolor: '#FFFFFF',
-        bordercolor: '#D8D2E1',
-        font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 13 },
-    },
     legend: { orientation: 'h', y: 1.14, font: { size: 13 } },
     xaxis: {
         title: 'Jam Operasional (WIB)',

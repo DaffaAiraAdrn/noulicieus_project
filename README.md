@@ -65,7 +65,7 @@ noulicieus-dashboard/
 │   ├── figures/             # Keluaran grafik analitik (v01..v09 PNG & HTML)
 │   ├── diagrams.md          # Dokumentasi ERD 4 tabel & Flowchart proses pesanan
 │   ├── Dokumentasi Pengembangan Prototype.docx     # Dokumentasi Siklus 1 (Prototype v1 — 5 responden)
-│   └── Dokumentasi Pengembangan Dashboard v2.docx  # Dokumentasi Siklus 2 (Dashboard v2 -> V2.3, SUS, & Tabel Bab 7.3–7.4)
+│   └── Dokumentasi Pengembangan Dashboard v2.docx  # Dokumentasi Siklus 2 & 3 (Deriel & Arya, SUS, & Tabel Bab 7.3–7.4)
 ├── src/
 │   ├── __init__.py          # Penanda paket modul analitik Python
 │   ├── config.py            # Konstanta path, seed, ambang batas SLA/margin, & palet warna

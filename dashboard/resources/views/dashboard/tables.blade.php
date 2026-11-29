@@ -28,7 +28,7 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
         ],
         'Occupied'  => [
             'badge_class' => 'badge-warn',
-            'border'      => '#C27803',
+            'border'      => 'var(--status-warning)',
             'label'       => 'Terisi',
         ],
         'Reserved'  => [
@@ -63,10 +63,10 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
         <button type="button" class="card-noulicieus kpi-filter-card p-3 h-100 w-100 text-start d-flex flex-column justify-content-between"
                 data-status-filter="Occupied" aria-pressed="false">
             <div class="kpi-label d-flex align-items-center gap-2">
-                <span class="status-legend-dot" style="background-color: #C27803;"></span>
+                <span class="status-legend-dot" style="background-color: var(--status-warning);"></span>
                 <span>Meja Terisi</span>
             </div>
-            <div class="kpi-value my-2">{{ $summary['occupied'] }} <span class="fs-6 fw-semibold text-muted">({{ number_format($occRate, 0, ',', '.') }}%)</span></div>
+            <div class="kpi-value my-2">{{ $summary['occupied'] }} <span class="fs-5 fw-bold text-muted">({{ number_format($occRate, 0, ',', '.') }}%)</span></div>
             <div class="kpi-subtitle text-muted">{{ $summary['occupied_seats'] }} kursi digunakan</div>
         </button>
     </div>
@@ -96,10 +96,10 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
     </div>
 </div>
 
+<div class="section-divider">
 @forelse($byBranch as $branchName => $branchTables)
     @php
         $branchAvailable = $branchTables->where('status', 'Available')->count();
-        $branchOccupied = $branchTables->where('status', 'Occupied')->count();
         $branchSeats = (int) $branchTables->sum('capacity');
         $groupedByZone = $branchTables->groupBy('zone')->sortBy(function ($items, $zoneName) use ($zoneOrder) {
             $pos = array_search($zoneName, $zoneOrder, true);
@@ -107,7 +107,7 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
         });
     @endphp
     <div class="card-noulicieus p-3 p-lg-4 mb-4" data-branch-section>
-        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4 pb-3 border-bottom">
+        <div class="card-header-divider d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
             <div>
                 <h2 class="h6 fw-bold mb-1">{{ $branchName }}</h2>
                 <small class="text-muted">{{ $branchTables->count() }} meja ({{ $branchSeats }} kursi) · {{ $branchAvailable }} tersedia</small>
@@ -128,19 +128,19 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
                 @endphp
                 <div class="col-12 col-xl-6" data-zone-section>
                     <div class="zone-group-box p-3 p-xl-4 h-100">
-                        <div class="mb-3 pb-2 border-bottom">
+                        <div class="card-header-divider mb-3">
                             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
                                 <div class="d-flex align-items-center gap-2">
-                                    <span class="fw-bold" style="font-size: 0.95rem;">{{ $zoneName }}</span>
+                                    <span class="zone-title-label">{{ $zoneName }}</span>
                                     @if($zMetric['is_top_zone'])
                                         <span class="badge rounded-pill badge-zone-top">★ Terlaris</span>
                                     @endif
                                 </div>
-                                <span class="small fw-semibold {{ $isZoneFull ? 'text-danger' : 'text-muted' }}">
+                                <span class="zone-meta-line {{ $isZoneFull ? 'text-status-danger fw-bold' : '' }}">
                                     {{ $zoneAvail }}/{{ $zoneTables->count() }} tersedia
                                 </span>
                             </div>
-                            <div class="small text-muted">
+                            <div class="zone-meta-line">
                                 {{ number_format($zMetric['orders_count'], 0, ',', '.') }} pesanan · Omzet Rp {{ number_format($zMetric['revenue'] / 1000000, 2, ',', '.') }} Jt ({{ number_format($zMetric['rev_share_pct'], 0, ',', '.') }}%)
                             </div>
                         </div>
@@ -156,8 +156,8 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
                                     <div class="table-status-tile d-flex justify-content-between align-items-center gap-2"
                                          style="border-left-color: {{ $meta['border'] }};">
                                         <div>
-                                            <div class="fw-bold" style="font-size: 0.9rem;">{{ $humanLabel }}</div>
-                                            <div class="text-muted" style="font-size: 0.78rem;">{{ $table->capacity }} kursi</div>
+                                            <div class="table-tile-title">{{ $humanLabel }}</div>
+                                            <div class="table-tile-meta">{{ $table->capacity }} kursi</div>
                                         </div>
                                         <span class="badge rounded-pill {{ $meta['badge_class'] }}">{{ $meta['label'] }}</span>
                                     </div>
@@ -172,6 +172,7 @@ Snapshot {{ $summary['total'] }} meja ({{ $summary['total_seats'] }} kursi) · K
 @empty
     <div class="card-noulicieus p-4 text-center text-muted">Tidak ada data meja untuk cabang ini.</div>
 @endforelse
+</div>
 @endsection
 
 @push('scripts')

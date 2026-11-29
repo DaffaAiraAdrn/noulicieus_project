@@ -24,7 +24,7 @@
     </div>
 </div>
 
-<div class="row g-3">
+<div class="row g-3 section-divider">
     <div class="col-12">
         <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
             <h2 class="orders-section-title fw-bold mb-0">Tabel Transaksi Terbaru</h2>
@@ -65,7 +65,7 @@
                                 <td class="text-center">{{ $order->rating ? number_format($order->rating, 1, ',', '.') . ' ★' : '—' }}</td>
                                 <td>
                                     @if($order->review_text)
-                                        <span class="{{ (int) $order->rating <= 3 ? 'text-danger fw-semibold' : 'text-muted' }}">
+                                        <span class="{{ (int) $order->rating <= 3 ? 'text-status-danger fw-semibold' : 'text-muted' }}">
                                             {{ $order->review_text }}
                                         </span>
                                     @else

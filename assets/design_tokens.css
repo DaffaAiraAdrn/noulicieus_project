@@ -22,9 +22,10 @@
   --brand-neutral: #4A4356;       /* Muted accessible text (WCAG AA >= 4.5:1) */
 
   /* --- Analytic Surface & Border Tokens --- */
-  --bg-canvas: #FAF8FC;           /* Soft pearl page canvas */
-  --surface: #FFFFFF;             /* Card & chart background */
-  --border-soft: #E8E2EE;         /* Card & subtle divider border */
+  --bg-canvas: #F1ECF6;           /* Distinct soft lavender-neutral page canvas */
+  --surface: #FFFFFF;             /* Crisp white feature card & chart surface */
+  --border-soft: #CFC4DE;         /* Clear internal & section divider border */
+  --border-strong: #B3A2C8;       /* Distinct feature card & panel boundary */
   --topbar-link: #D8D2E1;         /* Inactive navigation link on dark topbar */
 
   /* --- Semantic Status Tokens (WCAG 2.1 AA Verified) --- */
@@ -34,6 +35,8 @@
   --status-warning-soft: #FDF5E6;
   --status-danger: #B42318;
   --status-danger-soft: #FDECEB;
+  --status-reserved: #8B5A2B;
+  --status-reserved-soft: #F6EFE8;
   --status-neutral-soft: #F1EFF4;
 
   /* --- Typography Tokens --- */

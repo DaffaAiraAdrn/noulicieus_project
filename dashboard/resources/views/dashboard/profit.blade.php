@@ -23,7 +23,7 @@
 
             <div class="row g-3">
                 <div class="col-6 col-lg-3">
-                    <div class="p-3 rounded border bg-light h-100">
+                    <div class="p-3 sim-metric-box h-100">
                         <div class="small text-muted mb-1">Harga Jual</div>
                         <div class="fw-bold fs-6" id="sim-out-price">
                             Rp {{ number_format($simulation['p0'], 0, ',', '.') }} &rarr; Rp {{ number_format($simulation['p1'], 0, ',', '.') }}
@@ -32,7 +32,7 @@
                     </div>
                 </div>
                 <div class="col-6 col-lg-3">
-                    <div class="p-3 rounded border bg-light h-100">
+                    <div class="p-3 sim-metric-box h-100">
                         <div class="small text-muted mb-1">Proyeksi Volume</div>
                         <div class="fw-bold fs-6" id="sim-out-qty">
                             {{ number_format($simulation['q0'], 0, ',', '.') }} &rarr; {{ number_format($simulation['q1'], 0, ',', '.') }} porsi (−9,0%)
@@ -40,17 +40,17 @@
                     </div>
                 </div>
                 <div class="col-6 col-lg-3">
-                    <div class="p-3 rounded border bg-light h-100">
+                    <div class="p-3 sim-metric-box h-100">
                         <div class="small text-muted mb-1">Proyeksi Pendapatan</div>
-                        <div class="fw-bold fs-6 text-success" id="sim-out-rev">
+                        <div class="fw-bold fs-6 text-status-success" id="sim-out-rev">
                             Rp {{ number_format($simulation['rev1'], 0, ',', '.') }} ({{ str_replace('.', ',', sprintf('%+.2f%%', $simulation['rev_diff_pct'])) }})
                         </div>
                     </div>
                 </div>
                 <div class="col-6 col-lg-3">
-                    <div class="p-3 rounded border bg-light h-100">
+                    <div class="p-3 sim-metric-box h-100">
                         <div class="small text-muted mb-1">Proyeksi Laba Kotor</div>
-                        <div class="fw-bold fs-5 text-success" id="sim-out-gp">
+                        <div class="fw-bold fs-5 text-status-success" id="sim-out-gp">
                             Rp {{ number_format($simulation['gp1'], 0, ',', '.') }} ({{ str_replace('.', ',', sprintf('%+.2f%%', $simulation['gp_diff_pct'])) }})
                         </div>
                     </div>
@@ -94,10 +94,10 @@
 </div>
 @endif
 
-<div class="row g-4 mb-4">
+<div class="row g-4 mb-4 section-divider">
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 p-lg-4 h-100">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+            <div class="card-header-divider d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <h2 class="h6 fw-bold mb-0">Margin Keuntungan per Menu</h2>
                 <div class="chart-legend-inline d-flex align-items-center gap-3">
                     <span><span class="legend-swatch" style="background-color: var(--status-danger);"></span>&lt; 20% Perlu Tindakan</span>
@@ -110,7 +110,7 @@
     </div>
     <div class="col-12 col-lg-6">
         <div class="card-noulicieus p-3 p-lg-4 h-100">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+            <div class="card-header-divider d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <h2 class="h6 fw-bold mb-0">Volume Penjualan vs Margin (%)</h2>
                 <div class="chart-legend-inline d-flex align-items-center gap-3">
                     <span><span class="legend-swatch" style="background-color: var(--status-danger);"></span>Margin &lt; 20%</span>
@@ -123,7 +123,7 @@
     </div>
 </div>
 
-<div class="row g-4" id="tabel-stok-menu">
+<div class="row g-4 section-divider" id="tabel-stok-menu">
     <div class="col-12">
         <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
             <h2 class="section-title fw-bold mb-0">Tabel HPP, Margin &amp; Stok Menu</h2>
@@ -368,19 +368,19 @@ function updatePriceSimulation() {
     document.getElementById('sim-out-price').innerHTML =
         `Rp ${Math.round(p0).toLocaleString('id-ID')} &rarr; Rp ${p1.toLocaleString('id-ID')}`;
 
-    const marginTone = m1 >= 20 ? 'text-success fw-semibold' : 'text-danger fw-semibold';
+    const marginTone = m1 >= 20 ? 'text-status-success fw-semibold' : 'text-status-danger fw-semibold';
     document.getElementById('sim-out-margin').innerHTML =
         `Margin: ${formatIdNumber(m0, 1)}% &rarr; <span class="${marginTone}">${formatIdNumber(m1, 1)}%</span>`;
 
     document.getElementById('sim-out-qty').innerHTML =
         `${q0.toLocaleString('id-ID')} &rarr; ${q1.toLocaleString('id-ID')} porsi (${qtyDiff >= 0 ? '+' : ''}${formatIdNumber(qtyDiff, 1)}%)`;
 
-    const revClass = revDiff >= 0 ? 'text-success' : 'text-danger';
+    const revClass = revDiff >= 0 ? 'text-status-success' : 'text-status-danger';
     document.getElementById('sim-out-rev').className = 'fw-bold fs-6 ' + revClass;
     document.getElementById('sim-out-rev').textContent =
         `Rp ${rev1.toLocaleString('id-ID')} (${revDiff >= 0 ? '+' : ''}${formatIdNumber(revDiff, 2)}%)`;
 
-    const gpClass = gpDiff >= 0 ? 'text-success' : 'text-danger';
+    const gpClass = gpDiff >= 0 ? 'text-status-success' : 'text-status-danger';
     document.getElementById('sim-out-gp').className = 'fw-bold fs-5 ' + gpClass;
     document.getElementById('sim-out-gp').textContent =
         `Rp ${gp1.toLocaleString('id-ID')} (${gpDiff >= 0 ? '+' : ''}${formatIdNumber(gpDiff, 2)}%)`;

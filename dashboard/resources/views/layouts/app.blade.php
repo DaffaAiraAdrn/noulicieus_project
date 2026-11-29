@@ -85,7 +85,7 @@
         </aside>
 
         <main id="main-content" class="flex-grow-1 min-w-0 p-3 p-lg-4 @yield('main_class')">
-            <header class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+            <header class="page-header-bar d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
                 <div>
                     <h1 class="h4 fw-bold mb-0">@yield('page_title', 'Overview')</h1>
                     <small class="page-subtitle text-muted d-inline-block">@yield('page_subtitle', $defaultContextSubtitle)</small>

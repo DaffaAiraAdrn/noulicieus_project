@@ -11,8 +11,8 @@ window.NOULICIEUS = {
         success: '#1E7B4C',
         warning: '#9A6700',
         danger: '#B42318',
-        cbSafeLow: '#1D6F8A',
-        cbSafeMid: '#D97706',
+        cbSafeLow: '#E5C39F',
+        cbSafeMid: '#B86E00',
         cbSafeHigh: '#B42318',
     },
     config: { responsive: true, displayModeBar: false },
@@ -70,8 +70,9 @@ function renderChart(elementId, traces, layout = {}) {
         font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 12.5 },
         margin: { l: 80, r: defaultRight, t: 32, b: 56, ...(layout.margin || {}) },
         hoverlabel: {
-            bgcolor: NOULICIEUS.colors.dark,
-            font: { family: NOULICIEUS.fontFamily, color: '#FFFFFF', size: 12.5 },
+            bgcolor: '#FFFFFF',
+            bordercolor: NOULICIEUS.colors.primary,
+            font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 13 },
             namelength: -1,
             ...(layout.hoverlabel || {}),
         },
@@ -142,6 +143,12 @@ function renderBranchMap(elementId, branches) {
     const layout = {
         separators: ',.',
         font: { family: NOULICIEUS.fontFamily, size: 12.5 },
+        hoverlabel: {
+            bgcolor: '#FFFFFF',
+            bordercolor: NOULICIEUS.colors.primary,
+            font: { family: NOULICIEUS.fontFamily, color: NOULICIEUS.colors.dark, size: 13 },
+            namelength: -1,
+        },
         margin: { l: 0, r: 0, t: 6, b: 0 },
         map: {
             style: 'carto-voyager',
