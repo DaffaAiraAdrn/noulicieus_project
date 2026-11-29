@@ -1,5 +1,3 @@
-"""Synthetic raw data generator for the Noulicieus restaurant dashboard."""
-
 import numpy as np
 import pandas as pd
 

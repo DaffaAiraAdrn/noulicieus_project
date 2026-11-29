@@ -1,5 +1,3 @@
-"""Chart generation engine producing all nine Noulicieus visual artifacts."""
-
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.dates as mdates

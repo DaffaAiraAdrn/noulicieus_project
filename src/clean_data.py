@@ -1,5 +1,3 @@
-"""Clean raw Noulicieus CSVs and write enriched datasets to data/clean."""
-
 import numpy as np
 import pandas as pd
 

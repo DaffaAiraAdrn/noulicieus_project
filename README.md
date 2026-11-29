@@ -17,17 +17,17 @@ Repositori ini mengimplementasikan pipeline rekayasa data, pembangkitan visualis
 ## Fitur Utama
 
 - **6 Modul Halaman Dashboard**:
-  1. **Overview** (`/`) — Ringkasan 6 KPI utama, grafik tren harian *dual-axis*, panel peringatan otomatis berbasis aturan bisnis, dan peta interaktif cabang.
-  2. **Orders** (`/orders`) — Pemantauan rincian transaksi *Dine-in* dan *Takeaway*, indikator keterlambatan SLA, serta rating pelanggan.
-  3. **Tables** (`/tables`) — Pemantauan kapasitas, zona (*Main Dining, Indoor VIP, Garden Terrace, Window Lounge*), dan status okupansi 20 meja per cabang.
-  4. **Kitchen** (`/kitchen`) — Evaluasi beban pesanan per jam operasional, distribusi waktu penyajian terhadap target SLA 15 menit, dan perbandingan waktu saji antar cabang.
-  5. **Sales & Reports** (`/sales`) — Analisis tren pendapatan, kontribusi per kategori menu, distribusi nilai belanja per kanal layanan, dan partisipasi rating.
-  6. **Food Cost & Profit** (`/profit`) — Audit HPP & margin per menu (batas minimum 20%), pemantauan stok kritis ($\le 15$ unit), serta simulasi elastisitas kenaikan harga jual $+15\%$.
-- **Filter Global Terintegrasi**: Filter rentang tanggal (`start_date` – `end_date`), cabang (`branch_id`), dan kategori menu (`category`) yang konsisten lintas halaman.
+  1. **Overview** (`/`) — Ringkasan 6 KPI utama (dengan narasi Waktu Saji & Ketepatan SLA yang selaras), *banner* indikator perlu tindakan di *header*, grafik tren harian *dual-axis*, panel peringatan otomatis 5 aturan bisnis bertautan langsung, serta peta interaktif kinerja cabang ramah buta warna.
+  2. **Orders** (`/orders`) — Pemantauan rincian transaksi *Dine-in* dan *Takeaway*, indikator keterlambatan SLA, rating bintang, serta kolom teks **Ulasan Pelanggan** untuk penelusuran keluhan operasional.
+  3. **Tables** (`/tables`) — Pemantauan *snapshot* ketersediaan 20 meja (96 kursi) yang dikelompokkan dalam 4 zona ruang makan (*Main Dining, Indoor VIP, Window Lounge, Garden Terrace*), dilengkapi kartu filter status interaktif serta *insight* kontribusi pesanan & omzet *dine-in* per zona (`★ Terlaris`) untuk mendukung keputusan General Manager.
+  4. **Kitchen** (`/kitchen`) — Evaluasi beban pesanan dan keterlambatan per jam operasional (deteksi *bottleneck* makan siang `12:00–14:00 WIB`), distribusi waktu penyajian terhadap target SLA 15 menit, dan *box plot* perbandingan waktu saji antar cabang.
+  5. **Sales & Reports** (`/sales`) — Analisis tren pendapatan harian, kontribusi per kategori menu, distribusi nilai transaksi per kanal layanan (*Dine-in* vs *Takeaway*), partisipasi rating per cabang, serta **Word Cloud & ringkasan sentimen keluhan ulasan pelanggan**.
+  6. **Food Cost & Profit** (`/profit`) — Audit HPP & margin per menu (batas minimum 20%), pemetaan kuadran *Menu Engineering* (*Star, Plowhorse, Puzzle, Dog*) pada *scatter plot* volume vs margin, tabel stok kritis ($\le 15$ unit) yang dapat diurutkan (*sortable*), serta simulasi elastisitas kenaikan harga jual $+15\%$ dengan panel parameter kustom lipat (*progressive disclosure*).
+- **Panel Filter Global di Sisi Kiri (*Sticky Full-Height Sidebar*)**: Bilah filter konsisten lintas halaman yang dapat diciutkan (`«`), dilengkapi pintasan periode Oktober 2026, input rentang tanggal format Indonesia (`hh-bb-tttt` / hari-bulan-tahun) berkalender, filter cabang (`branch_id`) & kategori menu (`category`), serta umpan balik status perubahan (*dirty state*), validasi *error*, dan *spinner* pemuatan.
 - **Panel Insight Otomatis (5 Aturan Bisnis)**: Evaluasi otomatis kepatuhan SLA $\le 15$ menit ($>90\%$), batas toleransi $\le 20$ menit ($\ge 95\%$), margin menu ($\ge 20\%$), stok bahan kritis ($\le 15$ unit), dan *Net Profit Margin* ($\ge 10\%$).
 - **Katalog Visualisasi Lengkap**:
   - **Kualitatif (2)**: Flowchart alur proses pesanan end-to-end (Mermaid) & Word Cloud ulasan pelanggan Bahasa Indonesia.
-  - **Kuantitatif (7)**: Dual-Axis Line Chart, Horizontal Bar Chart, Histogram + KDE, Scatter Plot, 2 Box Plot, dan Stacked Bar Chart (serta grafik interaktif Plotly.js pada dashboard).
+  - **Kuantitatif (7)**: Dual-Axis Line Chart, Horizontal Bar Chart, Histogram + KDE, Scatter Plot berkuadran, 2 Box Plot, dan Stacked Bar Chart (serta grafik interaktif Plotly.js dengan legenda tebal beraksesibilitas tinggi pada dashboard).
   - **Geografis (1)**: Peta titik interaktif lokasi cabang Sumatera Barat berukuran proporsional terhadap pendapatan dan berwarna sesuai tingkat keterlambatan SLA.
 
 ---
@@ -59,12 +59,15 @@ noulicieus-dashboard/
 │   ├── public/              # Stylesheet kustom Noulicieus & modul helper Plotly.js
 │   ├── resources/views/     # Layout utama, komponen reusable, & 6 halaman Blade
 │   └── routes/web.php       # Definisi rute ke-6 modul dashboard
-├── notebooks/               # Jupyter Notebook eksplorasi awal (EDA) & audit pembersihan data
+├── notebooks/
+│   └── 01_eksplorasi_dan_pembersihan.ipynb  # Inspeksi skema mentah, audit 5 anomali, pembersihan, & validasi relasional
 ├── reports/
 │   ├── figures/             # Keluaran grafik analitik (v01..v09 PNG & HTML)
 │   ├── diagrams.md          # Dokumentasi ERD 4 tabel & Flowchart proses pesanan
-│   └── Dokumentasi Pengembangan Prototype.docx
+│   ├── Dokumentasi Pengembangan Prototype.docx     # Dokumentasi Siklus 1 (Prototype v1 — 5 responden)
+│   └── Dokumentasi Pengembangan Dashboard v2.docx  # Dokumentasi Siklus 2 (Dashboard v2 -> V2.3, SUS, & Tabel Bab 7.3–7.4)
 ├── src/
+│   ├── __init__.py          # Penanda paket modul analitik Python
 │   ├── config.py            # Konstanta path, seed, ambang batas SLA/margin, & palet warna
 │   ├── generate_data.py     # Generator dataset sintetis 4 tabel beserta injeksi anomali uji
 │   ├── clean_data.py        # Pipeline pembersihan data & pembentukan metrik turunan

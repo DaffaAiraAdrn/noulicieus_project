@@ -1,5 +1,3 @@
-"""Compute business KPIs, rule evaluations, and price elasticity projection."""
-
 import pandas as pd
 
 from src.config import (
